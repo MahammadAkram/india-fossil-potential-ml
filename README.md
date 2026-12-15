@@ -1,28 +1,26 @@
 # Mapping Fossil Discovery Potential across India with Machine Learning
 
-A reproducible, India-wide pipeline that predicts where **undiscovered fossil-bearing rocks** are most likely
-to be found. It combines fossil occurrences from the Paleobiology Database (PBDB) with multi-source geospatial
-predictors (terrain, hydrology, satellite spectral indices, climate, land cover, lithology and rock age). It
-compares a MaxEnt baseline with Random Forest and LightGBM, and produces a 1 km **Fossil Potential Index (FPI)**
-map with a ranked list of 20 target zones for field survey.
+This repository contains the code and results of our B.Tech project on predicting where undiscovered
+fossil-bearing rocks are most likely to occur in India. Fossil localities from the Paleobiology Database (PBDB)
+are combined with terrain, hydrology, satellite (MODIS) indices, climate, land cover, lithology and rock-age
+layers on a 1 km grid. We compare a MaxEnt baseline with Random Forest and LightGBM, and combine the models
+into a Fossil Potential Index (FPI) map with a ranked list of 20 target zones for field survey.
 
-The project extends the formation-scale MaxEnt study of Kaur, Sisk & Chauhan (2024, Pinjor Formation) to the whole
-of India. It uses bias-aware sampling and spatially honest validation throughout.
+The starting point was the MaxEnt study of Kaur, Sisk & Chauhan (2024) on the Pinjor Formation, which we
+extend from one formation to the whole country.
 
 ![Fossil Potential Index and model uncertainty](outputs/figures/nb11_fpi_and_uncertainty.png)
 
-## Highlights
+## Method in short
 
-- **Data:** 24,874 PBDB occurrences, cleaned to 1,458 unique 1 km presence cells (914 after 5 km spatial thinning).
-- **Predictors:** 23 variables selected from 32 candidates with a Spearman |ρ| > 0.7 / VIF filter, on a
-  30 arc-second (~1 km) EPSG:4326 grid covering India.
-- **Sampling bias:** background and pseudo-absence points are drawn from a survey-effort KDE surface, so the
-  models learn geology and exposure, not where palaeontologists have worked.
-- **Validation:** spatial block cross-validation, Leave-One-Basin-Out (LOBO), a temporal hold-out, geological
-  plausibility checks and sensitivity analyses.
-- **Explainability:** SHAP values and permutation importance on spatial folds.
-- **Deliverables:** the FPI GeoTIFF, an uncertainty layer, a MESS novelty map, an interactive web map and the
-  Top-20 target zones.
+The 24,874 PBDB occurrences for India were cleaned to 1,458 unique 1 km presence cells, and thinned to 914
+cells at a 5 km minimum spacing. Out of 32 candidate predictors, 23 were kept after a Spearman (|ρ| > 0.7)
+and VIF filter. Because fossil records are concentrated where palaeontologists have worked, the background
+and pseudo-absence points were drawn from a survey-effort (KDE) surface rather than uniformly.
+
+The models were validated with spatial block cross-validation, Leave-One-Basin-Out (LOBO), a temporal
+hold-out (trained on sites published up to 2000), geological plausibility checks and sensitivity runs.
+SHAP values and permutation importance were used to check which predictors drive the results.
 
 ## Results
 
@@ -37,9 +35,9 @@ Spatial block cross-validation, Leave-One-Basin-Out and temporal hold-out result
 | LightGBM | 0.744 | 0.798 | 0.672 | 0.740 | 0.510 |
 | **Ensemble (FPI)** | 0.741 | 0.797 | 0.657 | **0.761** | 0.536 |
 
-A random model scores 0.5 for AUC and 0.20 for recall in the top 20 % of the area. Every multi-source model
-outperforms the baseline that uses the Kaur et al. variables. The ensemble is the most reliable at locating whole
-fossil basins that were withheld from training (LOBO).
+A random model would score 0.5 for AUC and 0.20 for the recall columns. All models with the full predictor set
+do better than the baseline with only the Kaur et al. variables, and the ensemble does best at finding whole
+basins that were left out of training (LOBO).
 
 ## Repository structure
 
@@ -96,7 +94,7 @@ inputs below, which are not stored in the repository because of their size (abou
 | Input | Source | Location |
 |---|---|---|
 | GEE predictor rasters | Run NB03 (or `gee/export_predictors.js`) with your own Earth Engine project | `data/raw/gee/` |
-| GLiM lithology (`LiMW_GIS 2015.gdb`) | [CCGM – Lithological Map of the World](https://www.ccgm.org/en/product/lithological-map-of-the-world/) | `data/raw/glim/` |
+| GLiM lithology (`LiMW_GIS 2015.gdb`) | [CCGM - Lithological Map of the World](https://www.ccgm.org/en/product/lithological-map-of-the-world/) | `data/raw/glim/` |
 | USGS geologic map of South Asia (`geo8apg`) | [USGS data release, doi:10.5066/P9YC1C8G](https://doi.org/10.5066/P9YC1C8G) | `data/raw/usgs_geo8/` |
 
 Intermediate rasters, training tables and fitted models are regenerated in `data/processed/` when the notebooks
@@ -104,15 +102,13 @@ run in order.
 
 ## Data sources
 
-- **Fossil occurrences:** [Paleobiology Database](https://paleobiodb.org) (PBDB), India extract.
-- **Terrain:** SRTM 30 m (`USGS/SRTMGL1_003`). **Hydrology:** MERIT Hydro v1.0.1.
-- **Spectral indices:** MODIS MOD09A1 v6.1, pre-monsoon median for 2021–2024.
-- **Climate:** WorldClim v1. **Land cover:** Copernicus Global Land Cover 100 m (2019).
-- **Accessibility:** Weiss et al. (2018) travel time to cities. It is used only as an alternative bias surface,
-  never as a predictor.
-- **Lithology:** GLiM (Hartmann & Moosdorf, 2012). **Rock age:** Wandrey & Law (1998), USGS OFR 97-470-C.
-- **Boundaries:** India states from [DataMeet](https://github.com/datameet/maps) (CC BY 4.0), following the
-  Survey of India map.
+- Fossil occurrences: [Paleobiology Database](https://paleobiodb.org) (PBDB), India extract
+- Terrain: SRTM 30 m (`USGS/SRTMGL1_003`); hydrology: MERIT Hydro v1.0.1
+- Spectral indices: MODIS MOD09A1 v6.1, pre-monsoon (Mar-May) median for 2021-2024
+- Climate: WorldClim v1; land cover: Copernicus Global Land Cover 100 m (2019)
+- Accessibility: travel time to cities (Weiss et al. 2018), used only as an alternative bias surface
+- Lithology: GLiM (Hartmann & Moosdorf 2012); rock age: Wandrey & Law (1998), USGS OFR 97-470-C
+- State boundaries: [DataMeet](https://github.com/datameet/maps) (CC BY 4.0), following the Survey of India map
 
 ## Key references
 
@@ -130,4 +126,4 @@ run in order.
 
 ## Authors
 
-**S. Mahammad Akram** and **Valli G**. This work was developed as a B.Tech project.
+S. Mahammad Akram and Valli G (B.Tech project)

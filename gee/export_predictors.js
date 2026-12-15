@@ -2,11 +2,11 @@
  * Export predictor layers for India fossil-site prediction  (Code Editor version of NB03)
  *
  * Paste this whole file into https://code.earthengine.google.com (set GEE_PROJECT below)
- * and press Run. It creates 6 export tasks → open the "Tasks" tab (top right) and press
+ * and press Run. It creates 6 export tasks -> open the "Tasks" tab (top right) and press
  * RUN on each one. Files go to Google Drive folder fossil_india_gee.
  *
  * Every layer is aggregated to the project grid: EPSG:4326, 30 arc-sec (~1 km),
- * crsTransform = [1/120, 0, 68, 0, -1/120, 37.5]  →  3600 cols × 3780 rows,
+ * crsTransform = [1/120, 0, 68, 0, -1/120, 37.5]  ->  3600 cols × 3780 rows,
  * using an area-weighted mean (reduceResolution), so fine data is averaged, not sub-sampled.
  *
  * Exports (one GeoTIFF each):
@@ -15,7 +15,7 @@
  *   spectral  MODIS MOD09A1 500 m  ndvi, bsi, clay_ratio, iron_ratio, n_clear  (Mar–May 2021–2024)
  *   climate   WorldClim v1         bio01, bio12, bio15
  *   landcover Copernicus LC 100 m  bare, crops, grass, shrub, tree, urban, water_perm, water_seas, snow
- *   access    Oxford/MAP 2015      travel_time  (bias layer only — never a predictor)
+ *   access    Oxford/MAP 2015      travel_time  (bias layer only - never a predictor)
  **************************************************************************************/
 
 // ---------------------------------------------------------------- 0. Settings
@@ -25,7 +25,7 @@ var DRIVE_FOLDER = 'fossil_india_gee';
 // India outline (buffered 5 km, simplified), built from the official Survey of India boundary
 // (DataMeet States/Admin2, 28 states + 8 UTs incl. full J&K and Ladakh).
 // Upload gee/india_boundary.zip as a table asset
-// (Assets tab → NEW → Shape files) named india_boundary, then keep USE_ASSET = true.
+// (Assets tab -> NEW -> Shape files) named india_boundary, then keep USE_ASSET = true.
 // With USE_ASSET = false the exports are clipped to the grid rectangle instead (works, just slower;
 // the exact India mask is applied later in NB05 anyway).
 var USE_ASSET = true;
@@ -47,7 +47,7 @@ function toGrid(img, reducer) {
             .reproject({crs: CRS, crsTransform: CRS_TRANSFORM});
 }
 
-// ---------------------------------------------------------------- 2. Terrain — SRTM 30 m
+// ---------------------------------------------------------------- 2. Terrain - SRTM 30 m
 var srtm = ee.Image('USGS/SRTMGL1_003').select('elevation');
 var slope = ee.Terrain.slope(srtm);                                  // degrees
 var aspectRad = ee.Terrain.aspect(srtm).multiply(Math.PI / 180);
@@ -60,7 +60,7 @@ var terrain = ee.Image.cat([
   toGrid(aspectRad.sin()).rename('eastness')                         // +1 east-facing
 ]).toFloat();
 
-// ---------------------------------------------------------------- 3. Hydrology — MERIT Hydro 90 m
+// ---------------------------------------------------------------- 3. Hydrology - MERIT Hydro 90 m
 // TWI = ln(a / tan β); a = upstream area (m²) / cell width (~90 m); tan β floored at 0.001
 var merit = ee.Image('MERIT/Hydro/v1_0_1');
 var mSlope = ee.Terrain.slope(merit.select('elv')).multiply(Math.PI / 180);
@@ -73,7 +73,7 @@ var hydro = ee.Image.cat([
   toGrid(merit.select('upa').gt(100)).rename('river_frac')           // channels > 100 km² upstream
 ]).toFloat();
 
-// ---------------------------------------------------------------- 4. Spectral — MODIS MOD09A1, dry-season median
+// ---------------------------------------------------------------- 4. Spectral - MODIS MOD09A1, dry-season median
 // b01 Red, b02 NIR, b03 Blue, b06 SWIR1, b07 SWIR2; scale 0.0001.
 // StateQA: cloud state bits 0–1 = clear, bit 2 = no cloud shadow, bit 10 = no internal cloud.
 function maskModis(img) {
@@ -116,14 +116,14 @@ var spectral = ee.Image.cat([
   toGrid(nClear).rename('n_clear')
 ]).toFloat();
 
-// ---------------------------------------------------------------- 5. Climate — WorldClim v1 (30 arc-sec)
+// ---------------------------------------------------------------- 5. Climate - WorldClim v1 (30 arc-sec)
 // bio01 = mean annual temp (°C × 10), bio12 = annual precip (mm), bio15 = precip seasonality (CV %)
 var climate = ee.Image('WORLDCLIM/V1/BIO')
   .select(['bio01', 'bio12', 'bio15'])
   .reproject({crs: CRS, crsTransform: CRS_TRANSFORM})
   .toFloat();
 
-// ---------------------------------------------------------------- 6. Land cover fractions — Copernicus 100 m (2019)
+// ---------------------------------------------------------------- 6. Land cover fractions - Copernicus 100 m (2019)
 var lc = ee.Image('COPERNICUS/Landcover/100m/Proba-V-C3/Global/2019');
 var landcover = toGrid(lc.select(
   ['bare-coverfraction', 'crops-coverfraction', 'grass-coverfraction',
@@ -154,7 +154,7 @@ Object.keys(EXPORTS).forEach(function (name) {
   var vals = EXPORTS[name].sampleRegions({
     collection: checks, properties: ['site'], projection: GRID_PROJ
   });
-  print('Check — ' + name, vals);
+  print('Check - ' + name, vals);
 });
 
 // ---------------------------------------------------------------- 9. Map preview (optional, just for a look)
@@ -184,10 +184,10 @@ Object.keys(EXPORTS).forEach(function (name) {
 });
 
 // ---------------------------------------------------------------- 11. OPTIONAL point cross-check
-// Upload gee/upload/presences_thinned_5km_gee.csv as a table asset (Assets → NEW → CSV file,
+// Upload gee/upload/presences_thinned_5km_gee.csv as a table asset (Assets -> NEW -> CSV file,
 // X = lng, Y = lat) named presences_thinned_5km, set POINT_CHECK = true and Run again.
 // It exports the GEE values at the fossil sites; NB03 section 11 compares them with the values Python
-// reads from the downloaded GeoTIFFs (they must match — this proves the download/grid is correct).
+// reads from the downloaded GeoTIFFs (they must match - this proves the download/grid is correct).
 // Feature extraction for modelling is still done in Python (NB06), never from this table.
 var POINT_CHECK = false;
 var PRESENCE_ASSET = 'projects/' + GEE_PROJECT + '/assets/presences_thinned_5km';

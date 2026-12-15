@@ -47,6 +47,8 @@ NROWS = int(round((LAT_MAX - LAT_MIN) / RES))    # 3780
 CRS_TRANSFORM = [RES, 0, LON_MIN, 0, -RES, LAT_MAX]
 
 EARTH_RADIUS_KM = 6371.0088
+# approximate pixel size in km (y, x) at India's mean latitude (22 N), used for distance transforms
+PIXEL_KM = (111.32 * RES, 111.32 * RES * np.cos(np.radians(22)))
 
 
 def lonlat_to_rowcol(lon, lat):
