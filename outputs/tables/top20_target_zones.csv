@@ -1,0 +1,21 @@
+rank,state,lat,lng,area_km2,mean_fpi,max_fpi,mean_uncert,lithology,mean_slope,mean_ndvi,mean_elev,travel_time_min,nearest_known_km,nearest_known_formation,nearest_known_era,novel_share,caution
+1,Chhattisgarh,22.155,83.393,3995.0,0.952,0.997,0.028,siliciclastic sedimentary (91%),4.6,0.4,304.0,70.0,25.0,not reported,Permian,0.0,none
+2,Telangana,18.242,80.444,2262.0,0.957,0.999,0.034,siliciclastic sedimentary (66%),3.9,0.41,142.0,90.0,25.0,Barakar,Permian,0.0,none
+3,Andhra Pradesh,16.591,79.621,1993.0,0.948,0.998,0.026,mixed sedimentary (56%),3.2,0.33,119.0,46.0,50.6,Infratrappean Beds,Cretaceous,0.0,none
+4,Rajasthan,23.861,74.121,1655.0,0.943,0.991,0.026,carbonate sedimentary (99%),3.6,0.31,209.0,28.0,43.2,Lameta,Cretaceous,0.0,none
+5,Jammu & Kashmir,33.125,73.959,1472.0,0.95,0.998,0.04,siliciclastic sedimentary (67%),9.7,0.41,409.0,59.0,25.0,Subathu,Paleogene,0.0,none
+6,Uttar Pradesh,25.04,82.946,1099.0,0.95,0.995,0.038,siliciclastic sedimentary (78%),3.9,0.28,110.0,30.0,37.9,Fawn,Precambrian,0.0,none
+7,Chhattisgarh,23.224,82.95,1092.0,0.936,0.984,0.028,siliciclastic sedimentary (100%),3.0,0.32,543.0,29.0,25.2,not reported,Permian,0.0,none
+8,Gujarat,22.964,71.342,1074.0,0.948,0.987,0.035,siliciclastic sedimentary (100%),1.9,0.35,59.0,26.0,25.0,not reported,Cretaceous,0.0,none
+9,Chhattisgarh,22.872,82.691,1036.0,0.949,0.996,0.03,siliciclastic sedimentary (100%),4.5,0.35,478.0,79.0,25.0,Talchir,Permian,0.0,none
+10,Madhya Pradesh,25.002,81.73,935.0,0.938,0.983,0.027,siliciclastic sedimentary (99%),2.8,0.31,114.0,31.0,25.1,not reported,Permian,0.0,none
+11,Andhra Pradesh,14.545,78.263,929.0,0.941,0.983,0.03,mixed sedimentary (97%),3.1,0.3,231.0,36.0,39.3,Lower,Precambrian,0.0,none
+12,Manipur,24.854,94.067,846.0,0.952,0.996,0.026,mixed sedimentary (84%),11.7,0.46,888.0,33.0,87.2,not reported,Paleogene,0.0,none
+13,Madhya Pradesh,25.982,76.949,771.0,0.947,0.996,0.039,mixed sedimentary (69%),3.3,0.24,201.0,36.0,40.8,Lower,Paleogene,0.0,none
+14,Tripura,24.103,92.06,747.0,0.949,0.983,0.054,siliciclastic sedimentary (100%),6.4,0.6,70.0,24.0,25.0,Upper Bhuban,Paleogene,0.0,none
+15,Chhattisgarh,22.098,81.448,654.0,0.938,0.983,0.035,mixed sedimentary (100%),3.8,0.35,331.0,20.0,25.4,not reported,Quaternary,0.0,none
+16,Madhya Pradesh,24.405,80.107,589.0,0.937,0.973,0.042,mixed sedimentary (72%),3.8,0.26,323.0,24.0,33.6,Lower,Precambrian,0.0,none
+17,Rajasthan,26.451,71.595,577.0,0.937,0.981,0.026,mixed sedimentary (87%),2.5,0.14,259.0,112.0,25.0,Fatehgarh,Cretaceous,0.0,none
+18,Madhya Pradesh,23.929,82.25,546.0,0.95,0.995,0.03,siliciclastic sedimentary (93%),5.0,0.33,447.0,139.0,25.0,not reported,Permian,0.0,none
+19,Madhya Pradesh,23.629,79.081,519.0,0.954,0.994,0.024,mixed sedimentary (87%),2.4,0.3,405.0,21.0,27.1,Lameta,Cretaceous,0.0,none
+20,Assam,24.813,93.069,516.0,0.948,0.979,0.06,siliciclastic sedimentary (100%),6.9,0.63,56.0,35.0,37.9,not reported,Neogene,0.0,none

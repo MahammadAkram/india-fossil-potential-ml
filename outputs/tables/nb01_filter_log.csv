@@ -1,0 +1,8 @@
+step,occurrences_remaining
+raw India occurrences,24874
+has lat/lng,24874
+not political-unit coords,24394
+not degree / 1-decimal precision,22724
+not basin-scale,22439
+not a generic placeholder coordinate,19384
+inside India (+5 km),19352

@@ -1,0 +1,40 @@
+{
+  "terrain": [
+    "elev_mean",
+    "elev_std",
+    "slope_mean",
+    "northness",
+    "eastness"
+  ],
+  "hydro": [
+    "twi",
+    "hand",
+    "river_frac"
+  ],
+  "spectral": [
+    "ndvi",
+    "bsi",
+    "clay_ratio",
+    "iron_ratio",
+    "n_clear"
+  ],
+  "climate": [
+    "bio01",
+    "bio12",
+    "bio15"
+  ],
+  "landcover": [
+    "bare",
+    "crops",
+    "grass",
+    "shrub",
+    "tree",
+    "urban",
+    "water_perm",
+    "water_seas",
+    "snow"
+  ],
+  "access": [
+    "travel_time"
+  ]
+}

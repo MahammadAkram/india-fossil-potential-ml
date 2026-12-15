@@ -1,0 +1,7 @@
+rule,statistic,value,result
+Sedimentary rock (ss/sc/sm) raises potential,mean SHAP of litho_major on ss/sc/sm,0.156,PASS
+Crystalline basement (mt/pa/pi/pb) lowers potential,mean SHAP of litho_major on mt/pa/pi/pb,-0.3,PASS
+Dense vegetation hides outcrops,"Spearman(ndvi, SHAP)",-0.404,PASS
+Bare ground exposes strata,"Spearman(bsi, SHAP)",-0.269,FAIL
+More siliciclastic rock -> higher potential,"Spearman(frac_ss, SHAP)",-0.717,FAIL
+Steeper terrain = active erosion / exposure,"Spearman(slope_mean, SHAP)",0.263,PASS

@@ -1,0 +1,17 @@
+,value
+occurrences,24874.0
+collections (localities/beds),2840.0
+distinct coordinates,1665.0
+references,862.0
+duplicate occurrence_no,0.0
+same taxon listed twice in a collection,58.0
+lat outside 6-38 N or lng outside 68-98 E,0.0
+missing lat/lng,0.0
+missing formation (%),32.4
+missing PBDB state (%),36.1
+missing genus (%),11.4
+ref_pubyr > 2027 (invalid),1.0
+median occurrences per collection,4.0
+max occurrences per collection,268.0
+share of occurrences at the top 1% of coordinates (%),27.5
+occurrences at the single busiest coordinate,3055.0

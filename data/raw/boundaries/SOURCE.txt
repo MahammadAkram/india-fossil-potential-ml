@@ -1,0 +1,10 @@
+India state / UT boundaries (28 states + 8 UTs), following the official Survey of India map
+(incl. full Jammu & Kashmir and Ladakh UT as per the 2019 reorganisation; Ladakh & J&K updated to
+the latest SOI map in Aug 2021, Ladakh features merged Oct 2021).
+Source: DataMeet community maps, https://github.com/datameet/maps  (States/Admin2.*)
+License: CC BY 4.0 (DataMeet). Downloaded 2026-11-10.
+Converted to india_states.geojson (NAME_1 = ST_NM) for the notebooks.
+Patch: small offshore islands (~190 km2: Andaman islets, Gulf of Kachchh / Khambhat islands incl.
+Piram Island, Sundarbans, Goa, etc.) omitted by DataMeet were copied from the previous GADM layer into
+their states (only polygons not touching the DataMeet outline, south of 30N, within 200 km of it; pieces of landlocked states excluded).
+Land/international boundaries are exactly DataMeet/SOI.

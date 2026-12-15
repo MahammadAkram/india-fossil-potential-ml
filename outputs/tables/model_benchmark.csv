@@ -1,0 +1,6 @@
+model,spatialCV_AUC,spatialCV_AUC_area,spatialCV_pAUC,spatialCV_CBI,spatialCV_TSS,spatialCV_Recall_top20,spatialCV_OR10,randomCV_AUC,AUC_inflation,LOBO_recall_top10_mean,LOBO_recall_top20_mean,LOBO_recall_top20_worst,temporal_recall_top20,temporal_AUC,plausibility_gap_pct
+M0_kaur,0.649,0.663,0.523,0.89,0.241,0.461,0.112,0.652,0.003,0.379,0.639,0.362,0.437,0.642,16.4
+M1_full,0.72,0.776,0.573,0.963,0.348,0.601,0.137,0.735,0.015,0.478,0.642,0.262,0.543,0.717,12.15
+RF,0.744,0.802,0.579,0.949,0.397,0.672,,0.762,0.018,0.555,0.731,0.488,0.563,0.741,7.85
+LGBM,0.744,0.798,0.587,0.973,0.397,0.672,,0.761,0.017,0.566,0.74,0.462,0.51,0.714,13.1
+Ensemble,0.741,0.797,0.573,0.927,0.389,0.657,,0.756,0.015,0.56,0.761,0.475,0.536,0.733,10.4

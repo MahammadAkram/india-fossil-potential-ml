@@ -1,0 +1,6 @@
+class,FPI_from,area_share_%,known_sites_%,sites_per_area
+very low (bottom 50%),0.0,50.0,2.4,0.05
+low (50-70%),0.505,20.0,7.1,0.36
+moderate (70-85%),0.663,15.0,12.9,0.86
+high (85-95%),0.803,10.0,29.1,2.91
+very high (top 5%),0.914,5.0,48.5,9.7

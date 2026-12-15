@@ -1,0 +1,75 @@
+{
+  "maxent_5km": {
+    "file": "maxent_5km.parquet",
+    "thinning_km": 5,
+    "kind": "background",
+    "bias": "kde",
+    "n_presence": 911,
+    "n_contrast": 10000
+  },
+  "pa1x5_5km": {
+    "file": "pa1x5_5km.parquet",
+    "thinning_km": 5,
+    "kind": "pseudo_absence",
+    "bias": "kde",
+    "n_presence": 911,
+    "n_contrast": 4555
+  },
+  "pa1x10_5km": {
+    "file": "pa1x10_5km.parquet",
+    "thinning_km": 5,
+    "kind": "pseudo_absence",
+    "bias": "kde",
+    "n_presence": 911,
+    "n_contrast": 9110
+  },
+  "maxent_10km": {
+    "file": "maxent_10km.parquet",
+    "thinning_km": 10,
+    "kind": "background",
+    "bias": "kde",
+    "n_presence": 674,
+    "n_contrast": 10000
+  },
+  "pa1x5_10km": {
+    "file": "pa1x5_10km.parquet",
+    "thinning_km": 10,
+    "kind": "pseudo_absence",
+    "bias": "kde",
+    "n_presence": 674,
+    "n_contrast": 3370
+  },
+  "pa1x10_10km": {
+    "file": "pa1x10_10km.parquet",
+    "thinning_km": 10,
+    "kind": "pseudo_absence",
+    "bias": "kde",
+    "n_presence": 674,
+    "n_contrast": 6740
+  },
+  "maxent_5km_kde_sqrt": {
+    "file": "maxent_5km_kde_sqrt.parquet",
+    "thinning_km": 5,
+    "kind": "background",
+    "bias": "kde_sqrt",
+    "n_presence": 911,
+    "n_contrast": 10000
+  },
+  "maxent_5km_access": {
+    "file": "maxent_5km_access.parquet",
+    "thinning_km": 5,
+    "kind": "background",
+    "bias": "access",
+    "n_presence": 911,
+    "n_contrast": 10000
+  },
+  "maxent_5km_uniform": {
+    "file": "maxent_5km_uniform.parquet",
+    "thinning_km": 5,
+    "kind": "background",
+    "bias": "uniform",
+    "n_presence": 911,
+    "n_contrast": 10000
+  },
+  "_main_bias": "kde"
+}

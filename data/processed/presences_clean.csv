@@ -1,0 +1,1459 @@
+cell_id,n_collections,n_occ,first_pubyr,max_ma,min_ma,era,formation,state,phylum,environment,lng,lat,block_id
+1271776,1,1,1976.0,56.0,33.9,Paleogene,,Ladakh,Angiospermae,fluvial-lacustrine indet.,76.1375,34.55416666666667,34076
+1275375,4,13,1990.0,27.3,23.04,Paleogene,Kargil,Ladakh,Chordata,fluvial-lacustrine indet.,76.12916666666666,34.545833333333334,34076
+1282581,1,8,1976.0,161.5,143.1,Jurassic,,Ladakh,Pteridophyta,fluvial-lacustrine indet.,76.17916666666667,34.52916666666667,34076
+1293161,1,5,1980.0,538.8,506.5,Pre-Permian Paleozoic,Lolab,Jammu & Kashmir,Arthropoda,marine indet.,74.34583333333333,34.50416666666667,34074
+1296739,1,1,1987.0,497.0,486.85,Pre-Permian Paleozoic,,Jammu & Kashmir,Arthropoda,marine indet.,74.1625,34.49583333333334,34074
+1311152,1,4,1982.0,506.5,497.0,Pre-Permian Paleozoic,,Jammu & Kashmir,Arthropoda,marine indet.,74.27083333333333,34.4625,34074
+1314750,1,1,1987.0,497.0,486.85,Pre-Permian Paleozoic,,Jammu & Kashmir,Arthropoda,marine indet.,74.25416666666666,34.454166666666666,34074
+1321957,1,9,1987.0,506.5,497.0,Pre-Permian Paleozoic,,Jammu & Kashmir,Arthropoda,marine indet.,74.3125,34.4375,34074
+1329333,1,9,1965.0,125.77,113.2,Cretaceous,,Ladakh,Mollusca,marine indet.,75.77916666666667,34.420833333333334,34075
+1339937,1,29,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,marginal marine indet.,74.14583333333333,34.395833333333336,34074
+1339953,1,54,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Ochrophyta,fluvial indet.,74.27916666666667,34.395833333333336,34074
+1372587,5,58,1997.0,174.7,83.6,Jurassic,Karamba,Ladakh,Radiozoa,basinal (siliceous),76.22916666666667,34.32083333333333,34076
+1376268,1,1,2021.0,100.5,66.0,Cretaceous,,Ladakh,Porifera,deep subtidal indet.,76.90416666666667,34.3125,34076
+1379869,1,1,2021.0,121.4,93.9,Cretaceous,Khalsi,Ladakh,Porifera,perireef or subreef,76.9125,34.30416666666667,34076
+1379873,1,2,2023.0,119.57,113.2,Cretaceous,Khalsi,Ladakh,Mollusca,shallow subtidal indet.,76.94583333333333,34.30416666666667,34076
+1390676,1,4,2023.0,119.57,113.2,Cretaceous,Khalsi,Ladakh,Mollusca,shallow subtidal indet.,76.97083333333333,34.27916666666667,34076
+1397652,1,1,1991.0,323.4,298.9,Pre-Permian Paleozoic,Gund,Jammu & Kashmir,Pteridophyta,fluvial indet.,75.10416666666667,34.2625,34075
+1401250,1,8,1991.0,358.86,323.4,Pre-Permian Paleozoic,Zewan,Jammu & Kashmir,Pteridophyta,fluvial indet.,75.0875,34.25416666666667,34075
+1401289,2,38,1991.0,0.774,0.0,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial indet.,75.4125,34.25416666666667,34075
+1422762,3,14,1976.0,635.0,0.0117,Quaternary,Dogra,Jammu & Kashmir,Angiospermae,fluvial indet.,74.35416666666667,34.204166666666666,34074
+1430012,7,45,1923.0,56.0,48.07,Paleogene,,Jammu & Kashmir,Mollusca,carbonate indet.,74.77083333333333,34.1875,34074
+1430301,1,1,2021.0,100.5,66.0,Cretaceous,,Ladakh,Porifera,deep subtidal indet.,77.17916666666667,34.1875,34077
+1451615,1,33,1991.0,2.58,0.0,Quaternary,,Jammu & Kashmir,Angiospermae,lacustrine indet.,74.79583333333333,34.1375,34074
+1455160,1,101,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial indet.,74.3375,34.12916666666667,34074
+1458825,1,9,1991.0,298.9,274.4,Permian,,Jammu & Kashmir,Peltaspermophyta,fluvial-lacustrine indet.,74.87916666666666,34.12083333333334,34074
+1458840,1,1,1987.0,259.51,254.14,Permian,,Jammu & Kashmir,Mollusca,marine indet.,75.00416666666666,34.12083333333334,34075
+1462364,1,44,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial indet.,74.37083333333334,34.1125,34074
+1466005,1,25,1991.0,2.58,0.0,Quaternary,,Jammu & Kashmir,Angiospermae,lacustrine indet.,74.7125,34.104166666666664,34074
+1466025,5,33,1932.0,293.52,290.1,Permian,Agglomeratic Slate,Jammu & Kashmir,Bryozoa,coastal indet.,74.87916666666666,34.104166666666664,34074
+1469625,3,17,1932.0,293.52,290.1,Permian,Agglomeratic Slate,Jammu & Kashmir,Brachiopoda,coastal indet.,74.87916666666666,34.09583333333333,34074
+1469626,4,37,1932.0,293.52,290.1,Permian,Agglomeratic Slate,Jammu & Kashmir,Brachiopoda,coastal indet.,74.8875,34.09583333333333,34074
+1473237,29,168,1973.0,298.9,248.1,Permian,Zewan,Jammu & Kashmir,Mollusca,marine indet.,74.97916666666667,34.0875,34074
+1476768,1,2,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial-lacustrine indet.,74.40416666666667,34.079166666666666,34074
+1476833,4,6,1915.0,254.14,251.902,Permian,Zewan,Jammu & Kashmir,Mollusca,marine indet.,74.94583333333333,34.079166666666666,34074
+1476835,1,1,1976.0,246.7,237.0,Triassic,,Jammu & Kashmir,Chordata,marine indet.,74.9625,34.079166666666666,34074
+1476837,20,69,1980.0,251.902,249.9,Permian,Khunamuh,Jammu & Kashmir,Chordata,marine indet.,74.97916666666667,34.079166666666666,34074
+1480480,1,3,1934.0,251.902,249.9,Permian,,Jammu & Kashmir,Mollusca,marine indet.,75.3375,34.07083333333333,34075
+1483957,1,56,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial indet.,74.3125,34.0625,34074
+1483964,1,25,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial-lacustrine indet.,74.37083333333334,34.0625,34074
+1484032,2,6,1905.0,290.1,283.3,Permian,Mamal,Jammu & Kashmir,Arthropoda,terrestrial indet.,74.9375,34.0625,34074
+1484073,1,2,1934.0,251.902,249.9,Permian,,Jammu & Kashmir,Mollusca,marine indet.,75.27916666666667,34.0625,34075
+1491228,1,15,1935.0,298.9,290.1,Permian,,Jammu & Kashmir,Chordata,terrestrial indet.,74.90416666666667,34.045833333333334,34074
+1491229,1,2,1976.0,298.9,274.4,Permian,,Jammu & Kashmir,Ginkgophyta,fluvial-lacustrine indet.,74.9125,34.045833333333334,34074
+1491277,1,1,1973.0,251.902,201.4,Permian,,Jammu & Kashmir,Mollusca,marine indet.,75.3125,34.045833333333334,34075
+1491402,15,20,1983.0,66.0,56.0,Paleogene,Spanboth,Ladakh,Chlorophyta,shallow subtidal indet.,76.35416666666667,34.045833333333334,34076
+1501961,1,5,1976.0,358.86,251.902,Pre-Permian Paleozoic,,Jammu & Kashmir,Peltaspermophyta,fluvial indet.,74.34583333333333,34.020833333333336,34074
+1505647,1,2,1976.0,246.7,237.0,Triassic,,Jammu & Kashmir,Chordata,marine indet.,75.0625,34.0125,34075
+1505677,1,22,1991.0,298.9,274.4,Permian,Mamal,Jammu & Kashmir,Peltaspermophyta,fluvial-lacustrine indet.,75.3125,34.0125,34075
+1505678,1,1,1976.0,298.9,251.902,Permian,,Jammu & Kashmir,Gymnospermae,fluvial-lacustrine indet.,75.32083333333333,34.0125,34075
+1512843,6,36,1915.0,259.51,251.902,Permian,Zewan,Jammu & Kashmir,Brachiopoda,marine indet.,75.02916666666667,33.99583333333334,33075
+1512851,1,1,1976.0,246.7,237.0,Triassic,,Jammu & Kashmir,Chordata,marine indet.,75.09583333333333,33.99583333333334,33075
+1512855,3,6,1934.0,251.902,237.0,Permian,,Jammu & Kashmir,Mollusca,marine indet.,75.12916666666666,33.99583333333334,33075
+1516430,1,1,2024.0,0.774,0.129,Quaternary,,Jammu & Kashmir,Chordata,terrestrial indet.,74.92083333333333,33.9875,33074
+1520039,2,10,1915.0,254.14,250.5,Permian,Zewan,Jammu & Kashmir,Brachiopoda,marine indet.,74.99583333333334,33.979166666666664,33074
+1523639,11,34,1976.0,259.51,254.14,Permian,Zewan,Jammu & Kashmir,Bryozoa,carbonate indet.,74.99583333333334,33.97083333333333,33074
+1541650,1,4,1991.0,323.4,298.9,Pre-Permian Paleozoic,Gund,Jammu & Kashmir,Pteridophyta,fluvial indet.,75.0875,33.92916666666667,33075
+1541666,1,1,1915.0,323.4,315.2,Pre-Permian Paleozoic,Fenestella Shales,Jammu & Kashmir,Brachiopoda,marine indet.,75.22083333333333,33.92916666666667,33075
+1545265,2,8,1915.0,323.4,315.2,Pre-Permian Paleozoic,Fenestella Shales,Jammu & Kashmir,Brachiopoda,marine indet.,75.2125,33.920833333333334,33075
+1545266,2,16,1915.0,323.4,315.2,Pre-Permian Paleozoic,Fenestella Shales,Jammu & Kashmir,Brachiopoda,marine indet.,75.22083333333333,33.920833333333334,33075
+1545269,1,8,1991.0,358.86,323.4,Pre-Permian Paleozoic,Zewan,Jammu & Kashmir,Pteridophyta,fluvial indet.,75.24583333333334,33.920833333333334,33075
+1548874,5,33,1915.0,323.4,315.2,Pre-Permian Paleozoic,Fenestella Shales,Jammu & Kashmir,Brachiopoda,marine indet.,75.2875,33.9125,33075
+1549165,1,1,1991.0,37.71,23.04,Paleogene,Hemis,Ladakh,Angiospermae,fluvial indet.,77.7125,33.9125,33077
+1556073,1,7,1915.0,323.4,315.2,Pre-Permian Paleozoic,Fenestella Shales,Jammu & Kashmir,Brachiopoda,marine indet.,75.27916666666667,33.895833333333336,33075
+1566850,2,3,1962.0,290.1,283.3,Permian,Mamal,Jammu & Kashmir,Arthropoda,lacustrine indet.,75.0875,33.87083333333334,33075
+1566868,1,1,1991.0,323.4,298.9,Pre-Permian Paleozoic,Gund,Jammu & Kashmir,Isoetophyta,fluvial-lacustrine indet.,75.2375,33.87083333333334,33075
+1566874,3,13,1915.0,358.86,346.7,Pre-Permian Paleozoic,Syringothyris Limestone,Jammu & Kashmir,Brachiopoda,carbonate indet.,75.2875,33.87083333333334,33075
+1566875,1,21,1982.0,358.86,346.7,Pre-Permian Paleozoic,,Jammu & Kashmir,Chordata,marine indet.,75.29583333333333,33.87083333333334,33075
+1566877,3,6,1915.0,358.86,346.7,Pre-Permian Paleozoic,Syringothyris Limestone,Jammu & Kashmir,Brachiopoda,carbonate indet.,75.3125,33.87083333333334,33075
+1570404,1,9,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial-lacustrine indet.,74.70416666666667,33.8625,33074
+1574007,1,2,2022.0,0.129,0.0117,Quaternary,,Jammu & Kashmir,Chordata,terrestrial indet.,74.72916666666667,33.854166666666664,33074
+1574069,4,11,1915.0,358.86,298.9,Pre-Permian Paleozoic,Syringothyris Limestone,Jammu & Kashmir,Brachiopoda,carbonate indet.,75.24583333333334,33.854166666666664,33075
+1577677,1,1,1991.0,382.31,358.86,Pre-Permian Paleozoic,Zewan,Jammu & Kashmir,Lycophyta,fluvial-lacustrine indet.,75.3125,33.84583333333333,33075
+1581250,1,14,1991.0,298.9,251.902,Permian,,Jammu & Kashmir,Peltaspermophyta,fluvial-lacustrine indet.,75.0875,33.8375,33075
+1581267,1,4,1915.0,323.4,315.2,Pre-Permian Paleozoic,Fenestella Shales,Jammu & Kashmir,Brachiopoda,marine indet.,75.22916666666667,33.8375,33075
+1592055,1,17,1991.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial-lacustrine indet.,75.12916666666666,33.8125,33075
+1599150,7,8,1983.0,56.0,33.9,Paleogene,Subathu,Jammu & Kashmir,Chordata,marine indet.,74.25416666666666,33.795833333333334,33074
+1599198,1,73,1976.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial indet.,74.65416666666667,33.795833333333334,33074
+1606471,1,9,1991.0,358.86,323.4,Pre-Permian Paleozoic,Zewan,Jammu & Kashmir,Pteridophyta,fluvial indet.,75.2625,33.77916666666667,33075
+1613531,1,1,1976.0,23.04,5.333,Paleogene,,Jammu & Kashmir,Angiospermae,fluvial-lacustrine indet.,74.09583333333333,33.7625,33074
+1613676,1,3,1915.0,358.86,346.7,Pre-Permian Paleozoic,Syringothyris Limestone,Jammu & Kashmir,Brachiopoda,carbonate indet.,75.30416666666666,33.7625,33075
+1613677,1,1,1915.0,358.86,346.7,Pre-Permian Paleozoic,Syringothyris Limestone,Jammu & Kashmir,Brachiopoda,carbonate indet.,75.3125,33.7625,33075
+1624478,1,1,1915.0,358.86,346.7,Pre-Permian Paleozoic,Syringothyris Limestone,Jammu & Kashmir,Brachiopoda,carbonate indet.,75.32083333333333,33.7375,33075
+1638781,1,4,1976.0,358.86,251.902,Pre-Permian Paleozoic,,Jammu & Kashmir,Peltaspermophyta,fluvial indet.,74.5125,33.704166666666666,33074
+1646015,1,59,1991.0,2.58,0.0117,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial indet.,74.79583333333333,33.6875,33074
+1649619,1,29,1991.0,2.58,0.0,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial indet.,74.82916666666667,33.67916666666667,33074
+1653200,1,38,1991.0,2.58,0.0,Quaternary,,Jammu & Kashmir,Angiospermae,fluvial indet.,74.67083333333333,33.670833333333334,33074
+1678492,1,1,1991.0,298.9,251.902,Permian,,Jammu & Kashmir,Ginkgophyta,fluvial-lacustrine indet.,75.4375,33.6125,33075
+1692851,3,11,1974.0,251.902,250.5,Permian,,Jammu & Kashmir,Mollusca,marine indet.,75.09583333333333,33.579166666666666,33075
+1707258,1,1,1974.0,251.902,250.5,Permian,,Jammu & Kashmir,Mollusca,marine indet.,75.15416666666667,33.545833333333334,33075
+1714455,1,8,1976.0,358.86,251.902,Pre-Permian Paleozoic,,Jammu & Kashmir,Peltaspermophyta,fluvial-lacustrine indet.,75.12916666666666,33.52916666666667,33075
+1721636,1,1,1991.0,298.9,274.4,Permian,,Jammu & Kashmir,Ginkgophyta,fluvial-lacustrine indet.,74.97083333333333,33.5125,33074
+1728859,1,2,1991.0,323.4,298.9,Pre-Permian Paleozoic,Gund,Jammu & Kashmir,Lycophyta,fluvial-lacustrine indet.,75.1625,33.49583333333334,33075
+1779598,1,1,1991.0,15.98,11.63,Neogene,Kargil,Ladakh,Angiospermae,fluvial indet.,77.9875,33.37916666666666,33077
+1826180,1,5,1976.0,298.9,290.1,Permian,,Jammu & Kashmir,Peltaspermophyta,fluvial indet.,76.17083333333333,33.270833333333336,33076
+1836762,1,1,1973.0,48.07,41.03,Paleogene,Subathu,Jammu & Kashmir,Chordata,terrestrial indet.,74.35416666666667,33.24583333333334,33074
+1836764,3,13,1971.0,48.07,23.04,Paleogene,Subathu,Jammu & Kashmir,Chordata,terrestrial indet.,74.37083333333334,33.24583333333334,33074
+1836765,1,2,1987.0,56.0,48.07,Paleogene,Subathu,Jammu & Kashmir,Chordata,marine indet.,74.37916666666666,33.24583333333334,33074
+1837099,6,21,2009.0,506.5,497.0,Pre-Permian Paleozoic,Parahio,Ladakh,Arthropoda,marine indet.,77.1625,33.24583333333334,33077
+1837159,1,5,1987.0,237.0,227.3,Triassic,Zozar,Ladakh,Bryozoa,shallow subtidal indet.,77.6625,33.24583333333334,33077
+1840363,1,2,1971.0,48.07,41.03,Paleogene,Subathu,Jammu & Kashmir,Chordata,terrestrial indet.,74.3625,33.2375,33074
+1840365,1,2,1973.0,48.07,41.03,Paleogene,Subathu,Jammu & Kashmir,Chordata,terrestrial indet.,74.37916666666666,33.2375,33074
+1840369,1,3,1971.0,48.07,37.71,Paleogene,Subathu,Jammu & Kashmir,Chordata,fluvial indet.,74.4125,33.2375,33074
+1840845,1,15,1984.0,83.6,66.0,Cretaceous,,Ladakh,Cnidaria,perireef or subreef,78.37916666666666,33.2375,33078
+1843970,1,1,1983.0,48.07,37.71,Paleogene,Subathu,Jammu & Kashmir,Foraminifera,marine indet.,74.42083333333333,33.229166666666664,33074
+1844436,1,1,1991.0,23.04,5.333,Paleogene,Liyan,Ladakh,Angiospermae,fluvial indet.,78.30416666666667,33.229166666666664,33078
+1847568,1,2,1973.0,48.07,41.03,Paleogene,Subathu,Jammu & Kashmir,Chordata,terrestrial indet.,74.40416666666667,33.22083333333333,33074
+1854777,1,7,1985.0,56.0,48.07,Paleogene,Subathu,Jammu & Kashmir,Chordata,fluvial indet.,74.47916666666667,33.204166666666666,33074
+1869501,1,1,1985.0,259.51,254.14,Permian,Gungri,Ladakh,Brachiopoda,marine indet.,77.17916666666667,33.170833333333334,33077
+1869502,3,4,2009.0,506.5,497.0,Pre-Permian Paleozoic,Kurgiakh,Ladakh,Arthropoda,marine indet.,77.1875,33.170833333333334,33077
+1876702,4,29,2009.0,506.5,497.0,Pre-Permian Paleozoic,Karsha,Ladakh,Arthropoda,carbonate indet.,77.1875,33.15416666666667,33077
+1898464,1,2,2003.0,37.71,33.9,Paleogene,Liyan,Ladakh,Angiospermae,terrestrial indet.,78.5375,33.104166666666664,33078
+1916307,1,18,1998.0,506.5,497.0,Pre-Permian Paleozoic,Kunzam La,Ladakh,Arthropoda,marine indet.,77.22916666666667,33.0625,33077
+1916310,1,14,2009.0,506.5,497.0,Pre-Permian Paleozoic,Kurgiakh,Ladakh,Arthropoda,marine indet.,77.25416666666666,33.0625,33077
+1923507,1,1,2009.0,506.5,497.0,Pre-Permian Paleozoic,Parahio,Ladakh,Arthropoda,marine indet.,77.22916666666667,33.045833333333334,33077
+1927118,1,1,1985.0,259.51,254.14,Permian,Gungri,Ladakh,Brachiopoda,marine indet.,77.32083333333333,33.0375,33077
+1941523,1,5,1993.0,293.52,290.1,Permian,Chumik,Ladakh,Brachiopoda,marine indet.,77.3625,33.00416666666666,33077
+1945126,6,28,1993.0,293.52,290.1,Permian,Chumik,Ladakh,Mollusca,marine indet.,77.3875,32.99583333333334,32077
+1970545,1,13,1991.0,174.7,143.1,Jurassic,,Ladakh,Gymnospermae,fluvial indet.,79.2125,32.9375,32079
+2002959,1,5,1991.0,161.5,143.1,Jurassic,,Ladakh,Gymnospermae,fluvial indet.,79.32916666666667,32.8625,32079
+2009767,1,1,1990.0,249.9,246.7,Triassic,Dalmon,Himachal Pradesh,Chordata,marine indet.,76.0625,32.84583333333333,32076
+2024084,1,37,1979.0,15.98,11.63,Neogene,Chinji,Jammu & Kashmir,Chordata,fluvial indet.,75.37083333333334,32.8125,32075
+2031229,1,1,1977.0,3.6,2.58,Neogene,Nagrota,Jammu & Kashmir,Chordata,"""floodplain""",74.9125,32.795833333333334,32074
+2038473,1,5,2022.0,15.98,11.63,Neogene,,Jammu & Kashmir,Chordata,terrestrial indet.,75.27916666666667,32.77916666666667,32075
+2045688,1,1,2022.0,15.98,11.63,Neogene,,Jammu & Kashmir,Chordata,terrestrial indet.,75.40416666666667,32.7625,32075
+2052877,1,1,2017.0,23.04,5.333,Paleogene,,Jammu & Kashmir,Chordata,terrestrial indet.,75.3125,32.74583333333334,32075
+2060026,1,1,1976.0,5.333,2.58,Neogene,Upper,Jammu & Kashmir,Angiospermae,fluvial-lacustrine indet.,74.8875,32.729166666666664,32074
+2063624,1,1,1976.0,5.333,2.58,Neogene,Upper,Jammu & Kashmir,Angiospermae,fluvial-lacustrine indet.,74.87083333333334,32.72083333333333,32074
+2070821,2,29,2004.0,3.6,2.58,Neogene,Nagrota,Jammu & Kashmir,Chordata,terrestrial indet.,74.84583333333333,32.704166666666666,32074
+2070822,3,10,2001.0,11.63,2.58,Neogene,Uttarbaini,Jammu & Kashmir,Chordata,fine channel fill,74.85416666666667,32.704166666666666,32074
+2070858,1,1,2001.0,11.1,9.67,Neogene,Mansar,Jammu & Kashmir,Chordata,fluvial-lacustrine indet.,75.15416666666667,32.704166666666666,32075
+2078334,1,2,1978.0,298.9,251.902,Permian,Kuling,Himachal Pradesh,Mollusca,marine indet.,77.45416666666667,32.6875,32077
+2139366,1,65,1991.0,2.58,0.0,Quaternary,,Himachal Pradesh,Angiospermae,lacustrine indet.,76.05416666666667,32.545833333333334,32076
+2160900,8,30,1986.0,56.0,37.71,Paleogene,Subathu,Jammu & Kashmir,Chordata,marine indet.,75.50416666666666,32.49583333333334,32075
+2182546,1,4,2023.0,11.63,5.333,Neogene,Siwalik,Punjab,Chordata,terrestrial indet.,75.8875,32.44583333333333,32075
+2186367,3,10,1998.0,323.4,307.0,Pre-Permian Paleozoic,Fenestella Shale,Himachal Pradesh,Brachiopoda,deep subtidal shelf,77.72916666666667,32.4375,32077
+2186370,22,52,1903.0,323.4,248.1,Triassic,Mikin,Himachal Pradesh,Mollusca,offshore indet.,77.75416666666666,32.4375,32077
+2193596,1,2,1985.0,215.38,211.18,Triassic,Nimaloksa,Himachal Pradesh,Cnidaria,"reef, buildup or bioherm",77.97083333333333,32.420833333333334,32077
+2193610,4,22,2007.0,149.2,137.05,Cretaceous,Giumal Sandstone,Himachal Pradesh,Mollusca,marine indet.,78.0875,32.420833333333334,32078
+2196913,1,8,2015.0,2.58,0.774,Quaternary,Pinjor,Jammu & Kashmir,Chordata,terrestrial indet.,75.6125,32.4125,32075
+2215154,1,12,1986.0,432.9,426.7,Pre-Permian Paleozoic,Takche,Himachal Pradesh,Cnidaria,shallow subtidal indet.,77.62083333333334,32.37083333333334,32077
+2218773,1,3,1907.0,246.7,241.464,Triassic,,Himachal Pradesh,Mollusca,marine indet.,77.77916666666667,32.3625,32077
+2225906,1,49,1991.0,0.0117,0.0,Quaternary,,Himachal Pradesh,Angiospermae,fluvial-lacustrine indet.,77.22083333333333,32.34583333333333,32077
+2225954,1,43,1991.0,0.0117,0.0,Quaternary,,Himachal Pradesh,Angiospermae,fluvial indet.,77.62083333333334,32.34583333333333,32077
+2240393,6,46,1997.0,161.5,143.1,Jurassic,Spiti Shale,Himachal Pradesh,Mollusca,offshore,77.94583333333333,32.3125,32077
+2240403,2,4,2017.0,137.05,132.6,Cretaceous,Giumal,Himachal Pradesh,Mollusca,marine indet.,78.02916666666667,32.3125,32078
+2251183,1,1,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Mollusca,marine indet.,77.8625,32.2875,32077
+2251207,1,4,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Brachiopoda,marine indet.,78.0625,32.2875,32078
+2254802,9,56,1997.0,161.5,141.0,Jurassic,Spiti Shale,Himachal Pradesh,Mollusca,offshore,78.02083333333333,32.27916666666667,32078
+2258329,3,9,2023.0,486.85,419.62,Pre-Permian Paleozoic,Takche,Himachal Pradesh,Chlorophyta,marginal marine indet.,77.4125,32.270833333333336,32077
+2272803,1,16,1985.0,215.38,211.18,Triassic,Nimaloksa,Himachal Pradesh,Cnidaria,"reef, buildup or bioherm",78.02916666666667,32.2375,32078
+2272807,1,49,1907.0,246.7,241.464,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.0625,32.2375,32078
+2276196,1,1,2006.0,23.04,15.98,Paleogene,upper Dharmsala Range,Himachal Pradesh,Chordata,terrestrial indet.,76.30416666666667,32.229166666666664,32076
+2283594,3,3,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Mollusca,marine indet.,77.95416666666667,32.2125,32077
+2290809,2,4,1897.0,248.1,241.464,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.07916666666667,32.19583333333333,32078
+2301627,1,2,1934.0,250.5,249.9,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.22916666666667,32.170833333333334,32078
+2308829,7,19,2018.0,250.5,249.9,Triassic,Mikin,Himachal Pradesh,Mollusca,carbonate indet.,78.24583333333334,32.15416666666667,32078
+2308830,1,5,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Mollusca,marine indet.,78.25416666666666,32.15416666666667,32078
+2312428,1,26,1907.0,246.7,241.464,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.2375,32.145833333333336,32078
+2312429,9,21,2018.0,250.5,248.1,Triassic,Mikin,Himachal Pradesh,Mollusca,carbonate indet.,78.24583333333334,32.145833333333336,32078
+2330192,1,4,1878.0,5.333,0.0117,Neogene,,Himachal Pradesh,Chordata,terrestrial indet.,76.27083333333333,32.104166666666664,32076
+2334019,1,23,1985.0,215.38,211.18,Triassic,Nimaloksa,Himachal Pradesh,Porifera,"reef, buildup or bioherm",78.1625,32.09583333333333,32078
+2334046,1,1,1907.0,246.7,241.464,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.3875,32.09583333333333,32078
+2341206,1,2,1972.0,251.902,250.5,Permian,,Himachal Pradesh,Mollusca,,78.05416666666667,32.079166666666666,32078
+2341210,1,3,1972.0,251.902,250.5,Permian,,Himachal Pradesh,Mollusca,,78.0875,32.079166666666666,32078
+2341219,2,11,1897.0,251.902,250.5,Permian,,Himachal Pradesh,Mollusca,,78.1625,32.079166666666666,32078
+2341226,1,15,1896.0,241.464,237.0,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.22083333333333,32.079166666666666,32078
+2341227,1,1,2005.0,227.3,205.7,Triassic,Nunuluka,Himachal Pradesh,Mollusca,open shallow subtidal,78.22916666666667,32.079166666666666,32078
+2344849,1,17,1976.0,358.86,323.4,Pre-Permian Paleozoic,Gund,Himachal Pradesh,Pteridophyta,marginal marine indet.,78.4125,32.07083333333333,32078
+2351790,1,2,1991.0,23.04,2.58,Paleogene,Tatrot,Himachal Pradesh,Angiospermae,fluvial indet.,76.25416666666666,32.05416666666667,32076
+2352037,1,7,1903.0,323.4,315.2,Pre-Permian Paleozoic,Fenestella Shales,Himachal Pradesh,Brachiopoda,marine indet.,78.3125,32.05416666666667,32078
+2352038,3,12,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Brachiopoda,marine indet.,78.32083333333333,32.05416666666667,32078
+2352046,1,1,1907.0,246.7,241.464,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.3875,32.05416666666667,32078
+2355610,11,27,1903.0,259.51,249.9,Triassic,Mikin,Himachal Pradesh,Mollusca,carbonate indet.,78.0875,32.045833333333334,32078
+2355638,1,1,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Brachiopoda,marine indet.,78.32083333333333,32.045833333333334,32078
+2359199,1,3,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Brachiopoda,marine indet.,77.99583333333334,32.0375,32077
+2359210,7,18,2018.0,250.5,248.1,Triassic,Mikin,Himachal Pradesh,Mollusca,carbonate indet.,78.0875,32.0375,32078
+2359211,1,1,2016.0,250.5,248.1,Triassic,Mikin,Himachal Pradesh,Chordata,marine indet.,78.09583333333333,32.0375,32078
+2359230,1,1,1903.0,259.51,254.14,Permian,,Himachal Pradesh,Brachiopoda,marine indet.,78.25416666666666,32.0375,32078
+2359233,1,1,1903.0,259.51,254.14,Permian,,Himachal Pradesh,Brachiopoda,marine indet.,78.27916666666667,32.0375,32078
+2359237,2,10,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Brachiopoda,marine indet.,78.3125,32.0375,32078
+2359238,1,1,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Mollusca,marine indet.,78.32083333333333,32.0375,32078
+2359245,1,5,1907.0,246.7,241.464,Triassic,,Himachal Pradesh,Brachiopoda,marine indet.,78.37916666666666,32.0375,32078
+2362788,5,17,2009.0,506.5,497.0,Pre-Permian Paleozoic,Parahio,Himachal Pradesh,Arthropoda,carbonate indet.,77.90416666666667,32.02916666666667,32077
+2362789,10,23,2009.0,506.5,497.0,Pre-Permian Paleozoic,Parahio,Himachal Pradesh,Arthropoda,carbonate indet.,77.9125,32.02916666666667,32077
+2362800,1,14,1986.0,432.9,426.7,Pre-Permian Paleozoic,Takche,Himachal Pradesh,Cnidaria,"reef, buildup or bioherm",78.00416666666666,32.02916666666667,32078
+2362810,12,20,2012.0,249.9,248.1,Triassic,Mikin,Himachal Pradesh,Mollusca,offshore indet.,78.0875,32.02916666666667,32078
+2366187,1,1,1991.0,15.98,11.63,Neogene,Lower,Himachal Pradesh,Angiospermae,fluvial indet.,76.22916666666667,32.020833333333336,32076
+2366448,1,1,1907.0,246.7,241.464,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.40416666666667,32.020833333333336,32078
+2369780,1,1,2016.0,5.333,3.6,Neogene,Tatrot,Himachal Pradesh,Chordata,terrestrial indet.,76.17083333333333,32.0125,32076
+2369992,5,13,2009.0,506.5,497.0,Pre-Permian Paleozoic,Parahio,Himachal Pradesh,Arthropoda,carbonate indet.,77.9375,32.0125,32077
+2370006,10,76,2006.0,449.5,254.14,Pre-Permian Paleozoic,Pin,Himachal Pradesh,Bryozoa,shallow subtidal indet.,78.05416666666667,32.0125,32078
+2370010,4,6,2016.0,250.5,249.9,Triassic,Mikin,Himachal Pradesh,Mollusca,carbonate indet.,78.0875,32.0125,32078
+2373644,1,1,1915.0,237.0,233.6,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.37083333333334,32.00416666666666,32078
+2377200,1,6,1996.0,506.5,497.0,Pre-Permian Paleozoic,,Himachal Pradesh,Arthropoda,marine indet.,78.00416666666666,31.995833333333334,31078
+2377219,1,5,1972.0,251.902,250.5,Permian,,Himachal Pradesh,Mollusca,,78.1625,31.995833333333334,31078
+2384400,10,25,1907.0,250.5,241.464,Triassic,Mikin,Himachal Pradesh,Mollusca,carbonate indet.,78.00416666666666,31.979166666666668,31078
+2388002,6,12,1903.0,259.51,246.7,Triassic,Mikin,Himachal Pradesh,Mollusca,offshore,78.02083333333333,31.97083333333333,31078
+2388006,1,16,1986.0,432.9,426.7,Pre-Permian Paleozoic,Takche,Himachal Pradesh,Cnidaria,"reef, buildup or bioherm",78.05416666666667,31.97083333333333,31078
+2391602,37,136,1903.0,358.86,246.7,Triassic,Mikin,Himachal Pradesh,Mollusca,offshore,78.02083333333333,31.9625,31078
+2391603,18,52,1903.0,259.51,243.33,Triassic,Mirkin,Himachal Pradesh,Mollusca,offshore indet.,78.02916666666667,31.9625,31078
+2395202,43,93,2012.0,249.9,248.1,Triassic,Mikin,Himachal Pradesh,Mollusca,offshore indet.,78.02083333333333,31.954166666666666,31078
+2395203,1,43,1907.0,246.7,241.464,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.02916666666667,31.954166666666666,31078
+2395204,1,1,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Brachiopoda,marine indet.,78.0375,31.954166666666666,31078
+2398592,1,16,1976.0,23.04,2.58,Paleogene,Lower,Himachal Pradesh,Angiospermae,marine indet.,76.27083333333333,31.945833333333333,31076
+2398804,1,1,1903.0,358.86,346.7,Pre-Permian Paleozoic,Lipak,Himachal Pradesh,Brachiopoda,marine indet.,78.0375,31.945833333333333,31078
+2402401,2,15,1897.0,251.902,246.7,Triassic,,Himachal Pradesh,Mollusca,marine indet.,78.0125,31.9375,31078
+2409614,6,13,2008.0,449.5,443.1,Pre-Permian Paleozoic,Pin,Himachal Pradesh,Arthropoda,shallow subtidal indet.,78.12083333333334,31.920833333333334,31078
+2409619,1,5,1972.0,251.902,250.5,Permian,,Himachal Pradesh,Mollusca,,78.1625,31.920833333333334,31078
+2412997,1,1,1976.0,23.04,5.333,Paleogene,Middle,Himachal Pradesh,Angiospermae,fluvial indet.,76.3125,31.9125,31076
+2427398,1,3,1991.0,23.04,5.333,Paleogene,Chinji,Himachal Pradesh,Angiospermae,fluvial indet.,76.32083333333333,31.879166666666666,31076
+2445626,2,3,1903.0,259.51,254.14,Permian,Gungri,Himachal Pradesh,Brachiopoda,marine indet.,78.22083333333333,31.8375,31078
+2449249,1,8,1985.0,215.38,211.18,Triassic,Nimaloksa,Himachal Pradesh,Cnidaria,"reef, buildup or bioherm",78.4125,31.829166666666666,31078
+2452870,1,15,1986.0,432.9,426.7,Pre-Permian Paleozoic,Manchap,Himachal Pradesh,Cnidaria,"reef, buildup or bioherm",78.5875,31.820833333333333,31078
+2503047,1,1,2025.0,59.24,48.07,Paleogene,Subathu,Himachal Pradesh,Pteridophyta,marine indet.,76.72916666666667,31.704166666666666,31076
+2531860,1,107,1991.0,2.58,0.0,Quaternary,,Himachal Pradesh,Angiospermae,lacustrine indet.,76.8375,31.6375,31076
+2546490,1,28,1986.0,432.9,426.7,Pre-Permian Paleozoic,Manchap,Himachal Pradesh,Cnidaria,"reef, buildup or bioherm",78.75416666666666,31.604166666666668,31078
+2557270,1,2,1985.0,215.38,211.18,Triassic,Nimaloksa,Himachal Pradesh,Cnidaria,"reef, buildup or bioherm",78.5875,31.579166666666666,31078
+2578631,5,7,2025.0,11.63,5.333,Neogene,Nahan Sandstone,Himachal Pradesh,Chordata,terrestrial indet.,76.59583333333333,31.52916666666667,31076
+2578635,4,12,1968.0,23.04,5.333,Neogene,Dhok Pathan,Himachal Pradesh,Chordata,terrestrial indet.,76.62916666666666,31.52916666666667,31076
+2578639,1,7,1977.0,11.63,5.333,Neogene,,Himachal Pradesh,Chordata,fluvial indet.,76.6625,31.52916666666667,31076
+2697463,1,1,1991.0,23.04,5.333,Paleogene,,Himachal Pradesh,Angiospermae,fluvial indet.,76.8625,31.254166666666666,31076
+2708308,1,4,1976.0,635.0,538.8,Precambrian,Lower,Himachal Pradesh,NO_PHYLUM_SPECIFIED,carbonate indet.,77.2375,31.229166666666668,31077
+2722530,1,1,2018.0,3.6,2.58,Neogene,Sînpetru,Punjab,Chordata,terrestrial indet.,75.75416666666666,31.195833333333333,31075
+2726311,1,1,1976.0,635.0,538.8,Precambrian,Upper,Himachal Pradesh,NO_PHYLUM_SPECIFIED,carbonate indet.,77.2625,31.1875,31077
+2744276,2,20,1937.0,48.07,41.03,Paleogene,,Himachal Pradesh,Mollusca,marine indet.,76.97083333333333,31.145833333333332,31076
+2744321,1,1,1976.0,635.0,538.8,Precambrian,,Himachal Pradesh,NO_PHYLUM_SPECIFIED,carbonate indet.,77.34583333333333,31.145833333333332,31077
+2755112,1,2,1976.0,635.0,538.8,Precambrian,Lower,Himachal Pradesh,NO_PHYLUM_SPECIFIED,carbonate indet.,77.27083333333333,31.120833333333334,31077
+2758546,1,1,1876.0,23.04,2.58,Paleogene,,Punjab,Chordata,terrestrial indet.,75.8875,31.1125,31075
+2776680,1,4,2013.0,59.24,56.0,Paleogene,Kakara,Himachal Pradesh,Foraminifera,coastal indet.,77.00416666666666,31.070833333333333,31077
+2801847,1,11,1991.0,15.98,11.63,Neogene,Lower,Himachal Pradesh,Angiospermae,fluvial indet.,76.72916666666667,31.0125,31076
+2812641,1,3,2015.0,2.58,0.774,Quaternary,Pinjor,Himachal Pradesh,Chordata,terrestrial indet.,76.67916666666667,30.9875,30076
+2812677,4,38,1984.0,56.0,37.71,Paleogene,Subathu,Himachal Pradesh,Chordata,marine indet.,76.97916666666667,30.9875,30076
+2816277,1,2,1980.0,56.0,48.07,Paleogene,Subathu,Himachal Pradesh,Chordata,carbonate indet.,76.97916666666667,30.979166666666668,30076
+2819882,11,21,1983.0,56.0,37.71,Paleogene,Subathu,Himachal Pradesh,Foraminifera,marine indet.,77.02083333333333,30.97083333333333,30077
+2820224,2,14,1972.0,251.902,250.5,Permian,,Uttarakhand,Foraminifera,carbonate indet.,79.87083333333334,30.97083333333333,30079
+2823477,2,11,2004.0,56.0,41.03,Paleogene,Subathu,Himachal Pradesh,Chordata,"""floodplain""",76.97916666666667,30.9625,30076
+2823479,1,7,1981.0,56.0,41.03,Paleogene,Subathu,Himachal Pradesh,Chordata,fluvial indet.,76.99583333333334,30.9625,30076
+2823823,4,30,1897.0,259.51,246.7,Permian,Productus Shale,Uttarakhand,Mollusca,marine indet.,79.8625,30.9625,30079
+2823824,5,26,1865.0,259.51,227.3,Triassic,,Uttarakhand,Brachiopoda,carbonate indet.,79.87083333333334,30.9625,30079
+2830647,1,2,2022.0,3.6,0.774,Neogene,Pinjor,Punjab,Chordata,terrestrial indet.,76.72916666666667,30.945833333333333,30076
+2834295,1,1,1991.0,298.9,251.902,Permian,Infra-Krol,Himachal Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,77.12916666666666,30.9375,30077
+2841445,1,2,2022.0,3.6,0.774,Neogene,Pinjor,Punjab,Chordata,terrestrial indet.,76.7125,30.920833333333334,30076
+2848675,2,2,1976.0,56.0,5.333,Paleogene,,Himachal Pradesh,Angiospermae,fluvial-lacustrine indet.,76.9625,30.90416666666667,30076
+2848691,1,5,2013.0,59.24,56.0,Paleogene,Kakara,Himachal Pradesh,Foraminifera,coastal indet.,77.09583333333333,30.90416666666667,30077
+2852244,1,1,2022.0,3.6,0.774,Neogene,Pinjor,Punjab,Chordata,terrestrial indet.,76.70416666666667,30.895833333333332,30076
+2852289,1,5,1979.0,48.07,37.71,Paleogene,,Himachal Pradesh,Chordata,marine indet.,77.07916666666667,30.895833333333332,30077
+2855848,1,5,1961.0,5.333,0.0117,Neogene,,Punjab,Chordata,terrestrial indet.,76.7375,30.8875,30076
+2859474,1,5,1991.0,23.04,15.98,Paleogene,Lower,Himachal Pradesh,Angiospermae,fluvial indet.,76.95416666666667,30.879166666666666,30076
+2866656,1,1,2022.0,3.6,0.774,Neogene,Pinjor,Punjab,Chordata,terrestrial indet.,76.80416666666667,30.8625,30076
+2870250,1,7,2022.0,3.6,0.774,Neogene,Pinjor,Punjab,Chordata,terrestrial indet.,76.75416666666666,30.854166666666668,30076
+2870640,10,91,1896.0,251.902,205.7,Triassic,,Uttarakhand,Mollusca,carbonate indet.,80.00416666666666,30.854166666666668,30080
+2873853,1,1,1971.0,2.58,0.129,Quaternary,Pinjor,Punjab,Chordata,terrestrial indet.,76.77916666666667,30.84583333333333,30076
+2877480,1,3,1976.0,23.04,15.98,Paleogene,,Himachal Pradesh,Angiospermae,fluvial-lacustrine indet.,77.00416666666666,30.8375,30077
+2881060,1,1,2018.0,3.6,2.58,Neogene,,Punjab,Chordata,terrestrial indet.,76.8375,30.829166666666666,30076
+2881438,6,46,1880.0,251.902,250.5,Permian,,Uttarakhand,Mollusca,offshore indet.,79.9875,30.829166666666666,30079
+2888266,1,4,1976.0,3.6,2.58,Neogene,Tatrot,Haryana,Charophyta,fluvial indet.,76.8875,30.8125,30076
+2902664,1,1,2018.0,2.58,0.774,Quaternary,Pinjor,Haryana,Chordata,terrestrial indet.,76.87083333333334,30.77916666666667,30076
+2906265,1,1,1969.0,2.58,0.774,Quaternary,Pinjor,Haryana,Chordata,fluvial indet.,76.87916666666666,30.770833333333332,30076
+2913468,1,1,2010.0,3.6,2.58,Neogene,Pinjor,Haryana,Arthropoda,fluvial indet.,76.90416666666667,30.754166666666666,30076
+2917061,1,1,1991.0,3.6,0.129,Neogene,Upper,Haryana,Angiospermae,fluvial indet.,76.84583333333333,30.745833333333334,30076
+2920517,1,1,1880.0,23.04,2.58,Paleogene,,Punjab,Chordata,terrestrial indet.,75.64583333333333,30.7375,30075
+2920653,3,53,1933.0,3.6,0.774,Neogene,Tatrot,Chandigarh,Chordata,fluvial indet.,76.77916666666667,30.7375,30076
+2920669,2,2,1836.0,3.6,0.774,Quaternary,Pinjor,Haryana,Chordata,terrestrial indet.,76.9125,30.7375,30076
+2921042,1,2,1984.0,241.464,237.0,Triassic,Kalapani limestone,Uttarakhand,Chordata,carbonate indet.,80.02083333333333,30.7375,30080
+2921059,1,2,1896.0,237.0,201.4,Triassic,,Uttarakhand,Echinodermata,marine indet.,80.1625,30.7375,30080
+2927932,1,3,1983.0,635.0,538.8,Precambrian,Kauriyala,Himachal Pradesh,Cyanobacteria,carbonate indet.,77.4375,30.72083333333333,30077
+2931472,1,8,1847.0,3.6,0.129,Neogene,,Haryana,Chordata,terrestrial indet.,76.9375,30.7125,30076
+2931863,1,44,1903.0,259.51,251.902,Permian,,Uttarakhand,Brachiopoda,carbonate indet.,80.19583333333333,30.7125,30080
+2935065,1,2,1997.0,5.333,2.58,Neogene,Pinjor,Haryana,Chordata,terrestrial indet.,76.87916666666666,30.704166666666666,30076
+2935092,1,1,1876.0,23.04,5.333,Paleogene,,Haryana,Chordata,terrestrial indet.,77.10416666666667,30.704166666666666,30077
+2938703,1,2,2007.0,3.6,2.58,Neogene,Pinjor,Himachal Pradesh,Chordata,terrestrial indet.,77.19583333333333,30.695833333333333,30077
+2939040,2,9,1896.0,237.0,205.7,Triassic,,Uttarakhand,Mollusca,carbonate indet.,80.00416666666666,30.695833333333333,30080
+2942290,1,1,1976.0,635.0,538.8,Precambrian,Tundapatthar,Haryana,NO_PHYLUM_SPECIFIED,carbonate indet.,77.0875,30.6875,30077
+2945879,1,6,2014.0,3.6,2.58,Neogene,Tatrot,Haryana,Chordata,fluvial indet.,76.99583333333334,30.679166666666667,30076
+2949467,1,7,1997.0,5.333,2.58,Neogene,Pinjor,Haryana,Chordata,terrestrial indet.,76.89583333333333,30.670833333333334,30076
+2949855,6,102,1896.0,248.1,205.7,Triassic,,Uttarakhand,Mollusca,carbonate indet.,80.12916666666666,30.670833333333334,30080
+2971158,1,4,2004.0,635.0,538.8,Precambrian,Kauriyala,Himachal Pradesh,NO_PHYLUM_SPECIFIED,marine indet.,77.65416666666667,30.620833333333334,30077
+2978333,1,56,1991.0,2.58,0.0,Quaternary,,Himachal Pradesh,Angiospermae,lacustrine indet.,77.44583333333333,30.604166666666668,30077
+2985561,1,10,1999.0,1000.0,538.8,Precambrian,Tal,Himachal Pradesh,NO_PHYLUM_SPECIFIED,offshore indet.,77.67916666666667,30.5875,30077
+2989159,1,28,1991.0,0.0117,0.0,Quaternary,,Himachal Pradesh,Angiospermae,lacustrine indet.,77.6625,30.579166666666666,30077
+3011076,2,9,1897.0,251.902,246.7,Triassic,,Uttarakhand,Mollusca,marine indet.,80.30416666666667,30.52916666666667,30080
+3017906,1,1,2018.0,3.6,2.58,Neogene,Tatrot,Himachal Pradesh,Chordata,terrestrial indet.,77.22083333333333,30.5125,30077
+3017914,1,11,1997.0,3.6,2.58,Neogene,Tatrot,Himachal Pradesh,Chordata,terrestrial indet.,77.2875,30.5125,30077
+3018278,2,18,1897.0,259.51,251.902,Permian,Productus Shale,Uttarakhand,Brachiopoda,marine indet.,80.32083333333333,30.5125,30080
+3021511,1,19,1997.0,3.6,2.58,Neogene,Tatrot,Himachal Pradesh,Chordata,terrestrial indet.,77.2625,30.504166666666666,30077
+3021514,1,1,2018.0,3.6,2.58,Neogene,Saketi,Himachal Pradesh,Chordata,terrestrial indet.,77.2875,30.504166666666666,30077
+3025113,1,1,2018.0,3.6,2.58,Neogene,Saketi,Himachal Pradesh,Chordata,terrestrial indet.,77.27916666666667,30.495833333333334,30077
+3025219,3,10,1983.0,525.5,521.0,Pre-Permian Paleozoic,Upper Krol Phosphorite,Uttarakhand,Chaetognatha,marine indet.,78.1625,30.495833333333334,30078
+3036280,1,5,1903.0,259.51,251.902,Permian,Productus Shales,Uttarakhand,Brachiopoda,marine indet.,80.3375,30.47083333333333,30080
+3039527,1,1,2018.0,3.6,2.58,Neogene,Tatrot,Himachal Pradesh,Chordata,terrestrial indet.,77.39583333333333,30.4625,30077
+3043210,2,21,1985.0,635.0,521.0,Pre-Permian Paleozoic,Kauriyala,Uttarakhand,Hyolitha,shallow subtidal indet.,78.0875,30.454166666666666,30078
+3043214,1,8,2006.0,521.0,512.1,Pre-Permian Paleozoic,Upper Tal,Uttarakhand,NO_PHYLUM_SPECIFIED,shallow subtidal indet.,78.12083333333334,30.454166666666666,30078
+3054021,1,5,1989.0,521.0,514.5,Pre-Permian Paleozoic,Tal,Uttarakhand,Brachiopoda,marine indet.,78.17916666666667,30.429166666666667,30078
+3054289,1,15,1896.0,237.0,227.3,Triassic,,Uttarakhand,Foraminifera,carbonate indet.,80.4125,30.429166666666667,30080
+3057894,1,21,1907.0,246.7,241.464,Triassic,,Uttarakhand,Mollusca,marine indet.,80.45416666666667,30.420833333333334,30080
+3061525,1,1,1897.0,259.51,254.14,Permian,Productus Shale,Uttarakhand,Mollusca,marine indet.,80.7125,30.4125,30080
+3068659,4,6,1976.0,246.7,237.0,Triassic,Kalapani,Uttarakhand,Chordata,marine indet.,80.1625,30.395833333333332,30080
+3068695,1,7,1903.0,259.51,251.902,Permian,Productus Shales,Uttarakhand,Brachiopoda,marine indet.,80.4625,30.395833333333332,30080
+3075657,2,5,1983.0,521.0,516.0,Pre-Permian Paleozoic,Deo ka Tibba,Uttarakhand,Brachiopoda,marine indet.,78.47916666666667,30.379166666666666,30078
+3086415,1,2,2003.0,538.8,525.5,Pre-Permian Paleozoic,Kauriyala,Uttarakhand,Cyanobacteria,"reef, buildup or bioherm",78.12916666666666,30.354166666666668,30078
+3086419,1,12,1987.0,538.8,525.5,Pre-Permian Paleozoic,Tal,Uttarakhand,NO_PHYLUM_SPECIFIED,marine indet.,78.1625,30.354166666666668,30078
+3090019,1,10,2013.0,538.8,506.5,Pre-Permian Paleozoic,Dhaulagiri,Uttarakhand,NO_PHYLUM_SPECIFIED,open shallow subtidal,78.1625,30.34583333333333,30078
+3097093,1,1,2018.0,3.6,2.58,Neogene,Pinjor,Haryana,Chordata,terrestrial indet.,77.1125,30.329166666666666,30077
+3119145,1,2,1896.0,237.0,227.3,Triassic,,Uttarakhand,Mollusca,carbonate indet.,80.87916666666666,30.27916666666667,30080
+3126003,1,71,1991.0,2.58,0.0,Quaternary,,Uttarakhand,Angiospermae,mire/swamp,78.02916666666667,30.2625,30078
+3133537,2,8,1903.0,259.51,251.902,Permian,Productus Shales,Uttarakhand,Brachiopoda,marine indet.,80.8125,30.245833333333334,30080
+3133555,1,10,1903.0,259.51,251.902,Permian,Productus Shales,Uttarakhand,Mollusca,marine indet.,80.9625,30.245833333333334,30080
+3140750,3,22,1896.0,259.51,227.3,Triassic,Productus Shales,Uttarakhand,Brachiopoda,marine indet.,80.92083333333333,30.229166666666668,30080
+3140752,1,3,1903.0,259.51,251.902,Permian,Productus Shales,Uttarakhand,Brachiopoda,marine indet.,80.9375,30.229166666666668,30080
+3140758,1,1,1934.0,250.5,249.9,Triassic,,Uttarakhand,Mollusca,marine indet.,80.9875,30.229166666666668,30080
+3143989,1,3,2026.0,3.6,2.58,Neogene,,Uttar Pradesh,Chordata,lacustrine indet.,77.9125,30.22083333333333,30077
+3150776,1,5,1976.0,56.0,41.03,Paleogene,Subathu,Punjab,Chordata,marine indet.,74.47083333333333,30.204166666666666,30074
+3161988,1,2,1976.0,23.04,5.333,Paleogene,Lower,Uttar Pradesh,Angiospermae,fluvial indet.,77.90416666666667,30.179166666666667,30077
+3205240,1,8,1988.0,37.71,33.9,Paleogene,,Uttarakhand,Mollusca,offshore,78.3375,30.079166666666666,30078
+3205241,1,2,1989.0,56.0,48.07,Paleogene,Subathu,Uttarakhand,Chordata,marine indet.,78.34583333333333,30.079166666666666,30078
+3208857,1,6,1987.0,538.8,525.5,Pre-Permian Paleozoic,Tal,Uttarakhand,Cnidaria,marine indet.,78.47916666666667,30.070833333333333,30078
+3219617,1,11,2008.0,23.04,2.58,Paleogene,Haridwar,Uttarakhand,Angiospermae,fluvial indet.,78.14583333333333,30.045833333333334,30078
+3324072,1,2,1989.0,56.0,48.07,Paleogene,Subathu,Uttarakhand,Chordata,marine indet.,78.60416666666667,29.804166666666667,29078
+3334878,1,3,1979.0,56.0,37.71,Paleogene,Subathu,Uttarakhand,Mollusca,marine indet.,78.65416666666667,29.77916666666667,29078
+3392478,1,2,1991.0,15.98,2.58,Neogene,,Uttarakhand,Angiospermae,fluvial indet.,78.65416666666667,29.645833333333332,29078
+3403438,1,1,1976.0,635.0,538.8,Precambrian,Thalkedar,Uttarakhand,NO_PHYLUM_SPECIFIED,carbonate indet.,79.9875,29.620833333333334,29079
+3407067,1,1,1976.0,635.0,538.8,Precambrian,Gangolihat,Uttarakhand,NO_PHYLUM_SPECIFIED,carbonate indet.,80.22916666666667,29.6125,29080
+3410662,1,2,1976.0,635.0,538.8,Precambrian,Gangolihat,Uttarakhand,NO_PHYLUM_SPECIFIED,carbonate indet.,80.1875,29.604166666666668,29080
+3432264,1,1,1976.0,635.0,538.8,Precambrian,Gangolihat,Uttarakhand,NO_PHYLUM_SPECIFIED,carbonate indet.,80.20416666666667,29.554166666666667,29080
+3460891,1,30,1991.0,15.98,11.63,Neogene,Lower,Uttar Pradesh,Angiospermae,fluvial indet.,78.7625,29.4875,29078
+3467535,1,22,1991.0,0.0117,0.0,Quaternary,,Rajasthan,Angiospermae,fluvial indet.,74.12916666666666,29.47083333333333,29074
+3500574,1,12,1976.0,251.902,201.4,Permian,Krol,Uttarakhand,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,79.45416666666667,29.395833333333336,29079
+3503821,1,1,2018.0,3.6,2.58,Neogene,Tatrot,Haryana,Chordata,terrestrial indet.,76.5125,29.3875,29076
+3507772,1,8,2002.0,635.0,538.8,Precambrian,Kauriyala,Uttarakhand,NO_PHYLUM_SPECIFIED,peritidal,79.4375,29.379166666666666,29079
+3514976,1,18,1976.0,251.902,201.4,Permian,,Uttarakhand,NO_PHYLUM_SPECIFIED,fluvial indet.,79.47083333333333,29.3625,29079
+3518579,1,4,1991.0,298.9,274.4,Permian,Infra-Krol,Uttarakhand,Pteridophyta,fluvial indet.,79.49583333333334,29.354166666666664,29079
+3522183,1,68,1991.0,0.0117,0.0,Quaternary,,Uttarakhand,Angiospermae,lacustrine indet.,79.52916666666667,29.34583333333333,29079
+3522187,1,57,1991.0,0.0117,0.0,Quaternary,,Uttarakhand,Angiospermae,lacustrine indet.,79.5625,29.34583333333333,29079
+3529389,1,28,1991.0,0.0117,0.0,Quaternary,,Uttarakhand,Angiospermae,lacustrine indet.,79.57916666666667,29.329166666666666,29079
+3532990,1,86,1991.0,0.0117,0.0,Quaternary,,Uttarakhand,Angiospermae,lacustrine indet.,79.5875,29.320833333333333,29079
+3547385,1,1,1991.0,15.98,11.63,Neogene,Lower,Uttarakhand,Angiospermae,fluvial indet.,79.54583333333333,29.2875,29079
+3554585,1,63,2008.0,15.98,11.63,Neogene,,Uttarakhand,Angiospermae,fluvial indet.,79.54583333333333,29.270833333333336,29079
+3601451,1,2,2017.0,15.98,11.63,Neogene,Lower,Uttarakhand,Angiospermae,fluvial indet.,80.09583333333333,29.1625,29080
+3605062,1,3,2017.0,15.98,11.63,Neogene,Lower,Uttarakhand,Angiospermae,fluvial indet.,80.1875,29.15416666666667,29080
+3605063,1,11,2017.0,15.98,11.63,Neogene,Lower,Uttarakhand,Angiospermae,fluvial indet.,80.19583333333333,29.15416666666667,29080
+3608662,6,34,2008.0,23.04,2.58,Neogene,Lower,Uttarakhand,Angiospermae,fluvial indet.,80.1875,29.145833333333336,29080
+3612261,1,1,2017.0,15.98,11.63,Neogene,Lower,Uttarakhand,Angiospermae,fluvial indet.,80.17916666666667,29.1375,29080
+3612262,1,17,2017.0,15.98,11.63,Neogene,Lower,Uttarakhand,Angiospermae,fluvial indet.,80.1875,29.1375,29080
+3612263,1,3,2017.0,15.98,11.63,Neogene,Lower,Uttarakhand,Angiospermae,fluvial indet.,80.19583333333333,29.1375,29080
+3658680,3,3,1996.0,59.24,56.0,Paleogene,Lakadong Limesetone,Haryana,Rhodophyta,shallow subtidal indet.,77.00416666666666,29.02916666666667,29077
+3673440,1,19,1977.0,3.6,2.58,Neogene,,Uttarakhand,Chordata,terrestrial indet.,80.00416666666666,28.995833333333334,28080
+3748931,1,4,2018.0,3.6,2.58,Neogene,Pinjor,Uttar Pradesh,Chordata,terrestrial indet.,79.09583333333333,28.820833333333333,28079
+3830043,1,1,1991.0,298.9,274.4,Permian,Abor Volcanics,Arunachal Pradesh,Lycophyta,fluvial-lacustrine indet.,95.02916666666667,28.6375,28095
+3888689,1,36,1991.0,2.58,0.0,Quaternary,,Rajasthan,Angiospermae,lacustrine indet.,73.74583333333334,28.495833333333334,28073
+3907156,1,1,2018.0,3.6,2.58,Neogene,Tatrot,Uttar Pradesh,Chordata,terrestrial indet.,77.6375,28.454166666666666,28077
+4074879,1,2,1991.0,23.04,2.58,Paleogene,,Arunachal Pradesh,Angiospermae,fluvial indet.,95.32916666666667,28.070833333333333,28095
+4148205,1,17,1984.0,1800.0,1600.0,Precambrian,Kushalgarh,Rajasthan,Cyanobacteria,shallow subtidal indet.,76.37916666666666,27.895833333333336,27076
+4158584,2,5,2019.0,59.24,48.07,Paleogene,Palana,Rajasthan,Arthropoda,lacustrine indet.,72.87083333333334,27.870833333333334,27072
+4162192,1,45,1978.0,56.0,48.07,Paleogene,Khuiala,Rajasthan,Mollusca,marine indet.,72.9375,27.8625,27072
+4164817,1,1,1993.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.8125,27.8625,27094
+4169431,1,21,1976.0,59.24,56.0,Paleogene,Palana,Rajasthan,NO_PHYLUM_SPECIFIED,lacustrine indet.,73.2625,27.84583333333333,27073
+4175613,2,3,1993.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.77916666666667,27.8375,27094
+4189978,1,4,1993.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.4875,27.804166666666667,27094
+4189979,1,1,1993.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.49583333333334,27.804166666666667,27094
+4189980,2,4,1993.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.50416666666666,27.804166666666667,27094
+4189981,4,9,1978.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.5125,27.804166666666667,27094
+4193578,2,8,1978.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.4875,27.795833333333334,27094
+4193601,1,1,1993.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.67916666666667,27.795833333333334,27094
+4194474,1,2,1991.0,143.1,113.2,Cretaceous,,Rajasthan,Lycophyta,fluvial-lacustrine indet.,71.95416666666667,27.7875,27071
+4197201,1,2,1993.0,293.52,290.1,Permian,Garu,Arunachal Pradesh,Brachiopoda,marine indet.,94.67916666666667,27.7875,27094
+4201806,1,2,2005.0,66.0,56.0,Paleogene,Palana,Rajasthan,Chordata,terrestrial indet.,73.05416666666666,27.770833333333336,27073
+4280068,1,29,1991.0,2.58,0.0,Quaternary,,Assam,Angiospermae,fluvial indet.,95.2375,27.59583333333333,27095
+4296327,1,2,2016.0,3.6,2.58,Neogene,Pinjor,Uttar Pradesh,Chordata,terrestrial indet.,80.72916666666667,27.554166666666667,27080
+4324609,1,2,1975.0,20.45,15.98,Neogene,,Rajasthan,Chordata,coastal indet.,76.4125,27.4875,27076
+4326882,1,35,1991.0,2.58,0.0,Quaternary,,Assam,Angiospermae,fluvial-lacustrine indet.,95.35416666666667,27.4875,27095
+4334079,1,33,1991.0,2.58,0.0,Quaternary,,Assam,Angiospermae,fluvial indet.,95.32916666666667,27.47083333333333,27095
+4366514,1,24,1991.0,2.58,0.0,Quaternary,,Assam,Angiospermae,fluvial-lacustrine indet.,95.62083333333334,27.395833333333336,27095
+4367589,1,30,1991.0,2.58,0.0,Quaternary,,Rajasthan,Angiospermae,lacustrine indet.,74.57916666666667,27.3875,27074
+4370114,1,10,1976.0,23.04,5.333,Paleogene,Tipam,Assam,Angiospermae,fluvial-lacustrine indet.,95.62083333333334,27.3875,27095
+4384313,1,5,1956.0,293.52,290.1,Permian,,Arunachal Pradesh,Brachiopoda,carbonate indet.,93.94583333333333,27.354166666666664,27093
+4391500,1,1,1976.0,15.98,5.333,Neogene,,Arunachal Pradesh,Angiospermae,fluvial-lacustrine indet.,93.8375,27.3375,27093
+4394473,1,17,1991.0,2.58,0.0,Quaternary,,Sikkim,Angiospermae,fluvial-lacustrine indet.,88.6125,27.329166666666666,27088
+4395936,1,3,2018.0,56.0,48.07,Paleogene,Khuiala,Rajasthan,Chordata,carbonate indet.,70.80416666666666,27.320833333333333,27070
+4397593,1,19,2008.0,23.04,2.58,Paleogene,,Bihar,Angiospermae,fluvial indet.,84.6125,27.320833333333333,27084
+4398937,1,22,1991.0,2.58,0.0,Quaternary,,Assam,Angiospermae,fluvial-lacustrine indet.,95.8125,27.320833333333333,27095
+4399879,1,1,2008.0,0.129,0.0,Quaternary,,Rajasthan,Chordata,terrestrial indet.,73.6625,27.3125,27073
+4409729,1,23,1991.0,2.58,0.0,Quaternary,,Assam,Angiospermae,fluvial-lacustrine indet.,95.74583333333334,27.295833333333334,27095
+4413269,1,5,1976.0,33.9,23.04,Paleogene,,Assam,Pteridophyta,fluvial-lacustrine indet.,95.24583333333334,27.2875,27095
+4413332,1,1,2013.0,27.3,23.04,Paleogene,Tikak Parbat,Assam,Angiospermae,fluvial indet.,95.77083333333333,27.2875,27095
+4424088,1,8,1976.0,11.63,5.333,Neogene,Tipam,Assam,Angiospermae,fluvial-lacustrine indet.,95.40416666666667,27.2625,27095
+4431297,1,1,1976.0,23.04,5.333,Paleogene,Tipam,Assam,Angiospermae,fluvial-lacustrine indet.,95.47916666666667,27.245833333333334,27095
+4431319,1,26,2003.0,33.9,23.04,Paleogene,Tikak Parbat,Assam,Angiospermae,marine indet.,95.6625,27.245833333333334,27095
+4437644,1,3,1956.0,298.9,293.52,Permian,,Sikkim,Mollusca,coastal indet.,88.37083333333334,27.229166666666664,27088
+4445360,2,18,1991.0,298.9,251.902,Permian,Bhareli,Arunachal Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,92.67083333333333,27.2125,27092
+4452896,1,20,1976.0,15.98,11.63,Neogene,Tipam,Arunachal Pradesh,Angiospermae,coastal indet.,95.47083333333333,27.195833333333333,27095
+4455645,1,7,1956.0,298.9,293.52,Permian,,Sikkim,Brachiopoda,coastal indet.,88.37916666666666,27.1875,27088
+4460700,1,14,2007.0,56.0,48.07,Paleogene,Khuiala,Rajasthan,Chordata,coastal indet.,70.50416666666666,27.170833333333334,27070
+4467896,1,19,2021.0,41.03,37.71,Paleogene,Bandah,Rajasthan,Chordata,marine indet.,70.47083333333333,27.15416666666667,27070
+4471496,1,7,2020.0,41.03,37.71,Paleogene,Bandah,Rajasthan,Chordata,marine indet.,70.47083333333333,27.145833333333336,27070
+4472991,1,5,1976.0,298.9,274.4,Permian,,Uttar Pradesh,Gymnospermae,fluvial indet.,82.92916666666667,27.145833333333336,27082
+4480849,1,25,1991.0,0.0117,0.0,Quaternary,,Sikkim,Pteridophyta,fluvial-lacustrine indet.,88.4125,27.129166666666666,27088
+4485909,2,20,1991.0,201.4,2.58,Paleogene,Pariwar,Rajasthan,Angiospermae,fluvial indet.,70.57916666666667,27.1125,27070
+4492279,1,7,2015.0,3.6,0.774,Neogene,Kimin,Arunachal Pradesh,Angiospermae,fluvial indet.,93.6625,27.104166666666664,27093
+4500333,1,1,2009.0,145.06,143.1,Jurassic,Bhadasar,Rajasthan,Cnidaria,marine indet.,70.77916666666667,27.079166666666666,27070
+4503078,1,26,2011.0,3.6,0.774,Neogene,Kimin,Arunachal Pradesh,Angiospermae,fluvial indet.,93.65416666666667,27.079166666666666,27093
+4503948,4,30,2002.0,165.3,161.5,Jurassic,,Rajasthan,Echinodermata,marine indet.,70.90416666666667,27.070833333333333,27070
+4506675,1,1,2015.0,5.333,2.58,Neogene,Subansiri,Arunachal Pradesh,Angiospermae,fluvial indet.,93.62916666666666,27.070833333333333,27093
+4511160,3,13,2022.0,168.2,165.3,Jurassic,Jaisalmer,Rajasthan,Chordata,shallow subtidal indet.,71.00416666666666,27.054166666666667,27071
+4531756,1,2,2016.0,5.333,2.58,Neogene,Subansiri,Arunachal Pradesh,Angiospermae,fluvial indet.,92.6375,27.0125,27092
+4545221,1,10,1976.0,23.04,5.333,Paleogene,,Bihar,NO_PHYLUM_SPECIFIED,fluvial indet.,84.84583333333333,26.979166666666664,26084
+4554345,1,5,2009.0,168.2,165.3,Jurassic,Jaisalmer,Rajasthan,Cnidaria,coastal indet.,70.87916666666666,26.954166666666666,26070
+4557185,1,4,1976.0,33.9,23.04,Paleogene,,Assam,Spermatophyta,fluvial-lacustrine indet.,94.54583333333333,26.954166666666666,26094
+4560576,1,4,2015.0,15.98,5.333,Neogene,Dafla,Assam,Angiospermae,fluvial indet.,92.80416666666667,26.945833333333333,26092
+4565153,1,3,2009.0,168.2,165.3,Jurassic,Jaisalmer,Rajasthan,Cnidaria,marine indet.,70.94583333333334,26.929166666666667,26070
+4565167,1,4,2015.0,201.4,168.2,Jurassic,Lathi,Rajasthan,Chordata,foreshore,71.0625,26.929166666666667,26071
+4568748,1,2,1985.0,201.4,168.2,Jurassic,Lathi,Rajasthan,Chordata,terrestrial indet.,70.90416666666667,26.920833333333334,26070
+4569258,1,50,1991.0,2.58,0.0,Quaternary,,Rajasthan,Angiospermae,lacustrine indet.,75.15416666666667,26.920833333333334,26075
+4570873,1,21,1993.0,23.04,2.58,Paleogene,,West Bengal,Angiospermae,fluvial indet.,88.6125,26.920833333333334,26088
+4575953,1,13,1976.0,201.4,174.7,Jurassic,Jaisalmer,Rajasthan,Gymnospermae,carbonate indet.,70.94583333333334,26.90416666666667,26070
+4578070,1,2,2006.0,13.82,11.63,Neogene,Geabdat Sandstone,West Bengal,Angiospermae,terrestrial indet.,88.5875,26.90416666666667,26088
+4578074,1,4,1993.0,23.04,2.58,Paleogene,,West Bengal,Angiospermae,fluvial indet.,88.62083333333334,26.90416666666667,26088
+4579552,1,1,2009.0,168.6,168.2,Jurassic,Jaisalmer,Rajasthan,Cnidaria,shallow subtidal indet.,70.9375,26.895833333333336,26070
+4581672,2,12,1993.0,23.04,2.58,Paleogene,,West Bengal,Angiospermae,fluvial indet.,88.60416666666667,26.895833333333336,26088
+4586726,1,1,2009.0,161.5,154.8,Jurassic,Jaisalmer,Rajasthan,Cnidaria,shallow subtidal indet.,70.72083333333333,26.879166666666666,26070
+4588838,1,8,2008.0,23.04,2.58,Paleogene,Middle,West Bengal,Angiospermae,fluvial indet.,88.32083333333333,26.879166666666666,26088
+4590332,1,2,2009.0,161.5,154.8,Jurassic,Jaisalmer,Rajasthan,Cnidaria,shallow subtidal indet.,70.77083333333333,26.870833333333334,26070
+4593982,1,12,1976.0,201.4,174.7,Jurassic,Lathi,Rajasthan,Equisetophyta,marginal marine indet.,71.1875,26.8625,26071
+4610431,1,3,1976.0,298.9,251.902,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,88.2625,26.829166666666666,26088
+4647219,1,1,1976.0,15.98,11.63,Neogene,,Nagaland,Angiospermae,fluvial-lacustrine indet.,94.82916666666667,26.745833333333334,26094
+4654347,1,33,1991.0,0.129,0.0117,Quaternary,,Assam,Angiospermae,fluvial indet.,94.22916666666667,26.729166666666664,26094
+4756386,1,51,1991.0,2.58,0.0,Quaternary,,Rajasthan,Angiospermae,lacustrine indet.,74.55416666666666,26.4875,26074
+4777585,1,7,2005.0,72.2,66.0,Cretaceous,Fatehgarh,Rajasthan,Chordata,marginal marine indet.,71.2125,26.4375,26071
+4807186,1,2,1876.0,23.04,5.333,Paleogene,Lower,Madhya Pradesh,Chordata,terrestrial indet.,77.8875,26.370833333333334,26077
+4821789,1,1,1976.0,290.1,274.4,Permian,,Uttar Pradesh,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,79.57916666666667,26.3375,26079
+4824589,1,4,2024.0,635.0,538.8,Precambrian,Sonia Sandstone,Rajasthan,NO_PHYLUM_SPECIFIED,marine indet.,72.9125,26.329166666666666,26072
+4935992,1,16,2005.0,59.24,48.07,Paleogene,Akli,Rajasthan,Chordata,coastal indet.,71.27083333333333,26.070833333333333,26071
+4946804,1,1,1995.0,56.0,48.07,Paleogene,,Rajasthan,Chordata,marine indet.,71.37083333333334,26.045833333333334,26071
+4981547,1,29,1976.0,56.0,33.9,Paleogene,Tura,Assam,NO_PHYLUM_SPECIFIED,fluvial indet.,90.89583333333333,25.97083333333333,25090
+4982802,1,9,2006.0,56.0,48.07,Paleogene,Kapurdi,Rajasthan,Chordata,lagoonal,71.35416666666667,25.9625,25071
+5018804,1,5,1976.0,56.0,33.9,Paleogene,Barmer,Rajasthan,Angiospermae,fluvial indet.,71.37083333333334,25.879166666666666,25071
+5050271,1,1,1976.0,11.63,5.333,Neogene,,Assam,Angiospermae,fluvial-lacustrine indet.,93.59583333333333,25.8125,25093
+5050274,1,3,1976.0,23.04,5.333,Paleogene,,Assam,Angiospermae,fluvial-lacustrine indet.,93.62083333333334,25.8125,25093
+5064639,1,5,2009.0,48.07,37.71,Paleogene,Sylhet Limestone,Assam,Chordata,coastal indet.,93.32916666666667,25.77916666666667,25093
+5068246,1,2,1976.0,11.63,5.333,Neogene,Tipam,Assam,Angiospermae,fluvial-lacustrine indet.,93.3875,25.770833333333336,25093
+5078626,1,6,1991.0,290.1,274.4,Permian,Barakar,Assam,Peltaspermophyta,fluvial-lacustrine indet.,89.8875,25.745833333333334,25089
+5099237,1,29,1991.0,0.0117,0.0,Quaternary,,Uttar Pradesh,Angiospermae,lacustrine indet.,81.64583333333333,25.695833333333333,25081
+5108852,1,10,1991.0,161.5,143.1,Jurassic,,Rajasthan,Gymnospermae,fluvial-lacustrine indet.,71.77083333333333,25.670833333333334,25071
+5137598,1,5,1991.0,56.0,33.9,Paleogene,,Rajasthan,Angiospermae,fluvial indet.,71.32083333333334,25.604166666666664,25071
+5150642,1,2,1976.0,23.04,5.333,Paleogene,,Meghalaya,Angiospermae,fluvial indet.,90.02083333333333,25.579166666666666,25090
+5157840,1,1,1976.0,33.9,5.333,Paleogene,,Meghalaya,Angiospermae,fluvial-lacustrine indet.,90.00416666666666,25.5625,25090
+5165109,1,25,1976.0,56.0,33.9,Paleogene,Tura,Meghalaya,NO_PHYLUM_SPECIFIED,fluvial indet.,90.57916666666667,25.545833333333334,25090
+5179755,1,9,1967.0,48.07,37.71,Paleogene,Sylhet Limestones,Assam,Mollusca,carbonate indet.,92.62916666666666,25.5125,25092
+5183056,1,16,1976.0,56.0,33.9,Paleogene,Tura,Meghalaya,Angiospermae,fluvial indet.,90.1375,25.504166666666666,25090
+5190332,1,12,1976.0,56.0,33.9,Paleogene,Tura,Meghalaya,Angiospermae,fluvial-lacustrine indet.,90.77083333333333,25.4875,25090
+5201023,1,2,1976.0,33.9,5.333,Paleogene,,Meghalaya,Angiospermae,fluvial-deltaic indet.,89.8625,25.4625,25089
+5215710,3,14,2006.0,66.0,37.71,Paleogene,Shella,Meghalaya,Rhodophyta,"reef, buildup or bioherm",92.25416666666666,25.429166666666667,25092
+5237066,1,43,1976.0,56.0,48.07,Paleogene,Tura,Meghalaya,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,90.22083333333333,25.379166666666666,25090
+5240840,1,9,1976.0,66.0,56.0,Paleogene,Cherra,Meghalaya,Angiospermae,fluvial-lacustrine indet.,91.67083333333333,25.370833333333334,25091
+5251667,1,1,1976.0,56.0,33.9,Paleogene,,Meghalaya,Rhodophyta,marine indet.,91.89583333333333,25.34583333333333,25091
+5251721,1,6,1989.0,48.07,37.71,Paleogene,Shella,Meghalaya,Mollusca,marine indet.,92.34583333333333,25.34583333333333,25092
+5258667,1,28,1996.0,23.04,15.98,Paleogene,Chengapara,Meghalaya,Mollusca,marine indet.,90.22916666666667,25.329166666666666,25090
+5258845,1,1,1976.0,56.0,48.07,Paleogene,Cherra,Meghalaya,Pteridophyta,fluvial-lacustrine indet.,91.7125,25.329166666666666,25091
+5262447,1,23,1976.0,66.0,56.0,Paleogene,Cherra,Meghalaya,Angiospermae,fluvial indet.,91.72916666666667,25.320833333333333,25091
+5269647,1,41,1976.0,66.0,56.0,Paleogene,Cherra,Meghalaya,NO_PHYLUM_SPECIFIED,fluvial indet.,91.72916666666667,25.304166666666667,25091
+5269648,1,3,1976.0,56.0,33.9,Paleogene,Sylhet,Meghalaya,Angiospermae,carbonate indet.,91.7375,25.304166666666667,25091
+5273115,1,1,1980.0,37.71,33.9,Paleogene,Kopili Shale,Meghalaya,Arthropoda,marine indet.,90.62916666666666,25.295833333333334,25090
+5273119,1,37,1976.0,56.0,48.07,Paleogene,Tura,Meghalaya,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,90.6625,25.295833333333334,25090
+5273245,1,4,2019.0,59.24,56.0,Paleogene,Lakadong Limestone,Meghalaya,Rhodophyta,shallow subtidal indet.,91.7125,25.295833333333334,25091
+5276846,1,1,1976.0,56.0,37.71,Paleogene,Sylhet,Meghalaya,Angiospermae,carbonate indet.,91.72083333333333,25.2875,25091
+5279938,1,2,1976.0,161.5,143.1,Jurassic,,Bihar,Gymnospermae,fluvial-lacustrine indet.,87.4875,25.27916666666667,25087
+5280444,1,8,1976.0,56.0,48.07,Paleogene,Cherra,Meghalaya,Rhodophyta,fluvial indet.,91.70416666666667,25.27916666666667,25091
+5283867,1,69,1939.0,23.04,15.98,Paleogene,Baghmara,Meghalaya,Mollusca,transition zone/lower shoreface,90.22916666666667,25.270833333333336,25090
+5284047,1,2,1976.0,56.0,48.07,Paleogene,Cherra,Meghalaya,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,91.72916666666667,25.270833333333336,25091
+5287139,1,10,1976.0,161.5,143.1,Jurassic,,Bihar,Gymnospermae,fluvial-lacustrine indet.,87.49583333333334,25.2625,25087
+5287600,1,1,2001.0,72.2,66.0,Cretaceous,Mahadek,Meghalaya,Chordata,fluvial indet.,91.3375,25.2625,25091
+5287645,1,11,2018.0,59.24,48.07,Paleogene,Lakadong Limestone,Meghalaya,Foraminifera,shallow subtidal indet.,91.7125,25.2625,25091
+5287646,54,750,2018.0,59.24,48.07,Paleogene,Sylhet Formation,Meghalaya,Foraminifera,open shallow subtidal,91.72083333333333,25.2625,25091
+5290738,1,3,1976.0,161.5,143.1,Jurassic,,Jharkhand,Cycadophyta,fluvial-lacustrine indet.,87.4875,25.254166666666666,25087
+5290740,1,11,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial indet.,87.50416666666666,25.254166666666666,25087
+5293549,1,1,1976.0,1600.0,1000.0,Precambrian,,Uttar Pradesh,NO_PHYLUM_SPECIFIED,carbonate indet.,80.9125,25.245833333333334,25080
+5294338,1,20,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial indet.,87.4875,25.245833333333334,25087
+5294341,1,11,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.5125,25.245833333333334,25087
+5294365,1,71,1976.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Pteridophyta,fluvial indet.,87.7125,25.245833333333334,25087
+5294667,1,5,1996.0,23.04,15.98,Paleogene,,Meghalaya,Mollusca,marine indet.,90.22916666666667,25.245833333333334,25090
+5297957,1,1,1976.0,161.5,143.1,Jurassic,,Jharkhand,Cycadophyta,fluvial-lacustrine indet.,87.64583333333333,25.2375,25087
+5297967,1,6,1976.0,161.5,143.1,Jurassic,,Jharkhand,Ginkgophyta,fluvial indet.,87.72916666666667,25.2375,25087
+5298401,1,1,2001.0,72.2,66.0,Cretaceous,Mahadek,Meghalaya,Chordata,fluvial indet.,91.34583333333333,25.2375,25091
+5301538,1,34,1976.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,87.4875,25.229166666666664,25087
+5302029,1,18,2006.0,59.24,56.0,Paleogene,Sylhet ,Meghalaya,Foraminifera,lagoonal/restricted shallow subtidal,91.57916666666667,25.229166666666664,25091
+5305138,1,59,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial indet.,87.4875,25.22083333333333,25087
+5305141,1,12,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.5125,25.22083333333333,25087
+5308739,1,22,1976.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Gymnospermae,fluvial indet.,87.49583333333334,25.2125,25087
+5309063,1,4,1996.0,23.04,15.98,Paleogene,Chengapara,Meghalaya,Mollusca,marine indet.,90.19583333333333,25.2125,25090
+5312831,1,5,2007.0,37.71,33.9,Paleogene,Prang Limestone,Meghalaya,Rhodophyta,shallow subtidal indet.,91.59583333333333,25.204166666666666,25091
+5312852,22,196,1976.0,100.5,33.9,Paleogene,Lakadong,Meghalaya,Rhodophyta,lagoonal/restricted shallow subtidal,91.77083333333333,25.204166666666666,25091
+5315961,1,1,1991.0,201.4,143.1,Jurassic,Rajmahal,Jharkhand,Cycadophyta,fluvial-lacustrine indet.,87.67916666666667,25.195833333333333,25087
+5316526,1,8,2018.0,56.0,37.71,Paleogene,Umlatodoh Limestone,Meghalaya,Foraminifera,shallow subtidal indet.,92.3875,25.195833333333333,25092
+5320050,1,1,1980.0,48.07,33.9,Paleogene,Shella,Meghalaya,Chordata,carbonate indet.,91.75416666666666,25.1875,25091
+5320051,2,26,2006.0,59.24,48.07,Paleogene,Lakadong,Meghalaya,Rhodophyta,lagoonal/restricted shallow subtidal,91.7625,25.1875,25091
+5321740,2,3,1906.0,199.5,170.9,Jurassic,Kota,Rajasthan,Arthropoda,terrestrial indet.,75.8375,25.179166666666667,25075
+5323519,1,96,1939.0,23.04,15.98,Paleogene,Baghmara,Meghalaya,Mollusca,transition zone/lower shoreface,90.6625,25.179166666666667,25090
+5323652,6,29,2013.0,41.03,33.9,Paleogene,Prang,Meghalaya,Foraminifera,slope/ramp reef,91.77083333333333,25.179166666666667,25091
+5323725,12,44,2011.0,48.07,41.03,Paleogene,Prang,Meghalaya,Foraminifera,deep subtidal ramp,92.37916666666666,25.179166666666667,25092
+5327119,3,229,1999.0,23.04,11.63,Paleogene,Chengapara,Meghalaya,Mollusca,coastal indet.,90.6625,25.170833333333334,25090
+5327324,3,19,2020.0,59.24,56.0,Paleogene,,Meghalaya,Foraminifera,lagoonal/restricted shallow subtidal,92.37083333333334,25.170833333333334,25092
+5330925,1,6,2017.0,41.03,37.71,Paleogene,Prang,Meghalaya,Foraminifera,platform/shelf-margin reef,92.37916666666666,25.1625,25092
+5330926,28,190,2015.0,59.24,48.07,Paleogene,Lakadong ,Meghalaya,Foraminifera,sand shoal,92.3875,25.1625,25092
+5337540,1,21,1976.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Gymnospermae,fluvial indet.,87.50416666666666,25.145833333333336,25087
+5366368,1,49,1976.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Gymnospermae,fluvial indet.,87.7375,25.079166666666666,25087
+5373541,1,2,1991.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.5125,25.0625,25087
+5377123,2,6,1976.0,290.1,143.1,Jurassic,Barakar,Jharkhand,Cycadophyta,fluvial-lacustrine indet.,87.3625,25.054166666666667,25087
+5380720,1,2,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.3375,25.045833333333334,25087
+5387947,1,1,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.5625,25.02916666666667,25087
+5387950,1,12,1976.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Cycadophyta,fluvial indet.,87.5875,25.02916666666667,25087
+5387971,1,8,1976.0,161.5,143.1,Jurassic,,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,87.7625,25.02916666666667,25087
+5387987,1,1,1989.0,0.0117,0.0,Quaternary,,West Bengal,Chordata,terrestrial indet.,87.89583333333333,25.02916666666667,25087
+5398651,1,4,1976.0,161.5,143.1,Jurassic,,Bihar,Gymnospermae,fluvial-lacustrine indet.,86.7625,25.004166666666666,25086
+5402369,1,1,1976.0,161.5,143.1,Jurassic,,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,87.74583333333334,24.995833333333334,24087
+5423913,1,5,1991.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Ginkgophyta,fluvial indet.,87.27916666666667,24.945833333333333,24087
+5438374,1,1,1976.0,161.5,143.1,Jurassic,,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,87.7875,24.9125,24087
+5441541,1,1,2009.0,1600.0,1000.0,Precambrian,Rampur Shale,Bihar,NO_PHYLUM_SPECIFIED,marine indet.,84.17916666666667,24.90416666666667,24084
+5478532,1,1,1977.0,143.1,66.0,Cretaceous,Nimar,Assam,Chordata,marine indet.,92.4375,24.820833333333333,24092
+5492351,1,14,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial indet.,87.59583333333333,24.7875,24087
+5495934,1,2,1991.0,290.1,274.4,Permian,Barakar,Jharkhand,Lycophyta,fluvial-lacustrine indet.,87.45416666666667,24.77916666666667,24087
+5531960,1,1,1976.0,161.5,143.1,Jurassic,,Jharkhand,Cycadophyta,fluvial-lacustrine indet.,87.67083333333333,24.695833333333333,24087
+5538719,1,1,1976.0,635.0,538.8,Precambrian,,Bihar,Chlorophyta,marine indet.,83.99583333333334,24.679166666666667,24083
+5539747,1,17,1976.0,15.98,5.333,Neogene,Tipam,Assam,Angiospermae,coastal indet.,92.5625,24.679166666666667,24092
+5546379,1,3,1991.0,201.4,143.1,Jurassic,,Jharkhand,Equisetophyta,fluvial indet.,87.82916666666667,24.6625,24087
+5549189,2,8,1976.0,293.52,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.24583333333334,24.65416666666667,24081
+5549937,1,13,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial indet.,87.47916666666667,24.65416666666667,24087
+5553563,1,6,1991.0,298.9,251.902,Permian,Pachwara,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,87.69583333333333,24.645833333333336,24087
+5553575,1,20,1991.0,201.4,143.1,Jurassic,Rajmahal,Jharkhand,Gymnospermae,fluvial indet.,87.79583333333333,24.645833333333336,24087
+5557750,1,1,1991.0,11.63,5.333,Neogene,,Assam,Angiospermae,fluvial indet.,92.5875,24.637500000000003,24092
+5559787,1,1,1976.0,635.0,538.8,Precambrian,Lower,Madhya Pradesh,,marine indet.,79.5625,24.629166666666666,24079
+5559963,1,36,1976.0,298.9,274.4,Permian,,Madhya Pradesh,NO_PHYLUM_SPECIFIED,fluvial indet.,81.02916666666667,24.629166666666666,24081
+5564362,1,1,1976.0,161.5,143.1,Jurassic,,Jharkhand,Ginkgophyta,fluvial-lacustrine indet.,87.6875,24.620833333333334,24087
+5571561,1,3,1976.0,161.5,143.1,Jurassic,,Jharkhand,Pteridophyta,fluvial indet.,87.67916666666667,24.604166666666664,24087
+5578204,1,2,1976.0,635.0,538.8,Precambrian,Fawn,Uttar Pradesh,NO_PHYLUM_SPECIFIED,carbonate indet.,83.0375,24.5875,24083
+5589537,1,3,1991.0,298.9,251.902,Permian,Pachwara,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,87.47916666666667,24.5625,24087
+5593134,1,3,1991.0,290.1,274.4,Permian,Barakar,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,87.45416666666667,24.554166666666667,24087
+5593150,1,5,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.5875,24.554166666666667,24087
+5600335,1,11,1976.0,290.1,274.4,Permian,Barakar,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,87.4625,24.5375,24087
+5600339,1,33,1976.0,266.9,251.902,Permian,Pachwara,Jharkhand,Peltaspermophyta,fluvial indet.,87.49583333333334,24.5375,24087
+5600348,1,57,1976.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Gymnospermae,fluvial indet.,87.57083333333333,24.5375,24087
+5603403,2,2,1986.0,635.0,538.8,Precambrian,Chopan Porcellanite,Uttar Pradesh,,marine indet.,83.02916666666667,24.52916666666667,24083
+5607548,1,17,1976.0,161.5,143.1,Jurassic,Rajmahal,Jharkhand,Gymnospermae,fluvial indet.,87.57083333333333,24.520833333333336,24087
+5614727,1,13,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,87.39583333333333,24.504166666666666,24087
+5617681,1,31,2008.0,0.129,0.0117,Quaternary,,Madhya Pradesh,Chordata,terrestrial indet.,82.0125,24.495833333333334,24082
+5627692,2,10,1976.0,1800.0,1000.0,Precambrian,Suket Shale,Madhya Pradesh,NO_PHYLUM_SPECIFIED,marine indet.,75.4375,24.47083333333333,24075
+5632769,1,2,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.74583333333334,24.4625,24087
+5634893,1,28,1977.0,1800.0,1600.0,Precambrian,Suket Shale,Madhya Pradesh,NO_PHYLUM_SPECIFIED,marine indet.,75.44583333333333,24.454166666666666,24075
+5647138,1,1,1976.0,298.9,251.902,Permian,,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,87.4875,24.429166666666667,24087
+5668516,1,9,1976.0,298.9,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,85.6375,24.379166666666666,24085
+5676542,1,6,1976.0,11.63,5.333,Neogene,Tipam,Assam,Angiospermae,coastal indet.,92.52083333333333,24.3625,24092
+5678801,1,1,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,81.34583333333333,24.354166666666664,24081
+5683127,1,10,1976.0,298.9,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,87.39583333333333,24.34583333333333,24087
+5690942,1,4,1976.0,11.63,5.333,Neogene,Tipam,Assam,Angiospermae,fluvial-lacustrine indet.,92.52083333333333,24.329166666666666,24092
+5693831,1,6,1976.0,293.52,290.1,Permian,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,86.59583333333333,24.320833333333333,24086
+5693933,1,1,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,87.44583333333333,24.320833333333333,24087
+5697512,2,22,1976.0,259.51,143.1,Jurassic,Dubrajpur,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.27083333333333,24.3125,24087
+5715105,1,1,1976.0,290.1,274.4,Permian,,Jharkhand,Cycadophyta,fluvial-lacustrine indet.,83.87916666666666,24.270833333333336,24083
+5715545,1,2,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,87.54583333333333,24.270833333333336,24087
+5718331,1,1,1976.0,635.0,538.8,Precambrian,Bhander,Madhya Pradesh,NO_PHYLUM_SPECIFIED,carbonate indet.,80.7625,24.262500000000003,24080
+5730562,1,1,2003.0,23.04,15.98,Paleogene,,Mizoram,Angiospermae,marine indet.,92.6875,24.2375,24092
+5740166,1,1,1976.0,290.1,274.4,Permian,,Madhya Pradesh,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,82.72083333333333,24.2125,24082
+5740675,1,6,1976.0,298.9,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.9625,24.2125,24086
+5747886,1,1,1976.0,161.5,143.1,Jurassic,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.05416666666667,24.195833333333333,24087
+5751395,1,15,1976.0,293.52,290.1,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.29583333333333,24.1875,24086
+5751442,1,1,1976.0,161.5,143.1,Jurassic,,Jharkhand,Ginkgophyta,fluvial-lacustrine indet.,86.6875,24.1875,24086
+5754988,1,4,1976.0,293.52,290.1,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.2375,24.179166666666667,24086
+5758324,2,17,1976.0,298.9,290.1,Permian,Talchir,Jharkhand,Arthropoda,fluvial-lacustrine indet.,84.0375,24.170833333333334,24084
+5758640,1,5,1991.0,293.52,290.1,Permian,Karharbari,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,86.67083333333333,24.170833333333334,24086
+5761925,1,2,1976.0,293.52,290.1,Permian,,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,84.04583333333333,24.1625,24084
+5765798,1,13,1976.0,293.52,290.1,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.32083333333333,24.15416666666667,24086
+5769400,1,31,1976.0,293.52,290.1,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,86.3375,24.145833333333336,24086
+5773001,1,1,1976.0,293.52,290.1,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.34583333333333,24.137500000000003,24086
+5776649,1,2,1976.0,298.9,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.74583333333334,24.129166666666666,24086
+5779662,2,145,1976.0,266.9,246.7,Permian,Nidhpuri,Madhya Pradesh,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,81.85416666666667,24.120833333333334,24081
+5779665,1,10,1991.0,251.902,246.7,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.87916666666666,24.120833333333334,24081
+5779666,1,24,1976.0,259.51,251.902,Permian,,Madhya Pradesh,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,81.8875,24.120833333333334,24081
+5779943,1,2,1976.0,298.9,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.19583333333333,24.120833333333334,24084
+5783364,2,11,1976.0,298.9,274.4,Permian,,Uttar Pradesh,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,82.70416666666667,24.1125,24082
+5786852,1,1,1961.0,259.51,251.902,Permian,Raniganj,Madhya Pradesh,Chordata,terrestrial indet.,81.77083333333333,24.104166666666664,24081
+5787153,1,1,1976.0,298.9,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.27916666666667,24.104166666666664,24084
+5800130,1,2,2002.0,168.2,165.3,Jurassic,Patcham,Gujarat,Brachiopoda,carbonate indet.,72.42083333333333,24.070833333333333,24072
+5804951,1,4,1976.0,298.9,274.4,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,82.59583333333333,24.0625,24082
+5805469,1,7,1991.0,293.52,290.1,Permian,Karharbari,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.9125,24.0625,24086
+5815573,1,1,1976.0,143.1,23.04,Cretaceous,,Madhya Pradesh,Angiospermae,fluvial-lacustrine indet.,81.1125,24.0375,24081
+5815670,1,1,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.92083333333333,24.0375,24081
+5819192,1,2,1976.0,293.52,290.1,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.27083333333333,24.02916666666667,24081
+5819773,1,5,1976.0,161.5,143.1,Jurassic,,Jharkhand,Cycadophyta,fluvial indet.,86.1125,24.02916666666667,24086
+5832213,1,4,1991.0,174.7,168.6,Jurassic,Kaladongar,Gujarat,Chordata,terrestrial indet.,69.77916666666667,23.995833333333334,23069
+5832420,1,12,1976.0,5.333,2.58,Neogene,Naera,Gujarat,Angiospermae,fluvial-lacustrine indet.,71.50416666666666,23.995833333333334,23071
+5837207,1,2,2019.0,237.0,227.3,Triassic,Tiki,Madhya Pradesh,Chordata,fluvial indet.,81.39583333333333,23.9875,23081
+5851602,1,8,2017.0,237.0,227.3,Triassic,Tiki,Madhya Pradesh,Chordata,terrestrial indet.,81.35416666666667,23.954166666666666,23081
+5858803,1,1,1976.0,237.0,201.4,Triassic,,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,81.3625,23.9375,23081
+5859177,1,6,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.47916666666667,23.9375,23084
+5861017,1,1,2002.0,170.9,168.2,Jurassic,Kaladongar,Gujarat,Cnidaria,paralic indet.,69.8125,23.929166666666667,23069
+5862404,2,5,2019.0,237.0,205.7,Triassic,Tiki,Madhya Pradesh,Chordata,terrestrial indet.,81.37083333333334,23.929166666666667,23081
+5862405,1,4,2015.0,237.0,227.3,Triassic,Tiki,Madhya Pradesh,Chordata,fluvial-lacustrine indet.,81.37916666666666,23.929166666666667,23081
+5866001,1,6,2012.0,237.0,227.3,Triassic,Tiki,Madhya Pradesh,Chordata,dry floodplain,81.34583333333333,23.920833333333334,23081
+5866004,2,7,1885.0,237.0,227.3,Triassic,Tiki,Madhya Pradesh,Chordata,fluvial indet.,81.37083333333334,23.920833333333334,23081
+5868275,1,2,2006.0,170.9,168.2,Jurassic,Khadir,Gujarat,Chordata,"""floodplain""",70.29583333333333,23.9125,23070
+5869599,2,10,2004.0,237.0,227.3,Triassic,Tiki,Madhya Pradesh,Chordata,fissure fill,81.32916666666667,23.9125,23081
+5876802,1,12,2019.0,237.0,227.3,Triassic,Tiki,Madhya Pradesh,Chordata,fluvial indet.,81.35416666666667,23.895833333333336,23081
+5877267,1,3,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,85.22916666666667,23.895833333333336,23085
+5882781,1,1,1991.0,23.04,15.98,Paleogene,,Gujarat,Angiospermae,fluvial indet.,71.17916666666666,23.879166666666666,23071
+5883459,1,1,1976.0,100.5,66.0,Cretaceous,,Madhya Pradesh,Rhodophyta,fluvial-lacustrine indet.,76.82916666666667,23.879166666666666,23076
+5884467,1,83,1976.0,290.1,274.4,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial indet.,85.22916666666667,23.879166666666666,23085
+5886336,1,4,1978.0,165.3,161.5,Jurassic,Bela,Gujarat,Mollusca,marine indet.,70.80416666666666,23.870833333333334,23070
+5888168,1,16,1976.0,290.1,274.4,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,86.07083333333333,23.870833333333334,23086
+5895421,1,1,2022.0,5.333,3.6,Neogene,Tatrot,Jharkhand,Chordata,terrestrial indet.,86.5125,23.854166666666664,23086
+5897007,1,1,1982.0,165.3,161.5,Jurassic,,Gujarat,Mollusca,marine indet.,69.72916666666667,23.84583333333333,23069
+5897017,1,12,1983.0,168.2,165.3,Jurassic,,Gujarat,Mollusca,marine indet.,69.8125,23.84583333333333,23069
+5898845,1,10,1976.0,259.51,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,85.04583333333333,23.84583333333333,23085
+5899636,1,4,1976.0,23.04,5.333,Paleogene,,Tripura,Angiospermae,fluvial-lacustrine indet.,91.6375,23.84583333333333,23091
+5901992,2,14,1976.0,227.3,23.04,Cretaceous,Tiki,Madhya Pradesh,Angiospermae,fluvial indet.,81.27083333333333,23.8375,23081
+5902474,1,44,1976.0,290.1,274.4,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial indet.,85.2875,23.8375,23085
+5904092,2,13,1990.0,48.07,37.71,Paleogene,Fulra Limestone,Gujarat,Chordata,lagoonal,68.77083333333333,23.829166666666666,23068
+5904093,1,4,1975.0,23.04,15.98,Paleogene,,Gujarat,Chordata,coastal indet.,68.77916666666667,23.829166666666666,23068
+5905591,1,3,1991.0,205.7,174.7,Triassic,,Madhya Pradesh,Equisetophyta,fluvial-lacustrine indet.,81.2625,23.829166666666666,23081
+5905833,2,16,1976.0,259.51,246.7,Permian,Panchet,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,83.27916666666667,23.829166666666666,23083
+5906288,1,8,1976.0,293.52,290.1,Permian,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,87.07083333333333,23.829166666666666,23087
+5909265,1,7,1976.0,143.1,100.5,Cretaceous,Bansa,Chhattisgarh,Pteridophyta,fluvial indet.,81.87916666666666,23.820833333333333,23081
+5909592,1,2,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.60416666666667,23.820833333333333,23084
+5909615,1,4,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.79583333333333,23.820833333333333,23084
+5909916,1,1,1976.0,259.51,251.902,Permian,,West Bengal,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,87.30416666666667,23.820833333333333,23087
+5911418,1,1,2006.0,174.7,161.5,Jurassic,,Gujarat,Chordata,terrestrial indet.,69.82083333333334,23.8125,23069
+5913520,1,1,1976.0,259.51,251.902,Permian,,West Bengal,Pteridophyta,fluvial-lacustrine indet.,87.3375,23.8125,23087
+5913575,1,8,1991.0,11.63,5.333,Neogene,,West Bengal,Angiospermae,fluvial indet.,87.79583333333333,23.8125,23087
+5914928,1,9,2005.0,48.07,41.03,Paleogene,Fulra,Gujarat,Chlorophyta,open shallow subtidal,69.07083333333334,23.804166666666667,23069
+5918501,1,6,2006.0,137.05,132.6,Cretaceous,Bhuj,Gujarat,Mollusca,shoreface,68.84583333333333,23.795833333333334,23068
+5918508,1,5,2006.0,121.4,113.2,Cretaceous,Bhuj,Gujarat,Mollusca,shallow subtidal indet.,68.90416666666667,23.795833333333334,23068
+5920256,1,4,1976.0,259.51,251.902,Permian,,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,83.47083333333333,23.795833333333334,23083
+5920315,1,1,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,83.9625,23.795833333333334,23083
+5920591,1,1,1991.0,290.1,274.4,Permian,Barakar,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,86.2625,23.795833333333334,23086
+5922091,1,1,2009.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,lagoonal/restricted shallow subtidal,68.7625,23.7875,23068
+5922101,1,36,1976.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Gymnospermae,marginal marine indet.,68.84583333333333,23.7875,23068
+5922284,2,3,2011.0,161.5,154.8,Jurassic,Gadhada,Gujarat,Mollusca,marine indet.,70.37083333333334,23.7875,23070
+5923998,1,22,1976.0,298.9,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial indet.,84.65416666666667,23.7875,23084
+5924273,1,1,1991.0,290.1,274.4,Permian,Barakar,West Bengal,Lycophyta,fluvial-lacustrine indet.,86.94583333333333,23.7875,23086
+5924288,1,13,1976.0,259.51,251.902,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.07083333333333,23.7875,23087
+5925694,1,1,2014.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,marine indet.,68.7875,23.77916666666667,23068
+5925886,1,1,2015.0,161.5,154.8,Jurassic,Gadhada,Gujarat,Mollusca,marine indet.,70.3875,23.77916666666667,23070
+5927213,1,1,1991.0,143.1,100.5,Cretaceous,Jabalpur,Madhya Pradesh,Equisetophyta,fluvial indet.,81.44583333333333,23.77916666666667,23081
+5927214,1,2,1991.0,143.1,100.5,Cretaceous,Jabalpur,Madhya Pradesh,Equisetophyta,fluvial indet.,81.45416666666667,23.77916666666667,23081
+5927561,1,2,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.34583333333333,23.77916666666667,23084
+5927567,2,22,1976.0,259.51,246.7,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.39583333333333,23.77916666666667,23084
+5927601,1,3,1976.0,290.1,274.4,Permian,,Jharkhand,Cycadophyta,fluvial indet.,84.67916666666667,23.77916666666667,23084
+5927788,1,9,1976.0,290.1,274.4,Permian,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,86.2375,23.77916666666667,23086
+5927870,1,2,1991.0,290.1,274.4,Permian,Barakar,West Bengal,Gymnospermae,fluvial-lacustrine indet.,86.92083333333333,23.77916666666667,23086
+5929305,1,1,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Lycopodiophyta,fluvial-lacustrine indet.,68.87916666666666,23.770833333333336,23068
+5930486,1,4,1861.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Mollusca,terrestrial indet.,78.72083333333333,23.770833333333336,23078
+5931231,1,9,1976.0,259.51,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.92916666666667,23.770833333333336,23084
+5931465,1,1,1976.0,290.1,274.4,Permian,,West Bengal,Pteridophyta,fluvial-lacustrine indet.,86.87916666666666,23.770833333333336,23086
+5932889,1,1,2009.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,lagoonal,68.74583333333334,23.762500000000003,23068
+5933025,1,1,1957.0,168.2,165.3,Jurassic,Upper fossiliferous limestone,Gujarat,Echinodermata,marine indet.,69.87916666666666,23.762500000000003,23069
+5934416,1,13,1991.0,143.1,100.5,Cretaceous,Jabalpur,Madhya Pradesh,Equisetophyta,fluvial indet.,81.47083333333333,23.762500000000003,23081
+5934770,1,2,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.42083333333333,23.762500000000003,23084
+5934960,1,1,1991.0,290.1,274.4,Permian,Barakar,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,86.00416666666666,23.762500000000003,23086
+5936700,2,4,1875.0,201.4,143.1,Jurassic,Khadir,Gujarat,Equisetophyta,fluvial indet.,70.50416666666666,23.754166666666666,23070
+5938014,1,44,1976.0,161.5,100.5,Jurassic,Bansa,Madhya Pradesh,Pteridophyta,fluvial indet.,81.45416666666667,23.754166666666666,23081
+5938373,1,14,1976.0,290.1,274.4,Permian,Barakar,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.44583333333333,23.754166666666666,23084
+5938382,1,6,1976.0,298.9,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.52083333333333,23.754166666666666,23084
+5938484,1,8,1976.0,298.9,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,85.37083333333334,23.754166666666666,23085
+5938595,2,6,1976.0,298.9,251.902,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,86.29583333333333,23.754166666666666,23086
+5939361,3,36,2011.0,23.04,15.98,Paleogene,Bhuban,Mizoram,Chordata,coastal indet.,92.67916666666667,23.754166666666666,23092
+5940088,1,7,1977.0,23.04,15.98,Paleogene,Gaj,Gujarat,Foraminifera,marine indet.,68.7375,23.745833333333334,23068
+5940107,1,3,1984.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Lycophyta,terrestrial indet.,68.89583333333333,23.745833333333334,23068
+5941976,1,2,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.47083333333333,23.745833333333334,23084
+5941990,1,7,1976.0,259.51,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,84.5875,23.745833333333334,23084
+5942094,1,19,1976.0,290.1,274.4,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial indet.,85.45416666666667,23.745833333333334,23085
+5942209,1,65,1976.0,298.9,251.902,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial indet.,86.4125,23.745833333333334,23086
+5942254,1,9,1976.0,290.1,274.4,Permian,,Jharkhand,Peltaspermophyta,fluvial indet.,86.7875,23.745833333333334,23086
+5942260,1,2,1976.0,298.9,251.902,Permian,,West Bengal,Lycopodiophyta,fluvial-lacustrine indet.,86.8375,23.745833333333334,23086
+5945695,1,26,1976.0,290.1,274.4,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial indet.,85.4625,23.7375,23085
+5945698,1,35,1976.0,290.1,274.4,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial indet.,85.4875,23.7375,23085
+5945789,1,1,1991.0,259.51,251.902,Permian,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,86.24583333333334,23.7375,23086
+5945795,1,5,1976.0,293.52,290.1,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.29583333333333,23.7375,23086
+5945808,1,1,1976.0,290.1,274.4,Permian,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,86.40416666666667,23.7375,23086
+5945988,1,4,1990.0,48.07,41.03,Paleogene,Sylhet Limestone,West Bengal,Rhodophyta,shallow subtidal indet.,87.90416666666667,23.7375,23087
+5946392,1,14,1991.0,2.58,0.0,Quaternary,,Tripura,Angiospermae,fluvial-lacustrine indet.,91.27083333333333,23.7375,23091
+5946510,1,3,1997.0,23.04,15.98,Paleogene,Upper Bhuban,Tripura,Arthropoda,marine indet.,92.25416666666666,23.7375,23092
+5946567,1,5,2003.0,15.98,11.63,Neogene,Upper Bhuban,Mizoram,Cnidaria,shallow subtidal indet.,92.72916666666667,23.7375,23092
+5947288,1,2,2006.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,coastal indet.,68.7375,23.729166666666664,23068
+5947308,1,1,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Lycopodiophyta,fluvial-lacustrine indet.,68.90416666666667,23.729166666666664,23068
+5949186,1,2,1976.0,298.9,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial indet.,84.55416666666667,23.729166666666664,23084
+5949394,1,7,1976.0,259.51,251.902,Permian,,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,86.2875,23.729166666666664,23086
+5949460,1,1,1976.0,298.9,251.902,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,86.8375,23.729166666666664,23086
+5949474,1,2,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Gymnospermae,fluvial-lacustrine indet.,86.95416666666667,23.729166666666664,23086
+5950900,1,11,2022.0,41.03,37.71,Paleogene,Harudi,Gujarat,Arthropoda,terrestrial indet.,68.8375,23.72083333333333,23068
+5950918,3,11,2011.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,marine indet.,68.9875,23.72083333333333,23068
+5950920,2,2,2017.0,165.3,161.5,Jurassic,,Gujarat,Mollusca,marine indet.,69.00416666666666,23.72083333333333,23069
+5952790,1,1,1976.0,259.51,251.902,Permian,,Jharkhand,Cycadophyta,fluvial-lacustrine indet.,84.5875,23.72083333333333,23084
+5953067,1,4,1976.0,259.51,251.902,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,86.89583333333333,23.72083333333333,23086
+5953087,2,12,1976.0,259.51,251.902,Permian,,West Bengal,Gymnospermae,fluvial-lacustrine indet.,87.0625,23.72083333333333,23087
+5953766,4,18,2001.0,23.04,15.98,Paleogene,Upper Bhuban,Mizoram,Mollusca,shoreface,92.72083333333333,23.72083333333333,23092
+5954492,2,2,2009.0,33.9,27.3,Paleogene,Maniyara Fort,Gujarat,Rhodophyta,shallow subtidal indet.,68.77083333333333,23.7125,23068
+5954515,1,10,2005.0,145.06,143.1,Jurassic,Bhuj,Gujarat,Mollusca,shallow subtidal indet.,68.9625,23.7125,23068
+5954518,1,6,2002.0,48.07,41.03,Paleogene,Fulra,Gujarat,Rhodophyta,slope,68.9875,23.7125,23068
+5954527,2,8,2002.0,168.2,161.5,Jurassic,Chari,Gujarat,Chordata,marginal marine indet.,69.0625,23.7125,23069
+5956672,1,15,1976.0,251.902,246.7,Permian,Maitur,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,86.9375,23.7125,23086
+5958092,1,4,2001.0,33.9,27.3,Paleogene,Maniyara Fort,Gujarat,Rhodophyta,shallow subtidal indet.,68.77083333333333,23.704166666666666,23068
+5958093,1,4,1992.0,48.07,41.03,Paleogene,Fulra Limestone,Gujarat,Rhodophyta,shallow subtidal indet.,68.77916666666667,23.704166666666666,23068
+5958094,2,19,2005.0,48.07,37.71,Paleogene,Fulra,Gujarat,Bryozoa,marine indet.,68.7875,23.704166666666666,23068
+5958126,1,44,1997.0,168.2,165.3,Jurassic,Patcham,Gujarat,Porifera,offshore ramp,69.05416666666666,23.704166666666666,23069
+5958341,2,5,1964.0,143.1,5.333,Paleogene,Bhuj,Gujarat,Chordata,terrestrial indet.,70.84583333333333,23.704166666666666,23070
+5960273,1,4,1991.0,259.51,246.7,Permian,Raniganj,West Bengal,Equisetophyta,fluvial indet.,86.94583333333333,23.704166666666666,23086
+5961692,1,9,1991.0,56.0,48.07,Paleogene,,Gujarat,Angiospermae,fluvial indet.,68.77083333333333,23.695833333333333,23068
+5963132,1,2,1976.0,143.1,100.5,Cretaceous,Bansa,Madhya Pradesh,Pteridophyta,fluvial-lacustrine indet.,80.77083333333333,23.695833333333333,23080
+5963868,1,22,1976.0,259.51,251.902,Permian,,West Bengal,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,86.90416666666667,23.695833333333333,23086
+5963878,1,6,1976.0,259.51,251.902,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,86.9875,23.695833333333333,23086
+5963883,1,1,1976.0,259.51,251.902,Permian,,West Bengal,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,87.02916666666667,23.695833333333333,23087
+5963885,1,5,1991.0,298.9,251.902,Permian,Raniganj,West Bengal,Gymnospermae,fluvial-lacustrine indet.,87.04583333333333,23.695833333333333,23087
+5965304,1,21,1984.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Lycopodiophyta,terrestrial indet.,68.87083333333334,23.6875,23068
+5965325,3,14,2011.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,marine indet.,69.04583333333333,23.6875,23069
+5965328,2,2,2017.0,165.3,161.5,Jurassic,,Gujarat,Mollusca,carbonate indet.,69.07083333333334,23.6875,23069
+5967278,1,1,1991.0,290.1,274.4,Permian,Barakar,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,85.32083333333333,23.6875,23085
+5968922,1,7,1979.0,149.2,143.1,Jurassic,Umia,Gujarat,Mollusca,marine indet.,69.02083333333333,23.679166666666667,23069
+5968928,10,23,1917.0,168.2,161.5,Jurassic,Chari,Gujarat,Mollusca,marine indet.,69.07083333333334,23.679166666666667,23069
+5970623,1,4,1976.0,259.51,251.902,Permian,,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,83.19583333333333,23.679166666666667,23083
+5971059,1,1,1976.0,259.51,251.902,Permian,,West Bengal,Equisetophyta,fluvial-lacustrine indet.,86.82916666666667,23.679166666666667,23086
+5971106,1,1,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Gymnospermae,fluvial-lacustrine indet.,87.22083333333333,23.679166666666667,23087
+5971162,1,17,1991.0,11.63,5.333,Neogene,,West Bengal,Angiospermae,fluvial indet.,87.6875,23.679166666666667,23087
+5972462,1,2,1988.0,72.2,66.0,Cretaceous,Takli,Gujarat,Chordata,terrestrial indet.,68.52083333333333,23.670833333333334,23068
+5972496,1,10,1994.0,33.9,27.3,Paleogene,Maniyara Fort,Gujarat,Cnidaria,"reef, buildup or bioherm",68.80416666666666,23.670833333333334,23068
+5972520,3,21,1994.0,168.2,154.8,Jurassic,Chari,Gujarat,Mollusca,shallow subtidal indet.,69.00416666666666,23.670833333333334,23069
+5972526,1,1,1970.0,168.2,165.3,Jurassic,,Gujarat,Cnidaria,carbonate indet.,69.05416666666666,23.670833333333334,23069
+5974482,1,1,1991.0,290.1,274.4,Permian,Barakar,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,85.35416666666667,23.670833333333334,23085
+5974677,1,4,1963.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.97916666666667,23.670833333333334,23086
+5974683,1,3,1976.0,259.51,251.902,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.02916666666667,23.670833333333334,23087
+5974697,1,1,1976.0,259.51,251.902,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.14583333333333,23.670833333333334,23087
+5974720,1,31,1976.0,251.902,246.7,Permian,Panchet,West Bengal,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,87.3375,23.670833333333334,23087
+5979682,2,10,1975.0,56.0,37.71,Paleogene,Harudi,Gujarat,Chordata,lagoonal/restricted shallow subtidal,68.6875,23.65416666666667,23068
+5979734,1,5,1976.0,143.1,100.5,Cretaceous,,Gujarat,Gymnospermae,fluvial-lacustrine indet.,69.12083333333334,23.65416666666667,23069
+5981683,1,1,1991.0,290.1,274.4,Permian,Barakar,Jharkhand,Peltaspermophyta,fluvial-lacustrine indet.,85.3625,23.65416666666667,23085
+5981890,1,3,1976.0,259.51,251.902,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.0875,23.65416666666667,23087
+5981901,1,4,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.17916666666667,23.65416666666667,23087
+5981910,1,1,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.25416666666666,23.65416666666667,23087
+5983276,1,5,2019.0,41.03,37.71,Paleogene,Harudi,Gujarat,Mollusca,lagoonal/restricted shallow subtidal,68.6375,23.645833333333336,23068
+5983278,1,12,1975.0,41.03,37.71,Paleogene,Harudi,Gujarat,Angiospermae,lagoonal/restricted shallow subtidal,68.65416666666667,23.645833333333336,23068
+5983279,1,2,2015.0,41.03,37.71,Paleogene,Harudi,Gujarat,Mollusca,marine indet.,68.6625,23.645833333333336,23068
+5983290,1,1,1993.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,marine indet.,68.75416666666666,23.645833333333336,23068
+5983317,1,6,2002.0,143.1,137.05,Cretaceous,Bhuj,Gujarat,Mollusca,shoreface,68.97916666666667,23.645833333333336,23068
+5984724,2,4,1976.0,161.5,100.5,Cretaceous,Bansa,Madhya Pradesh,Equisetophyta,fluvial indet.,80.70416666666667,23.645833333333336,23080
+5985003,1,1,1976.0,259.51,251.902,Permian,,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,83.02916666666667,23.645833333333336,23083
+5985012,1,4,1976.0,259.51,246.7,Permian,,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,83.10416666666667,23.645833333333336,23083
+5985165,1,3,1976.0,298.9,251.902,Permian,,Jharkhand,Gymnospermae,fluvial-lacustrine indet.,84.37916666666666,23.645833333333336,23084
+5985293,1,10,1976.0,290.1,274.4,Permian,,Jharkhand,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,85.44583333333333,23.645833333333336,23085
+5985413,1,1,1976.0,290.1,274.4,Permian,,Jharkhand,Pteridophyta,fluvial-lacustrine indet.,86.44583333333333,23.645833333333336,23086
+5985465,2,4,1961.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.87916666666666,23.645833333333336,23086
+5985466,1,11,1865.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,fluvial indet.,86.8875,23.645833333333336,23086
+5985481,1,1,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Sphenophyta,fluvial-lacustrine indet.,87.0125,23.645833333333336,23087
+5989065,1,1,1969.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,fluvial indet.,86.87916666666666,23.637500000000003,23086
+5989067,1,1,2002.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,channel lag,86.89583333333333,23.637500000000003,23086
+5989068,2,2,1961.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,fluvial indet.,86.90416666666667,23.637500000000003,23086
+5989093,1,9,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Pteridophyta,fluvial-lacustrine indet.,87.1125,23.637500000000003,23087
+5990513,3,8,2002.0,149.2,113.2,Cretaceous,Bhuj,Gujarat,Mollusca,coastal indet.,68.94583333333334,23.629166666666666,23068
+5990998,1,4,1976.0,143.1,100.5,Cretaceous,Himatnagar,Gujarat,Pteridophyta,fluvial-lacustrine indet.,72.9875,23.629166666666666,23072
+5992665,1,3,1969.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,fluvial indet.,86.87916666666666,23.629166666666666,23086
+5992668,1,1,2012.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.90416666666667,23.629166666666666,23086
+5992669,3,3,1961.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.9125,23.629166666666666,23086
+5992676,1,2,1958.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.97083333333333,23.629166666666666,23086
+5992688,1,1,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Gymnospermae,fluvial-lacustrine indet.,87.07083333333333,23.629166666666666,23087
+5994138,3,5,1996.0,165.3,154.8,Jurassic,Chari,Gujarat,Mollusca,carbonate indet.,69.15416666666667,23.620833333333334,23069
+5995588,1,1,1991.0,237.0,201.4,Triassic,Tiki,Madhya Pradesh,Ginkgophyta,fluvial-lacustrine indet.,81.2375,23.620833333333334,23081
+5996268,1,1,1963.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.90416666666667,23.620833333333334,23086
+5996272,1,1,1961.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.9375,23.620833333333334,23086
+5996273,1,2,1963.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.94583333333333,23.620833333333334,23086
+5996277,1,1,1963.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.97916666666667,23.620833333333334,23086
+5996284,1,2,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.0375,23.620833333333334,23087
+5996292,1,2,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.10416666666667,23.620833333333334,23087
+5996295,1,2,1882.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,87.12916666666666,23.620833333333334,23087
+5997964,1,1,1991.0,23.04,5.333,Paleogene,,Gujarat,Angiospermae,fluvial indet.,71.0375,23.6125,23071
+5999876,1,1,1963.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.97083333333333,23.6125,23086
+5999897,1,68,1976.0,259.51,251.902,Permian,,West Bengal,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,87.14583333333333,23.6125,23087
+6001320,1,68,1976.0,161.5,100.5,Jurassic,Bhuj,Gujarat,Pteridophyta,marginal marine indet.,69.00416666666666,23.604166666666664,23069
+6008473,2,8,2012.0,41.03,37.71,Paleogene,Harudi,Gujarat,Mollusca,lagoonal,68.6125,23.5875,23068
+6008549,1,1,2015.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,marine indet.,69.24583333333334,23.5875,23069
+6010704,1,17,1976.0,251.902,201.4,Permian,,West Bengal,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,87.20416666666667,23.5875,23087
+6012077,2,19,2011.0,59.24,48.07,Paleogene,Fulra Dam,Gujarat,Mollusca,marine indet.,68.64583333333333,23.579166666666666,23068
+6014294,1,1,1991.0,11.63,5.333,Neogene,,West Bengal,Angiospermae,fluvial indet.,87.12083333333334,23.579166666666666,23087
+6015673,1,1,2012.0,56.0,48.07,Paleogene,Naredi,Gujarat,Mollusca,lagoonal/restricted shallow subtidal,68.6125,23.570833333333333,23068
+6015678,1,1,1975.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,marine indet.,68.65416666666667,23.570833333333333,23068
+6015686,1,3,1972.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,marine indet.,68.72083333333333,23.570833333333333,23068
+6020216,1,4,1976.0,293.52,274.4,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,76.47083333333333,23.5625,23076
+6025065,1,1,1961.0,251.902,248.1,Permian,Panchet,West Bengal,Chordata,terrestrial indet.,86.87916666666666,23.554166666666667,23086
+6026513,2,12,1975.0,23.04,15.98,Paleogene,Khari Nadi,Gujarat,Chordata,marine indet.,68.94583333333334,23.545833333333334,23068
+6026595,1,2,1976.0,100.5,66.0,Cretaceous,Chari,Gujarat,Chlorophyta,fluvial indet.,69.62916666666666,23.545833333333334,23069
+6027936,1,1,1983.0,293.52,290.1,Permian,,Madhya Pradesh,Brachiopoda,marine indet.,80.80416666666667,23.545833333333334,23080
+6032336,6,34,1996.0,23.04,15.98,Paleogene,,West Bengal,Mollusca,transition zone/lower shoreface,87.47083333333333,23.5375,23087
+6032337,3,9,1996.0,23.04,15.98,Paleogene,,West Bengal,Mollusca,transition zone/lower shoreface,87.47916666666667,23.5375,23087
+6033681,3,13,2014.0,41.03,37.71,Paleogene,Harudi,Gujarat,Mollusca,marine indet.,68.67916666666666,23.52916666666667,23068
+6033682,1,1,2012.0,56.0,48.07,Paleogene,Naredi,Gujarat,Mollusca,lagoonal/restricted shallow subtidal,68.6875,23.52916666666667,23068
+6033683,1,2,2015.0,41.03,37.71,Paleogene,Harudi,Gujarat,Mollusca,marine indet.,68.69583333333334,23.52916666666667,23068
+6033713,2,66,1976.0,66.0,48.07,Paleogene,Laki,Gujarat,Angiospermae,marginal marine indet.,68.94583333333334,23.52916666666667,23068
+6035933,8,30,1996.0,27.3,15.98,Paleogene,,West Bengal,Mollusca,transition zone/lower shoreface,87.44583333333333,23.52916666666667,23087
+6037280,1,2,2024.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,marine indet.,68.67083333333333,23.520833333333336,23068
+6037281,1,1,2012.0,41.03,37.71,Paleogene,Harudi,Gujarat,Mollusca,lagoonal,68.67916666666666,23.520833333333336,23068
+6037282,2,15,1992.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,marine indet.,68.6875,23.520833333333336,23068
+6040883,2,50,2005.0,48.07,37.71,Paleogene,Harudi,Gujarat,Bryozoa,marine indet.,68.69583333333334,23.512500000000003,23068
+6040893,1,9,1984.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,estuary/bay,68.77916666666667,23.512500000000003,23068
+6040920,1,108,1994.0,168.2,165.3,Jurassic,Patcham,Gujarat,Mollusca,"reef, buildup or bioherm",69.00416666666666,23.512500000000003,23069
+6043134,15,60,1996.0,23.04,0.0117,Paleogene,,West Bengal,Mollusca,transition zone/lower shoreface,87.45416666666667,23.512500000000003,23087
+6044472,6,10,2010.0,41.03,37.71,Paleogene,Fulra Limestone,Gujarat,Rhodophyta,deep subtidal ramp,68.60416666666667,23.504166666666666,23068
+6044482,6,25,1975.0,48.07,37.71,Paleogene,Fulra Limestone,Gujarat,Rhodophyta,lagoonal/restricted shallow subtidal,68.6875,23.504166666666666,23068
+6044485,1,1,2012.0,41.03,37.71,Paleogene,Harudi,Gujarat,Mollusca,lagoonal,68.7125,23.504166666666666,23068
+6044487,1,17,1971.0,48.07,33.9,Paleogene,,Gujarat,Mollusca,estuary/bay,68.72916666666667,23.504166666666666,23068
+6048073,1,1,2005.0,48.07,41.03,Paleogene,Flura,Gujarat,Rhodophyta,"reef, buildup or bioherm",68.6125,23.495833333333334,23068
+6048086,1,1,1993.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,marine indet.,68.72083333333333,23.495833333333334,23068
+6048090,1,1,1993.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,marine indet.,68.75416666666666,23.495833333333334,23068
+6049579,1,6,1976.0,251.902,201.4,Permian,Parsora,Madhya Pradesh,Tracheophyta,fluvial-lacustrine indet.,81.1625,23.495833333333334,23081
+6049627,3,5,1972.0,161.5,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,delta plain,81.5625,23.495833333333334,23081
+6051674,1,1,2021.0,27.3,23.04,Paleogene,Maniyara Fort,Gujarat,Mollusca,shallow subtidal indet.,68.62083333333334,23.4875,23068
+6051690,1,8,2024.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,coastal indet.,68.75416666666666,23.4875,23068
+6051709,1,2,2010.0,23.04,15.98,Paleogene,Khari Nadi,Gujarat,Chordata,coastal indet.,68.9125,23.4875,23068
+6051764,1,3,2005.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,shallow subtidal indet.,69.37083333333334,23.4875,23069
+6051899,7,28,1875.0,161.5,152.21,Jurassic,Washtawa,Gujarat,Mollusca,marine indet.,70.49583333333334,23.4875,23070
+6055290,1,1,2009.0,41.03,37.71,Paleogene,Harudi,Gujarat,Chordata,coastal indet.,68.75416666666666,23.479166666666664,23068
+6055299,1,1,1993.0,27.3,23.04,Paleogene,,Gujarat,Chordata,marine indet.,68.82916666666667,23.479166666666664,23068
+6055352,1,32,1984.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Gymnospermae,terrestrial indet.,69.27083333333333,23.479166666666664,23069
+6055370,1,2,1984.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Lycopodiophyta,terrestrial indet.,69.42083333333333,23.479166666666664,23069
+6055494,6,8,2015.0,161.5,154.8,Jurassic,Washtawa,Gujarat,Mollusca,marine indet.,70.45416666666667,23.479166666666664,23070
+6055495,4,13,1998.0,161.5,152.21,Jurassic,Wagad,Gujarat,Mollusca,marine indet.,70.4625,23.479166666666664,23070
+6058873,6,10,2009.0,33.9,27.3,Paleogene,Maniyara Fort,Gujarat,Rhodophyta,shallow subtidal indet.,68.6125,23.47083333333333,23068
+6058889,1,1,1976.0,66.0,23.04,Paleogene,,Gujarat,NO_PHYLUM_SPECIFIED,marine indet.,68.74583333333334,23.47083333333333,23068
+6062470,1,1,2002.0,27.3,23.04,Paleogene,Maniyara Fort,Gujarat,Rhodophyta,open shallow subtidal,68.5875,23.4625,23068
+6062472,7,65,2009.0,33.9,23.04,Paleogene,Maniyara Fort,Gujarat,Mollusca,shallow subtidal indet.,68.60416666666667,23.4625,23068
+6062476,1,1,1978.0,27.3,23.04,Paleogene,,Gujarat,Rhodophyta,shallow subtidal indet.,68.6375,23.4625,23068
+6066074,2,21,2005.0,33.9,23.04,Paleogene,Maniyara Fort,Gujarat,Bryozoa,marine indet.,68.62083333333334,23.454166666666666,23068
+6066080,1,1,2021.0,27.3,23.04,Paleogene,Maniyara Fort,Gujarat,Mollusca,shallow subtidal indet.,68.67083333333333,23.454166666666666,23068
+6067645,1,1,1991.0,161.5,143.1,Jurassic,Jabalpur,Madhya Pradesh,Spermatophyta,fluvial-lacustrine indet.,81.7125,23.454166666666666,23081
+6068795,1,13,1991.0,2.58,0.0,Quaternary,,Tripura,Angiospermae,fluvial-lacustrine indet.,91.29583333333333,23.454166666666666,23091
+6069680,1,1,2021.0,27.3,23.04,Paleogene,Maniyara Fort,Gujarat,Mollusca,shallow subtidal indet.,68.67083333333333,23.445833333333333,23068
+6069700,1,8,2026.0,27.3,23.04,Paleogene,Maniyara Fort,Gujarat,Foraminifera,marine indet.,68.8375,23.445833333333333,23068
+6071208,1,1,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.40416666666667,23.445833333333333,23081
+6073558,2,40,2021.0,15.98,11.63,Neogene,Chhasra,Gujarat,Chordata,fluvial-deltaic indet.,70.9875,23.4375,23070
+6074690,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,80.42083333333333,23.4375,23080
+6074693,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,80.44583333333333,23.4375,23080
+6074772,1,11,1976.0,237.0,201.4,Triassic,,Madhya Pradesh,Cycadophyta,fluvial indet.,81.10416666666667,23.4375,23081
+6076903,1,13,1991.0,23.04,15.98,Paleogene,,Gujarat,Angiospermae,fluvial indet.,68.8625,23.429166666666667,23068
+6076935,1,11,1984.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Lycopodiophyta,terrestrial indet.,69.12916666666666,23.429166666666667,23069
+6078287,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,80.39583333333333,23.429166666666667,23080
+6079114,1,1,1991.0,283.3,274.4,Permian,Barakar,West Bengal,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,87.2875,23.429166666666667,23087
+6079133,1,3,1996.0,23.04,15.98,Paleogene,,West Bengal,Mollusca,transition zone/lower shoreface,87.44583333333333,23.429166666666667,23087
+6080490,1,50,2009.0,20.45,15.98,Neogene,Chasra,Gujarat,Mollusca,marine indet.,68.75416666666666,23.420833333333334,23068
+6080498,1,2,2019.0,23.04,20.45,Paleogene,Khari Nadi,Gujarat,Mollusca,open shallow subtidal,68.82083333333334,23.420833333333334,23068
+6081971,1,8,1976.0,237.0,201.4,Triassic,Parsora,Madhya Pradesh,Peltaspermophyta,fluvial indet.,81.09583333333333,23.420833333333334,23081
+6084097,1,1,2012.0,23.04,20.45,Paleogene,Khari Nadi,Gujarat,Mollusca,open shallow subtidal,68.8125,23.4125,23068
+6084188,1,1,2002.0,168.2,165.3,Jurassic,Patcham,Gujarat,Brachiopoda,carbonate indet.,69.57083333333334,23.4125,23069
+6084192,4,7,2011.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,marine indet.,69.60416666666667,23.4125,23069
+6085489,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,80.4125,23.4125,23080
+6085562,1,9,1976.0,259.51,246.7,Permian,,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,81.02083333333333,23.4125,23081
+6085575,1,13,1976.0,237.0,201.4,Triassic,,Madhya Pradesh,Gymnospermae,fluvial indet.,81.12916666666666,23.4125,23081
+6085935,1,20,1991.0,5.333,2.58,Neogene,Rajdanda,Jharkhand,Angiospermae,lacustrine indet.,84.12916666666666,23.4125,23084
+6087696,4,22,1975.0,41.03,20.45,Paleogene,Khari Nadi,Gujarat,Bryozoa,marine indet.,68.80416666666666,23.40416666666667,23068
+6091296,2,105,2005.0,23.04,15.98,Paleogene,Khari Nadi,Gujarat,Bryozoa,marine indet.,68.80416666666666,23.395833333333336,23068
+6091380,2,3,2015.0,165.3,154.8,Jurassic,Chari,Gujarat,Mollusca,marine indet.,69.50416666666666,23.395833333333336,23069
+6091420,1,6,1980.0,165.3,161.5,Jurassic,,Gujarat,Mollusca,marine indet.,69.8375,23.395833333333336,23069
+6091503,1,1,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Equisetophyta,fluvial indet.,70.52916666666667,23.395833333333336,23070
+6092760,1,6,1976.0,251.902,246.7,Permian,Parsora,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.00416666666666,23.395833333333336,23081
+6094886,1,10,2009.0,27.3,23.04,Paleogene,Khari Nadi,Gujarat,Mollusca,shallow subtidal indet.,68.72083333333333,23.387500000000003,23068
+6095170,1,1,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Pteridophyta,fluvial-lacustrine indet.,71.0875,23.387500000000003,23071
+6098535,1,4,1997.0,165.3,161.5,Jurassic,Chari,Gujarat,Mollusca,shallow subtidal indet.,69.12916666666666,23.379166666666666,23069
+6098581,1,1,2010.0,168.2,165.3,Jurassic,Patcham,Gujarat,Echinodermata,deep subtidal indet.,69.5125,23.379166666666666,23069
+6098602,1,61,1968.0,161.5,143.1,Jurassic,,Gujarat,Pteridophyta,fluvial indet.,69.6875,23.379166666666666,23069
+6098625,1,1,1996.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,shallow subtidal indet.,69.87916666666666,23.379166666666666,23069
+6099964,1,1,2007.0,251.902,246.7,Permian,Parsora,Madhya Pradesh,Arthropoda,pond,81.0375,23.379166666666666,23081
+6102084,1,1,1986.0,23.04,15.98,Paleogene,Vinjhan Shale,Gujarat,Chordata,marine indet.,68.70416666666667,23.370833333333334,23068
+6102089,1,1,1985.0,23.04,15.98,Paleogene,Vinjhan Shale,Gujarat,NO_PHYLUM_SPECIFIED,marine indet.,68.74583333333334,23.370833333333334,23068
+6102097,2,41,2005.0,23.04,15.98,Neogene,Chaasra,Gujarat,Bryozoa,marine indet.,68.8125,23.370833333333334,23068
+6102109,1,1,2009.0,23.04,20.45,Paleogene,Khari Nadi,Gujarat,Chordata,coastal indet.,68.9125,23.370833333333334,23068
+6102205,1,8,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Pteridophyta,fluvial indet.,69.7125,23.370833333333334,23069
+6102209,3,5,2011.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,marine indet.,69.74583333333334,23.370833333333334,23069
+6102227,2,2,2015.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,marine indet.,69.89583333333333,23.370833333333334,23069
+6103495,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,80.4625,23.370833333333334,23080
+6105695,1,4,2019.0,23.04,20.45,Paleogene,Khari Nadi,Gujarat,Mollusca,open shallow subtidal,68.79583333333333,23.3625,23068
+6105697,1,7,2007.0,20.45,15.98,Neogene,Chhasra,Gujarat,Porifera,marine indet.,68.8125,23.3625,23068
+6107164,1,27,1976.0,293.52,290.1,Permian,,Madhya Pradesh,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,81.0375,23.3625,23081
+6109293,1,3,2019.0,20.45,15.98,Neogene,Chhasra,Gujarat,Mollusca,open shallow subtidal,68.77916666666667,23.354166666666664,23068
+6110650,2,2,1878.0,66.0,0.0117,Quaternary,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial-lacustrine indet.,80.0875,23.354166666666664,23080
+6111505,1,2,1976.0,290.1,274.4,Permian,,West Bengal,Peltaspermophyta,fluvial-lacustrine indet.,87.2125,23.354166666666664,23087
+6113018,1,1,1977.0,165.3,161.5,Jurassic,,Gujarat,Mollusca,marine indet.,69.82083333333334,23.34583333333333,23069
+6114371,1,4,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.09583333333333,23.34583333333333,23081
+6116598,1,20,1968.0,161.5,143.1,Jurassic,Katrol,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.65416666666667,23.3375,23069
+6117862,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,80.1875,23.3375,23080
+6117964,2,44,1976.0,293.52,274.4,Permian,Karharbari,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,81.0375,23.3375,23081
+6118762,1,1,1991.0,2.58,0.0117,Quaternary,,West Bengal,Pteridophyta,fluvial-lacustrine indet.,87.6875,23.3375,23087
+6120472,4,64,2003.0,0.129,0.0117,Quaternary,Chaya,Gujarat,Arthropoda,"reef, buildup or bioherm",71.9375,23.329166666666666,23071
+6121601,1,1,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Pteridophyta,fluvial-lacustrine indet.,81.34583333333333,23.329166666666666,23081
+6121608,1,2,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.40416666666667,23.329166666666666,23081
+6123712,1,1,2012.0,20.45,15.98,Neogene,Chhasra,Gujarat,Mollusca,shallow subtidal indet.,68.9375,23.320833333333333,23068
+6123812,1,120,1968.0,119.57,110.1,Cretaceous,Bhuj,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.77083333333333,23.320833333333333,23069
+6123855,1,4,1976.0,143.1,100.5,Cretaceous,,Gujarat,Pteridophyta,fluvial-lacustrine indet.,70.12916666666666,23.320833333333333,23070
+6125918,1,1,1976.0,11.63,5.333,Neogene,,West Bengal,Angiospermae,fluvial-lacustrine indet.,87.32083333333333,23.320833333333333,23087
+6127358,1,8,1991.0,161.5,143.1,Jurassic,Bhuj,Gujarat,Cycadophyta,fluvial indet.,69.32083333333334,23.3125,23069
+6130996,6,9,1917.0,168.2,161.5,Jurassic,Chari,Gujarat,Brachiopoda,carbonate indet.,69.6375,23.304166666666667,23069
+6132406,1,4,1976.0,290.1,274.4,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.3875,23.304166666666667,23081
+6134598,1,55,1968.0,161.5,143.1,Jurassic,Katrol,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.65416666666667,23.295833333333334,23069
+6134603,1,26,1968.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.69583333333334,23.295833333333334,23069
+6134636,1,12,1994.0,165.3,161.5,Jurassic,Chari,Gujarat,Mollusca,"reef, buildup or bioherm",69.97083333333333,23.295833333333334,23069
+6135981,1,2,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.17916666666667,23.295833333333334,23081
+6138204,1,4,1991.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Lycopodiophyta,fluvial-lacustrine indet.,69.70416666666667,23.2875,23069
+6139529,1,8,1976.0,293.52,274.4,Permian,,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,80.74583333333334,23.2875,23080
+6141762,1,45,1976.0,161.5,100.5,Jurassic,Bhuj,Gujarat,Gymnospermae,fluvial-lacustrine indet.,69.35416666666667,23.27916666666667,23069
+6141798,1,55,1968.0,161.5,143.1,Jurassic,Katrol,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.65416666666667,23.27916666666667,23069
+6141806,1,13,1968.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.72083333333333,23.27916666666667,23069
+6145397,1,36,1968.0,161.5,143.1,Jurassic,Katrol,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.64583333333333,23.270833333333336,23069
+6145760,1,1,1990.0,66.0,15.98,Paleogene,Gaj Clay,Gujarat,Chordata,terrestrial indet.,72.67083333333333,23.270833333333336,23072
+6146811,1,1,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.42916666666667,23.270833333333336,23081
+6152630,1,13,1991.0,5.333,2.58,Neogene,,Gujarat,Angiospermae,fluvial indet.,69.92083333333333,23.254166666666666,23069
+6152657,2,10,2018.0,11.63,5.333,Neogene,Sandhan,Gujarat,Chordata,terrestrial indet.,70.14583333333333,23.254166666666666,23070
+6154094,1,2,1991.0,237.0,201.4,Triassic,Tiki,Madhya Pradesh,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,82.12083333333334,23.254166666666666,23082
+6156537,7,31,1988.0,56.0,41.03,Paleogene,Kalol,Gujarat,Foraminifera,marine indet.,72.47916666666667,23.245833333333334,23072
+6159768,1,1,1991.0,161.5,143.1,Jurassic,Bhuj,Gujarat,Gymnospermae,fluvial-lacustrine indet.,69.40416666666667,23.2375,23069
+6159862,1,2,2022.0,11.63,7.246,Neogene,Sandhan,Gujarat,Chordata,terrestrial indet.,70.1875,23.2375,23070
+6161216,1,4,1976.0,290.1,274.4,Permian,,Madhya Pradesh,NO_PHYLUM_SPECIFIED,fluvial indet.,81.47083333333333,23.2375,23081
+6161289,1,7,1984.0,227.3,205.7,Triassic,Tiki,Madhya Pradesh,Tracheophyta,fluvial-lacustrine indet.,82.07916666666667,23.2375,23082
+6166992,1,1,1991.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Gymnospermae,fluvial indet.,69.60416666666667,23.22083333333333,23069
+6167008,1,9,1976.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Gymnospermae,fluvial-lacustrine indet.,69.7375,23.22083333333333,23069
+6170535,1,7,1976.0,5.333,2.58,Neogene,,Gujarat,Angiospermae,fluvial-lacustrine indet.,69.12916666666666,23.2125,23069
+6170588,1,1,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.57083333333334,23.2125,23069
+6170606,1,3,1984.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Lycophyta,terrestrial indet.,69.72083333333333,23.2125,23069
+6170649,1,6,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Pteridophyta,fluvial-lacustrine indet.,70.07916666666667,23.2125,23070
+6172104,1,3,1976.0,298.9,251.902,Permian,,Chhattisgarh,Gymnospermae,fluvial-lacustrine indet.,82.20416666666667,23.2125,23082
+6174187,1,21,1984.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Gymnospermae,terrestrial indet.,69.5625,23.204166666666666,23069
+6175451,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,80.09583333333333,23.204166666666666,23080
+6175705,1,13,1959.0,298.9,293.52,Permian,Talchir,Chhattisgarh,Mollusca,coastal indet.,82.2125,23.204166666666666,23082
+6177811,3,5,1991.0,161.5,149.2,Jurassic,Chari,Gujarat,Mollusca,marine indet.,69.7625,23.195833333333333,23069
+6177812,1,1,2017.0,165.3,161.5,Jurassic,,Gujarat,Mollusca,marine indet.,69.77083333333333,23.195833333333333,23069
+6177816,19,405,1979.0,165.3,154.8,Jurassic,Habo beds,Gujarat,Mollusca,marine indet.,69.80416666666666,23.195833333333333,23069
+6179303,1,19,1976.0,290.1,274.4,Permian,,Chhattisgarh,NO_PHYLUM_SPECIFIED,fluvial indet.,82.19583333333333,23.195833333333333,23082
+6179821,1,8,1976.0,259.51,251.902,Permian,Raniganj,West Bengal,Gymnospermae,fluvial-lacustrine indet.,86.5125,23.195833333333333,23086
+6181428,1,1,1976.0,66.0,23.04,Paleogene,,Gujarat,Angiospermae,fluvial-lacustrine indet.,69.90416666666667,23.1875,23069
+6182724,1,5,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,80.70416666666667,23.1875,23080
+6182920,1,24,1976.0,290.1,274.4,Permian,,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,82.3375,23.1875,23082
+6182925,1,7,1991.0,298.9,251.902,Permian,,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,82.37916666666666,23.1875,23082
+6184965,1,17,1991.0,161.5,143.1,Jurassic,Bhuj,Gujarat,Gymnospermae,fluvial indet.,69.37916666666666,23.179166666666667,23069
+6184996,1,1,1996.0,161.5,154.8,Jurassic,Chari,Gujarat,Mollusca,shallow subtidal indet.,69.6375,23.179166666666667,23069
+6186105,1,1,1878.0,3.6,0.0117,Neogene,,Madhya Pradesh,Chordata,terrestrial indet.,78.87916666666666,23.179166666666667,23078
+6186233,2,17,1976.0,161.5,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial-lacustrine indet.,79.94583333333333,23.179166666666667,23079
+6186496,1,2,1976.0,290.1,274.4,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,82.1375,23.179166666666667,23082
+6189134,1,1,2001.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,74.12083333333334,23.170833333333334,23074
+6189833,3,20,1877.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,79.94583333333333,23.170833333333334,23079
+6189836,7,36,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,79.97083333333333,23.170833333333334,23079
+6189838,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,79.9875,23.170833333333334,23079
+6190020,1,12,1976.0,259.51,246.7,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.50416666666666,23.170833333333334,23081
+6190695,1,1,1991.0,259.51,251.902,Permian,Raniganj,West Bengal,Equisetophyta,fluvial indet.,87.12916666666666,23.170833333333334,23087
+6192224,2,3,1990.0,161.5,100.5,Cretaceous,Bhuj,Gujarat,Chordata,terrestrial indet.,69.87083333333334,23.1625,23069
+6193722,1,4,1991.0,298.9,290.1,Permian,Talchir,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,82.35416666666667,23.1625,23082
+6197309,1,3,1991.0,298.9,251.902,Permian,,Chhattisgarh,Gymnospermae,fluvial-lacustrine indet.,82.24583333333334,23.15416666666667,23082
+6203538,1,2,2001.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,74.15416666666667,23.137500000000003,23074
+6204282,1,3,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,80.35416666666667,23.137500000000003,23080
+6207045,1,4,1994.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,"""floodplain""",73.37916666666666,23.129166666666666,23073
+6207863,2,20,1990.0,83.6,66.0,Cretaceous,,Madhya Pradesh,Angiospermae,fluvial indet.,80.19583333333333,23.129166666666666,23080
+6208118,1,1,1991.0,290.1,274.4,Permian,,Chhattisgarh,Spermatophyta,fluvial-lacustrine indet.,82.32083333333333,23.129166666666666,23082
+6210186,1,3,1984.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Lycophyta,terrestrial indet.,69.55416666666666,23.120833333333334,23069
+6211848,1,1,1976.0,290.1,274.4,Permian,,Chhattisgarh,Peltaspermophyta,fluvial-lacustrine indet.,83.40416666666667,23.120833333333334,23083
+6213787,1,1,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Pteridophyta,fluvial-lacustrine indet.,69.5625,23.1125,23069
+6215113,1,17,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,80.6125,23.1125,23080
+6215243,1,7,1991.0,298.9,251.902,Permian,,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,81.69583333333333,23.1125,23081
+6217323,2,12,1967.0,23.04,5.333,Neogene,,Gujarat,Chordata,marine indet.,69.02916666666667,23.104166666666664,23069
+6217325,2,2,2012.0,20.45,15.98,Neogene,Chhasra,Gujarat,Mollusca,marine indet.,69.04583333333333,23.104166666666664,23069
+6217371,1,7,1991.0,161.5,143.1,Jurassic,Bhuj,Gujarat,Gymnospermae,fluvial indet.,69.42916666666666,23.104166666666664,23069
+6217846,1,2,1995.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.3875,23.104166666666664,23073
+6218620,3,5,1976.0,161.5,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,dry floodplain,79.8375,23.104166666666664,23079
+6218655,1,112,1976.0,161.5,100.5,Jurassic,Jabalpur,Madhya Pradesh,Gymnospermae,fluvial indet.,80.12916666666666,23.104166666666664,23080
+6219665,1,18,2010.0,48.07,41.03,Paleogene,Sylhet Limestone,West Bengal,Chlorophyta,open shallow subtidal,88.54583333333333,23.104166666666664,23088
+6220923,1,3,2009.0,20.45,15.98,Neogene,Chasra,Gujarat,Arthropoda,coastal indet.,69.02916666666667,23.09583333333333,23069
+6220925,1,30,2009.0,20.45,15.98,Neogene,Chasra,Gujarat,Mollusca,coastal indet.,69.04583333333333,23.09583333333333,23069
+6220982,1,2,1991.0,174.7,143.1,Jurassic,Bhuj,Gujarat,Peltaspermophyta,fluvial-lacustrine indet.,69.52083333333333,23.09583333333333,23069
+6221042,2,18,1995.0,72.2,66.0,Cretaceous,,Gujarat,Arthropoda,lacustrine indet.,70.02083333333333,23.09583333333333,23070
+6221538,1,2,2001.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,74.15416666666667,23.09583333333333,23074
+6222220,1,1,1998.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,"""floodplain""",79.8375,23.09583333333333,23079
+6224483,1,12,2001.0,33.9,27.3,Paleogene,Maniyara Fort,Gujarat,Rhodophyta,shallow subtidal indet.,68.69583333333334,23.0875,23068
+6224522,1,3,2019.0,20.45,15.98,Neogene,Chhasra,Gujarat,Mollusca,open shallow subtidal,69.02083333333333,23.0875,23069
+6224624,1,2,1976.0,143.1,100.5,Cretaceous,,Gujarat,Gymnospermae,fluvial-lacustrine indet.,69.87083333333334,23.0875,23069
+6225046,1,1,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.3875,23.0875,23073
+6225832,1,2,1990.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,79.9375,23.0875,23079
+6228158,1,13,1976.0,143.1,100.5,Cretaceous,Bhuj,Gujarat,Gymnospermae,terrestrial indet.,69.32083333333334,23.079166666666666,23069
+6228639,1,2,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.32916666666667,23.079166666666666,23073
+6228642,1,2,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.35416666666667,23.079166666666666,23073
+6232722,1,1,1976.0,100.5,66.0,Cretaceous,,Madhya Pradesh,Angiospermae,fluvial indet.,77.35416666666667,23.070833333333333,23077
+6233115,1,3,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,80.62916666666666,23.070833333333333,23080
+6233918,1,1,1991.0,11.63,5.333,Neogene,,West Bengal,Angiospermae,fluvial indet.,87.32083333333333,23.070833333333333,23087
+6235406,1,1,1976.0,161.5,143.1,Jurassic,,Gujarat,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,69.72083333333333,23.0625,23069
+6235649,1,30,1991.0,2.58,0.0,Quaternary,,Gujarat,Angiospermae,fluvial indet.,71.74583333333334,23.0625,23071
+6239439,1,1,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.32916666666667,23.054166666666667,23073
+6239441,3,17,1987.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,crevasse splay,73.34583333333333,23.054166666666667,23073
+6240421,1,3,1991.0,298.9,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,81.5125,23.054166666666667,23081
+6243039,1,1,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.32916666666667,23.045833333333334,23073
+6250239,1,2,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.32916666666667,23.02916666666667,23073
+6252070,2,4,1990.0,56.0,37.71,Paleogene,Sylhet Limestone,West Bengal,Chlorophyta,shallow subtidal indet.,88.5875,23.02916666666667,23088
+6261034,1,1,1994.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,peritidal,73.2875,23.004166666666666,23073
+6267000,3,140,2003.0,33.9,11.63,Paleogene,Boka Bil,Mizoram,Mollusca,coastal indet.,93.00416666666666,22.995833333333334,22093
+6268237,1,1,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,peritidal,73.3125,22.9875,22073
+6268240,1,1,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.3375,22.9875,22073
+6272553,1,1,1921.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,79.27916666666667,22.979166666666664,22079
+6279039,1,2,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,peritidal,73.32916666666667,22.9625,22073
+6279146,1,1,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,74.22083333333333,22.9625,22074
+6279714,1,5,1991.0,161.5,143.1,Jurassic,Jabalpur,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,78.95416666666667,22.9625,22078
+6282737,1,1,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,74.14583333333333,22.954166666666666,22074
+6285899,1,8,1991.0,2.58,0.0,Quaternary,,Gujarat,Angiospermae,fluvial-lacustrine indet.,70.49583333333334,22.945833333333333,22070
+6286943,1,1,2024.0,0.129,0.0117,Quaternary,,Madhya Pradesh,Chordata,terrestrial indet.,79.19583333333333,22.945833333333333,22079
+6288002,1,1,1991.0,298.9,251.902,Permian,Raniganj,West Bengal,Gymnospermae,fluvial-lacustrine indet.,88.02083333333333,22.945833333333333,22088
+6297757,1,4,1967.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,79.3125,22.920833333333334,22079
+6300202,1,15,1976.0,5.333,2.58,Neogene,Naera,Gujarat,Angiospermae,fluvial-lacustrine indet.,69.6875,22.9125,22069
+6301551,1,2,2017.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,lacustrine indet.,80.92916666666667,22.9125,22080
+6304869,1,5,1991.0,161.5,143.1,Jurassic,Jabalpur,Madhya Pradesh,Gymnospermae,fluvial indet.,78.57916666666667,22.90416666666667,22078
+6306568,1,2,1997.0,23.04,15.98,Paleogene,Upper Bhuban,Mizoram,Arthropoda,marine indet.,92.7375,22.90416666666667,22092
+6307953,2,3,1989.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,74.27916666666667,22.895833333333336,22074
+6308380,1,1,1983.0,2.58,0.129,Quaternary,Lower Narmada Deposit,Madhya Pradesh,Chordata,fluvial indet.,77.8375,22.895833333333336,22077
+6308749,1,30,2004.0,72.2,66.0,Cretaceous,,Madhya Pradesh,Chordata,terrestrial indet.,80.9125,22.895833333333336,22080
+6309660,1,18,2010.0,48.07,41.03,Paleogene,Sylhet Limestone,West Bengal,Chlorophyta,open shallow subtidal,88.50416666666666,22.895833333333336,22088
+6317367,7,52,2001.0,23.04,11.63,Paleogene,Upper Bhuban,Mizoram,Mollusca,shoreface,92.72916666666667,22.879166666666666,22092
+6322240,1,2,1998.0,72.2,66.0,Cretaceous,Lameta,Gujarat,Chordata,terrestrial indet.,73.3375,22.8625,22073
+6323123,1,12,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,80.69583333333333,22.8625,22080
+6323921,1,4,1976.0,11.63,5.333,Neogene,,West Bengal,Angiospermae,fluvial-lacustrine indet.,87.34583333333333,22.8625,22087
+6327589,2,7,2009.0,56.0,41.03,Paleogene,Sylhet Limestone,West Bengal,Rhodophyta,open shallow subtidal,87.9125,22.854166666666664,22087
+6330117,1,3,1976.0,293.52,290.1,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.97916666666667,22.84583333333333,22078
+6333716,1,2,1976.0,298.9,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.97083333333333,22.8375,22078
+6338436,1,3,1983.0,2.58,0.0,Quaternary,,West Bengal,Chordata,marginal marine indet.,88.30416666666667,22.829166666666666,22088
+6343545,1,23,1976.0,143.1,100.5,Cretaceous,Dhrangadhra,Gujarat,Pteridophyta,fluvial-lacustrine indet.,70.87916666666666,22.8125,22070
+6352839,1,27,1991.0,2.58,0.0,Quaternary,,West Bengal,Angiospermae,fluvial-lacustrine indet.,88.32916666666667,22.795833333333334,22088
+6358084,1,20,1991.0,0.0117,0.0,Quaternary,,Gujarat,Angiospermae,fluvial indet.,72.0375,22.77916666666667,22072
+6369762,1,2,1976.0,161.5,143.1,Jurassic,,Madhya Pradesh,Cycadophyta,fluvial indet.,79.35416666666667,22.754166666666666,22079
+6373166,1,13,1993.0,1000.0,635.0,Precambrian,Ganurgarh,Madhya Pradesh,NO_PHYLUM_SPECIFIED,lagoonal/restricted shallow subtidal,77.72083333333333,22.745833333333334,22077
+6373298,1,5,1976.0,298.9,274.4,Permian,,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,78.82083333333333,22.745833333333334,22078
+6373571,1,5,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,81.09583333333333,22.745833333333334,22081
+6380686,1,4,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,80.3875,22.729166666666664,22080
+6392440,1,1,1966.0,0.0117,0.0,Quaternary,,West Bengal,Chordata,fluvial indet.,88.3375,22.704166666666666,22088
+6406039,1,7,1985.0,0.774,0.129,Quaternary,,Madhya Pradesh,Chordata,fluvial indet.,81.6625,22.670833333333334,22081
+6411985,1,4,1991.0,143.1,100.5,Cretaceous,,Gujarat,Pteridophyta,fluvial indet.,71.2125,22.65416666666667,22071
+6415585,1,4,1991.0,121.4,89.8,Cretaceous,,Gujarat,Pteridophyta,fluvial indet.,71.2125,22.645833333333336,22071
+6419186,1,4,1991.0,143.1,100.5,Cretaceous,,Gujarat,Pteridophyta,fluvial indet.,71.22083333333333,22.637500000000003,22071
+6423667,1,2,1998.0,246.7,241.464,Triassic,Denwa,Madhya Pradesh,Chordata,terrestrial indet.,78.5625,22.629166666666666,22078
+6424718,1,4,1976.0,23.04,2.58,Paleogene,,West Bengal,Angiospermae,fluvial indet.,87.32083333333333,22.629166666666666,22087
+6429984,1,4,1991.0,143.1,100.5,Cretaceous,,Gujarat,Pteridophyta,fluvial-lacustrine indet.,71.20416666666667,22.6125,22071
+6430804,1,11,1991.0,161.5,143.1,Jurassic,Jabalpur,Madhya Pradesh,Gymnospermae,fluvial indet.,78.0375,22.6125,22078
+6430857,1,1,2017.0,246.7,241.464,Triassic,Denwa,Madhya Pradesh,Chordata,fluvial indet.,78.47916666666667,22.6125,22078
+6433586,1,11,1976.0,143.1,100.5,Cretaceous,Dhrangadhra,Gujarat,Pteridophyta,fluvial indet.,71.22083333333333,22.604166666666664,22071
+6433616,1,2,1978.0,100.5,89.8,Cretaceous,Wadhwan,Gujarat,Echinodermata,marine indet.,71.47083333333333,22.604166666666664,22071
+6434467,1,3,1998.0,246.7,241.464,Triassic,Denwa,Madhya Pradesh,Chordata,terrestrial indet.,78.5625,22.604166666666664,22078
+6435605,1,11,2010.0,48.07,41.03,Paleogene,Sylhet Limestone,West Bengal,Chlorophyta,open shallow subtidal,88.04583333333333,22.604166666666664,22088
+6435646,1,35,1991.0,2.58,0.0,Quaternary,,West Bengal,Angiospermae,lacustrine indet.,88.3875,22.604166666666664,22088
+6439226,1,29,1991.0,2.58,0.0117,Quaternary,,West Bengal,Angiospermae,fluvial-lacustrine indet.,88.22083333333333,22.59583333333333,22088
+6442801,1,7,2012.0,48.07,41.03,Paleogene,Sylhet Limestone,West Bengal,Rhodophyta,open shallow subtidal,88.0125,22.5875,22088
+6444383,1,2,1991.0,121.4,89.8,Cretaceous,,Gujarat,Equisetophyta,fluvial-lacustrine indet.,71.19583333333334,22.579166666666666,22071
+6444384,1,26,1976.0,143.1,100.5,Cretaceous,Dhrangadhra,Gujarat,Pteridophyta,fluvial-lacustrine indet.,71.20416666666667,22.579166666666666,22071
+6446427,1,22,1991.0,0.0117,0.0,Quaternary,,West Bengal,Angiospermae,fluvial indet.,88.22916666666667,22.579166666666666,22088
+6453627,1,30,1976.0,2.58,0.0117,Quaternary,,West Bengal,Angiospermae,fluvial indet.,88.22916666666667,22.5625,22088
+6460851,1,28,1991.0,2.58,0.0,Quaternary,,West Bengal,Angiospermae,lacustrine indet.,88.42916666666667,22.545833333333334,22088
+6464441,2,25,1991.0,2.58,0.0,Quaternary,,West Bengal,Angiospermae,fluvial-lacustrine indet.,88.34583333333333,22.5375,22088
+6477566,1,1,1991.0,161.5,100.5,Jurassic,Jabalpur,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,77.72083333333333,22.504166666666666,22077
+6484767,1,1,2001.0,205.7,201.4,Triassic,Bagra,Madhya Pradesh,Arthropoda,terrestrial indet.,77.72916666666667,22.4875,22077
+6488054,1,15,2022.0,72.2,61.66,Cretaceous,Kalisindh,Madhya Pradesh,Chordata,terrestrial indet.,75.12083333333334,22.479166666666664,22075
+6490927,1,1,2003.0,0.774,0.0117,Quaternary,Chaya,Gujarat,Rhodophyta,shallow subtidal indet.,69.0625,22.47083333333333,22069
+6492051,2,15,1976.0,298.9,251.902,Permian,Damuda Series,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.42916666666667,22.47083333333333,22078
+6492266,1,5,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,80.22083333333333,22.47083333333333,22080
+6498126,1,3,2003.0,0.774,0.0117,Quaternary,Chaya,Gujarat,Rhodophyta,shallow subtidal indet.,69.05416666666666,22.454166666666666,22069
+6498127,1,2,2003.0,0.774,0.0117,Quaternary,Chaya,Gujarat,Rhodophyta,shallow subtidal indet.,69.0625,22.454166666666666,22069
+6500473,1,9,1976.0,66.0,2.58,Paleogene,,West Bengal,Pteridophyta,fluvial indet.,88.6125,22.454166666666666,22088
+6502850,1,1,1976.0,259.51,251.902,Permian,Bijori,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.42083333333333,22.445833333333333,22078
+6505320,1,5,2022.0,0.774,0.0,Quaternary,Chaya,Gujarat,Cnidaria,"reef, buildup or bioherm",69.00416666666666,22.4375,22069
+6505321,1,6,2022.0,0.774,0.0,Quaternary,Chaya,Gujarat,Cnidaria,"reef, buildup or bioherm",69.0125,22.4375,22069
+6505325,1,3,2022.0,0.774,0.0,Quaternary,Chaya,Gujarat,Cnidaria,"reef, buildup or bioherm",69.04583333333333,22.4375,22069
+6506400,1,1,2013.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,78.00416666666666,22.4375,22078
+6507585,1,5,1991.0,0.0117,0.0,Quaternary,,West Bengal,Angiospermae,fluvial-lacustrine indet.,87.87916666666666,22.4375,22087
+6508921,1,4,2022.0,0.774,0.0,Quaternary,Chaya,Gujarat,Cnidaria,"reef, buildup or bioherm",69.0125,22.429166666666667,22069
+6510044,1,4,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.37083333333334,22.429166666666667,22078
+6510050,1,12,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.42083333333333,22.429166666666667,22078
+6512520,2,41,2002.0,0.774,0.0,Quaternary,Chaya,Gujarat,Cnidaria,"reef, buildup or bioherm",69.00416666666666,22.420833333333334,22069
+6512522,1,2,2022.0,0.774,0.0,Quaternary,Chaya,Gujarat,Cnidaria,"reef, buildup or bioherm",69.02083333333333,22.420833333333334,22069
+6524050,1,1,2003.0,100.5,89.8,Cretaceous,Nimar Sandstone,Madhya Pradesh,Chordata,coastal indet.,75.0875,22.395833333333336,22075
+6525649,1,31,1991.0,2.58,0.0,Quaternary,,West Bengal,Angiospermae,fluvial-lacustrine indet.,88.4125,22.395833333333336,22088
+6527669,1,1,2013.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,lacustrine - large,75.24583333333334,22.387500000000003,22075
+6534115,1,2,2022.0,0.774,0.0,Quaternary,Chaya,Gujarat,Cnidaria,"reef, buildup or bioherm",68.9625,22.370833333333334,22068
+6534812,2,4,2003.0,100.5,89.8,Cretaceous,Nimar Sandstone,Madhya Pradesh,Angiospermae,"""channel""",74.77083333333333,22.370833333333334,22074
+6534855,1,3,1938.0,100.5,93.9,Cretaceous,,Madhya Pradesh,Brachiopoda,carbonate indet.,75.12916666666666,22.370833333333334,22075
+6534856,1,3,1976.0,72.2,66.0,Cretaceous,Coralline Limestone,Madhya Pradesh,Cyanobacteria,carbonate indet.,75.1375,22.370833333333334,22075
+6535152,1,12,1976.0,161.5,143.1,Jurassic,Jabalpur,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,77.60416666666667,22.370833333333334,22077
+6538406,1,3,2023.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.72083333333333,22.3625,22074
+6539366,1,26,1976.0,290.1,274.4,Permian,,Chhattisgarh,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,82.72083333333333,22.3625,22082
+6541323,1,3,2003.0,5.333,2.58,Neogene,Dwarka,Gujarat,Rhodophyta,shallow subtidal indet.,69.02916666666667,22.354166666666664,22069
+6541958,1,1,1977.0,143.1,66.0,Cretaceous,Nimar Sandstone,Madhya Pradesh,Chordata,marine indet.,74.32083333333333,22.354166666666664,22074
+6541991,1,1,2003.0,100.5,89.8,Cretaceous,Nimar Sandstone,Madhya Pradesh,Chordata,"""channel""",74.59583333333333,22.354166666666664,22074
+6545609,1,5,2023.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.74583333333334,22.34583333333333,22074
+6545612,1,1,1999.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.77083333333333,22.34583333333333,22074
+6545653,1,3,2016.0,85.7,66.0,Cretaceous,,Madhya Pradesh,Chordata,marginal marine indet.,75.1125,22.34583333333333,22075
+6549214,1,2,1995.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.7875,22.3375,22074
+6549252,1,2,1976.0,72.2,56.0,Cretaceous,Deccan Intertrappean,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,75.10416666666667,22.3375,22075
+6552113,1,6,2003.0,0.774,0.0117,Quaternary,Chaya,Gujarat,Rhodophyta,shallow subtidal indet.,68.94583333333334,22.329166666666666,22068
+6552813,1,5,2023.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.77916666666667,22.329166666666666,22074
+6552814,1,1,2023.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.7875,22.329166666666666,22074
+6556420,3,5,2003.0,100.5,89.8,Cretaceous,Nimar Sandstone,Madhya Pradesh,Chordata,"""channel""",74.8375,22.320833333333333,22074
+6556736,1,3,1991.0,201.4,143.1,Jurassic,Jabalpur,Madhya Pradesh,Gymnospermae,fluvial indet.,77.47083333333333,22.320833333333333,22077
+6561633,1,7,2012.0,48.07,41.03,Paleogene,Sylhet Limestone,West Bengal,Rhodophyta,open shallow subtidal,88.27916666666667,22.3125,22088
+6567183,1,2,1994.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.52916666666667,22.295833333333334,22074
+6574391,1,2,2015.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.59583333333333,22.27916666666667,22074
+6574413,2,2,1996.0,100.5,85.7,Cretaceous,Nimar Sandstone,Madhya Pradesh,Chordata,"""channel""",74.77916666666667,22.27916666666667,22074
+6577994,1,3,2015.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.62083333333334,22.270833333333336,22074
+6578457,1,1,1976.0,298.9,251.902,Permian,Motur,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.47916666666667,22.270833333333336,22078
+6581760,1,1,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,76.00416666666666,22.262500000000003,22076
+6585192,1,4,2023.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.60416666666667,22.254166666666666,22074
+6586091,1,2,1976.0,237.0,201.4,Triassic,,Chhattisgarh,Cycadophyta,fluvial-lacustrine indet.,82.09583333333333,22.254166666666666,22082
+6588793,1,4,1995.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.6125,22.245833333333334,22074
+6607193,1,1,1976.0,293.52,290.1,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,77.94583333333333,22.204166666666666,22077
+6608017,1,5,1976.0,259.51,251.902,Permian,,Odisha,Peltaspermophyta,fluvial-lacustrine indet.,84.8125,22.204166666666666,22084
+6608420,1,18,2010.0,48.07,41.03,Paleogene,Sylhet Limestone,West Bengal,Chlorophyta,open shallow subtidal,88.17083333333333,22.204166666666666,22088
+6613960,1,4,1976.0,161.5,143.1,Jurassic,Nimar,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,74.3375,22.1875,22074
+6614395,1,2,2003.0,298.9,293.52,Permian,Talchir,Madhya Pradesh,Mollusca,coastal indet.,77.9625,22.1875,22077
+6614460,1,1,1976.0,290.1,274.4,Permian,Barakar,Madhya Pradesh,Gymnospermae,fluvial-lacustrine indet.,78.50416666666666,22.1875,22078
+6615622,1,3,1991.0,2.58,0.0,Quaternary,,West Bengal,Pteridophyta,fluvial-lacustrine indet.,88.1875,22.1875,22088
+6621619,2,2,1890.0,246.7,241.464,Triassic,Denwa,Madhya Pradesh,Chordata,terrestrial indet.,78.1625,22.170833333333334,22078
+6628965,1,21,1976.0,161.5,143.1,Jurassic,,Madhya Pradesh,Pteridophyta,fluvial indet.,79.37916666666666,22.15416666666667,22079
+6635604,1,2,1995.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.70416666666667,22.137500000000003,22074
+6639165,1,3,1995.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,terrestrial indet.,74.37916666666666,22.129166666666666,22074
+6639685,1,1,1976.0,290.1,274.4,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.7125,22.129166666666666,22078
+6643352,1,1,1976.0,237.0,201.4,Triassic,,Madhya Pradesh,Equisetophyta,fluvial-lacustrine indet.,79.27083333333333,22.120833333333334,22079
+6657785,1,1,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial-lacustrine indet.,79.54583333333333,22.0875,22079
+6661160,1,2,1976.0,298.9,251.902,Permian,Motur,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,77.67083333333333,22.079166666666666,22077
+6667342,1,1,2021.0,20.45,15.98,Neogene,Gaj,Gujarat,Mollusca,intrashelf/intraplatform reef,69.1875,22.0625,22069
+6675275,1,3,1976.0,72.2,66.0,Cretaceous,Coralline Limestone,Madhya Pradesh,Cyanobacteria,carbonate indet.,75.29583333333333,22.045833333333334,22075
+6682933,1,9,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,lagoonal/restricted shallow subtidal,79.1125,22.02916666666667,22079
+6689524,1,1,1977.0,143.1,66.0,Cretaceous,Nimar,Gujarat,Chordata,marine indet.,74.0375,22.012500000000003,22074
+6690142,4,292,1937.0,72.2,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,terrestrial indet.,79.1875,22.012500000000003,22079
+6700531,1,2,1977.0,143.1,66.0,Cretaceous,Nimar Sandstone,Madhya Pradesh,Chordata,marine indet.,75.7625,21.9875,21075
+6700938,1,1,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,79.15416666666667,21.9875,21079
+6707100,3,66,2007.0,0.129,0.0,Quaternary,Chaya,Gujarat,Arthropoda,foreshore,70.50416666666666,21.97083333333333,21070
+6723446,1,24,1937.0,23.04,15.98,Paleogene,Baripada Limestone,Odisha,Chordata,carbonate indet.,86.72083333333333,21.9375,21086
+6730646,1,2,1984.0,11.63,7.246,Neogene,,Odisha,Chordata,coastal indet.,86.72083333333333,21.920833333333334,21086
+6741448,1,6,1988.0,15.98,11.63,Neogene,,Odisha,Chordata,paralic indet.,86.7375,21.895833333333336,21086
+6743478,1,18,1991.0,143.1,100.5,Cretaceous,Gardeshwar,Gujarat,Equisetophyta,fluvial indet.,73.65416666666667,21.887500000000003,21073
+6747620,1,4,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,78.17083333333333,21.879166666666666,21078
+6748647,2,29,1988.0,15.98,11.63,Neogene,,Odisha,Chordata,lagoonal/restricted shallow subtidal,86.72916666666667,21.879166666666666,21086
+6751223,1,2,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,78.19583333333333,21.870833333333334,21078
+6759447,3,52,1988.0,15.98,11.63,Neogene,,Odisha,Foraminifera,paralic indet.,86.72916666666667,21.854166666666664,21086
+6790831,1,2,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Madhya Pradesh,Angiospermae,fluvial indet.,78.2625,21.77916666666667,21078
+6799228,1,14,1991.0,0.0117,0.0,Quaternary,,West Bengal,Angiospermae,fluvial indet.,88.2375,21.762500000000003,21088
+6804177,1,7,2009.0,23.04,11.63,Paleogene,Dwarka,Gujarat,Rhodophyta,marine indet.,69.47916666666667,21.745833333333334,21069
+6805271,1,1,1976.0,259.51,251.902,Permian,,Madhya Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,78.59583333333333,21.745833333333334,21078
+6814983,1,2,2012.0,23.04,11.63,Paleogene,Dwarka,Gujarat,Rhodophyta,marine indet.,69.52916666666667,21.72083333333333,21069
+6814986,1,5,2012.0,23.04,11.63,Paleogene,Dwarka,Gujarat,Rhodophyta,marine indet.,69.55416666666666,21.72083333333333,21069
+6815018,1,2,2009.0,0.774,0.0117,Quaternary,,Gujarat,Rhodophyta,marine indet.,69.82083333333334,21.72083333333333,21069
+6833313,1,17,1979.0,23.04,15.98,Paleogene,,Gujarat,Chordata,terrestrial indet.,72.27916666666667,21.679166666666667,21072
+6844895,1,14,1950.0,66.0,61.66,Paleogene,,Madhya Pradesh,Pteridophyta,terrestrial indet.,78.79583333333333,21.65416666666667,21078
+6858525,1,33,1886.0,11.63,5.333,Neogene,Piram Conglomerate,Gujarat,Chordata,coastal indet.,72.37916666666666,21.620833333333334,21072
+6869322,1,11,1847.0,11.63,7.246,Neogene,Piram Conglomerate,Gujarat,Chordata,terrestrial indet.,72.35416666666667,21.59583333333333,21072
+6876195,1,6,2009.0,0.129,0.0,Quaternary,Chaya,Gujarat,Rhodophyta,sand shoal,69.62916666666666,21.579166666666666,21069
+6880380,1,1,1968.0,37.71,33.9,Paleogene,Amravati,Maharashtra,Mollusca,open shallow subtidal,74.50416666666666,21.570833333333333,21074
+6920604,1,1,1976.0,259.51,251.902,Permian,,Maharashtra,Pteridophyta,fluvial-lacustrine indet.,79.70416666666667,21.479166666666668,21079
+6934215,5,52,2021.0,56.0,48.07,Paleogene,Cambay Shale,Gujarat,Mollusca,marginal marine indet.,73.12916666666666,21.445833333333333,21073
+6934216,2,21,2024.0,56.0,48.07,Paleogene,Cambay Shale,Gujarat,Mollusca,lagoonal/restricted shallow subtidal,73.1375,21.445833333333333,21073
+6942000,1,1,2015.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,fluvial-lacustrine indet.,78.00416666666666,21.429166666666667,21078
+6945014,2,4,2008.0,56.0,48.07,Paleogene,,Gujarat,Arthropoda,terrestrial indet.,73.12083333333334,21.420833333333334,21073
+6945600,2,2,2013.0,72.2,66.0,Cretaceous,Lameta,Madhya Pradesh,Chordata,coarse channel fill,78.00416666666666,21.420833333333334,21078
+6948611,1,7,2017.0,56.0,48.07,Paleogene,,Gujarat,Arthropoda,terrestrial indet.,73.09583333333333,21.4125,21073
+6952211,3,6,2023.0,56.0,48.07,Paleogene,Cambay Shale,Gujarat,Mollusca,marginal marine indet.,73.09583333333333,21.40416666666667,21073
+6955809,1,72,2004.0,56.0,48.07,Paleogene,Cambay Shale,Gujarat,Chordata,lagoonal,73.07916666666667,21.395833333333332,21073
+6963007,1,3,2023.0,56.0,48.07,Paleogene,Cambay Shale,Gujarat,Mollusca,marginal marine indet.,73.0625,21.379166666666666,21073
+6967146,1,12,2018.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chlorophyta,coastal indet.,77.55416666666667,21.370833333333334,21077
+6973808,1,27,2016.0,56.0,48.07,Paleogene,Cambay Shale,Gujarat,Chordata,"""channel""",73.07083333333333,21.354166666666668,21073
+6973809,2,63,2011.0,56.0,48.07,Paleogene,,Gujarat,Arthropoda,terrestrial indet.,73.07916666666667,21.354166666666668,21073
+6974518,1,20,1861.0,72.2,66.0,Cretaceous,Takli,Maharashtra,Angiospermae,terrestrial indet.,78.9875,21.354166666666668,21078
+6977408,1,10,2016.0,56.0,48.07,Paleogene,Cambay Shale,Gujarat,Chordata,fluvial indet.,73.07083333333333,21.345833333333335,21073
+6984597,3,30,2004.0,56.0,48.07,Paleogene,Cambay Shale,Gujarat,Chordata,marine indet.,72.97916666666667,21.329166666666666,21072
+6984602,1,14,1960.0,20.45,15.98,Neogene,,Gujarat,Arthropoda,marine indet.,73.02083333333333,21.329166666666666,21073
+6999004,1,1,1976.0,23.04,2.58,Paleogene,,Gujarat,Angiospermae,fluvial-lacustrine indet.,73.0375,21.295833333333334,21073
+6999734,1,9,1976.0,259.51,251.902,Permian,,Maharashtra,Peltaspermophyta,fluvial-lacustrine indet.,79.12083333333334,21.295833333333334,21079
+7028520,1,33,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,lagoonal/restricted shallow subtidal,79.00416666666666,21.229166666666668,21079
+7035743,1,14,1976.0,259.51,251.902,Permian,,Maharashtra,Peltaspermophyta,fluvial-lacustrine indet.,79.19583333333333,21.2125,21079
+7038493,1,11,2015.0,0.774,0.0117,Quaternary,Miliolite,Gujarat,Chordata,interdune,72.1125,21.204166666666666,21072
+7050284,1,14,1989.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,crevasse splay,80.37083333333334,21.179166666666667,21080
+7053728,1,5,1860.0,72.2,66.0,Cretaceous,Takli,Maharashtra,Arthropoda,lacustrine - small,79.07083333333333,21.170833333333334,21079
+7053742,1,3,1933.0,100.5,56.0,Cretaceous,,Maharashtra,Angiospermae,lacustrine indet.,79.1875,21.170833333333334,21079
+7057340,2,7,1976.0,259.51,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,fluvial-lacustrine indet.,79.17083333333333,21.1625,21079
+7060925,1,5,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,fluvial indet.,79.04583333333333,21.15416666666667,21079
+7064516,1,1,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,fluvial-lacustrine indet.,78.97083333333333,21.145833333333332,21078
+7064531,1,44,1987.0,72.2,66.0,Cretaceous,Takli,Maharashtra,Chordata,fluvial-lacustrine indet.,79.09583333333333,21.145833333333332,21079
+7068076,1,2,1991.0,66.0,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,fluvial indet.,78.6375,21.1375,21078
+7068092,1,4,1991.0,259.51,251.902,Permian,Kamthi,Maharashtra,Peltaspermophyta,fluvial-lacustrine indet.,78.77083333333333,21.1375,21078
+7068129,1,2,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,fluvial-lacustrine indet.,79.07916666666667,21.1375,21079
+7071696,1,2,1991.0,259.51,251.902,Permian,Kamthi,Maharashtra,Ginkgophyta,fluvial-lacustrine indet.,78.80416666666667,21.129166666666666,21078
+7090447,1,1,1976.0,290.1,274.4,Permian,,Odisha,Peltaspermophyta,fluvial-lacustrine indet.,85.0625,21.0875,21085
+7101358,1,4,1976.0,290.1,274.4,Permian,,Odisha,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,85.9875,21.0625,21085
+7111266,1,1,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,fluvial-lacustrine indet.,78.55416666666667,21.0375,21078
+7119258,1,2,1976.0,290.1,274.4,Permian,,Odisha,Peltaspermophyta,fluvial-lacustrine indet.,85.15416666666667,21.020833333333332,21085
+7122067,1,2,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,fluvial-lacustrine indet.,78.5625,21.0125,21078
+7122071,1,24,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,fluvial-lacustrine indet.,78.59583333333333,21.0125,21078
+7126405,1,50,1976.0,259.51,251.902,Permian,Kamthi,Odisha,Peltaspermophyta,fluvial-lacustrine indet.,84.7125,21.004166666666666,21084
+7126461,1,4,1976.0,290.1,274.4,Permian,,Odisha,Peltaspermophyta,fluvial-lacustrine indet.,85.17916666666667,21.004166666666666,21085
+7129341,1,2,1921.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,terrestrial indet.,79.17916666666667,20.995833333333334,20079
+7130056,1,1,1976.0,290.1,274.4,Permian,,Odisha,Gymnospermae,fluvial-lacustrine indet.,85.1375,20.995833333333334,20085
+7140844,1,10,1976.0,290.1,274.4,Permian,,Odisha,Peltaspermophyta,fluvial-lacustrine indet.,85.0375,20.970833333333335,20085
+7148002,1,54,1991.0,266.9,251.902,Permian,Hinjir,Odisha,Peltaspermophyta,fluvial-lacustrine indet.,84.6875,20.954166666666666,20084
+7148061,1,6,1976.0,298.9,274.4,Permian,,Odisha,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,85.17916666666667,20.954166666666666,20085
+7148064,1,3,1976.0,290.1,274.4,Permian,,Odisha,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,85.20416666666667,20.954166666666666,20085
+7151685,1,1,2015.0,298.9,290.1,Permian,Talchir,Odisha,Echinodermata,offshore ramp,85.37916666666666,20.945833333333333,20085
+7162455,1,2,1976.0,290.1,274.4,Permian,,Odisha,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,85.12916666666666,20.920833333333334,20085
+7172553,1,4,1968.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,terrestrial indet.,79.27916666666667,20.895833333333332,20079
+7186958,1,1,2001.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,coarse channel fill,79.32083333333333,20.8625,20079
+7190550,1,4,1967.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,terrestrial indet.,79.25416666666666,20.854166666666668,20079
+7215788,1,2,1976.0,259.51,251.902,Permian,,Maharashtra,Equisetophyta,fluvial-lacustrine indet.,79.57083333333333,20.795833333333334,20079
+7223867,1,5,1991.0,2.58,0.0,Quaternary,,Odisha,Angiospermae,fluvial indet.,86.89583333333333,20.77916666666667,20086
+7231072,1,7,1991.0,2.58,0.0,Quaternary,,Odisha,Angiospermae,fluvial indet.,86.9375,20.7625,20086
+7233805,1,2,1976.0,259.51,251.902,Permian,,Maharashtra,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,79.7125,20.754166666666666,20079
+7237370,1,1,2006.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,crevasse splay,79.42083333333333,20.745833333333334,20079
+7237377,1,4,1967.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,terrestrial indet.,79.47916666666667,20.745833333333334,20079
+7248038,1,1,2015.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,terrestrial indet.,78.32083333333333,20.720833333333335,20078
+7251754,1,4,1996.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,channel lag,79.2875,20.7125,20079
+7266152,1,1,2001.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,terrestrial indet.,79.27083333333333,20.679166666666667,20079
+7266161,1,1,2015.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,terrestrial indet.,79.34583333333333,20.679166666666667,20079
+7330222,1,5,1987.0,48.07,37.71,Paleogene,Subanthu,Gujarat,Chordata,marine indet.,73.1875,20.52916666666667,20073
+7330952,1,2,2001.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,coarse channel fill,79.27083333333333,20.52916666666667,20079
+7331849,1,1,2018.0,0.0117,0.0,Quaternary,,Odisha,Chordata,marine indet.,86.74583333333334,20.52916666666667,20086
+7338116,1,2,1991.0,259.51,251.902,Permian,Kamthi,Maharashtra,Equisetophyta,fluvial indet.,78.97083333333333,20.5125,20078
+7338915,1,15,1991.0,201.4,143.1,Jurassic,Rajmahal,Odisha,Pteridophyta,fluvial indet.,85.62916666666666,20.5125,20085
+7338928,1,8,1976.0,161.5,143.1,Jurassic,Athgarh,Odisha,Cycadophyta,fluvial indet.,85.7375,20.5125,20085
+7356932,2,7,1976.0,298.9,143.1,Jurassic,Athgarh,Odisha,Cycadophyta,fluvial indet.,85.77083333333333,20.470833333333335,20085
+7402923,1,1,2017.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,lacustrine indet.,79.02916666666667,20.3625,20079
+7406526,2,50,1859.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,terrestrial indet.,79.05416666666667,20.354166666666668,20079
+7414510,1,1,1991.0,143.1,100.5,Cretaceous,Athgarh,Odisha,Tracheophyta,fluvial-lacustrine indet.,85.5875,20.3375,20085
+7453320,1,1,1855.0,251.902,246.7,Permian,Kamthi,Maharashtra,Chordata,terrestrial indet.,79.00416666666666,20.245833333333334,20079
+7453331,1,2,1996.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,coarse channel fill,79.09583333333333,20.245833333333334,20079
+7467731,1,1,2017.0,72.2,66.0,Cretaceous,Lameta,Maharashtra,Chordata,lacustrine indet.,79.09583333333333,20.2125,20079
+7482131,1,1,1991.0,259.51,251.902,Permian,Kamthi,Maharashtra,Gymnospermae,fluvial-lacustrine indet.,79.09583333333333,20.179166666666667,20079
+7503742,1,2,1991.0,259.51,246.7,Permian,Kamthi,Maharashtra,Gymnospermae,fluvial-lacustrine indet.,79.1875,20.129166666666666,20079
+7550463,1,5,2020.0,72.2,66.0,Cretaceous,Intertrappean Beds,Maharashtra,Chordata,marine indet.,78.52916666666667,20.020833333333332,20078
+7564963,1,1,1991.0,298.9,251.902,Permian,,Maharashtra,Equisetophyta,fluvial indet.,79.3625,19.9875,19079
+7626208,1,1,1973.0,201.4,174.7,Jurassic,Kota,Maharashtra,Chordata,terrestrial indet.,79.7375,19.845833333333335,19079
+7644936,1,3,1976.0,161.5,143.1,Jurassic,Athgarh,Odisha,Gymnospermae,fluvial-lacustrine indet.,85.80416666666667,19.804166666666667,19085
+7651379,1,1,1991.0,251.902,201.4,Permian,,Maharashtra,Pteridophyta,fluvial-lacustrine indet.,79.49583333333334,19.7875,19079
+7672986,1,33,1991.0,259.51,251.902,Permian,Kamthi,Maharashtra,Peltaspermophyta,fluvial indet.,79.55416666666667,19.7375,19079
+7676599,1,2,1991.0,251.902,201.4,Permian,,Maharashtra,Peltaspermophyta,fluvial-lacustrine indet.,79.6625,19.729166666666668,19079
+7726979,1,2,1991.0,298.9,251.902,Permian,Raniganj,Maharashtra,Equisetophyta,fluvial indet.,79.49583333333334,19.6125,19079
+7748580,1,5,1991.0,298.9,251.902,Permian,,Maharashtra,Equisetophyta,fluvial indet.,79.50416666666666,19.5625,19079
+7795342,1,28,1984.0,72.2,66.0,Cretaceous,,Telangana,Chordata,fluvial-lacustrine indet.,79.1875,19.454166666666666,19079
+7809760,1,2,1981.0,72.2,66.0,Cretaceous,,Telangana,Chordata,terrestrial indet.,79.3375,19.420833333333334,19079
+7813338,1,10,1984.0,72.2,66.0,Cretaceous,,Telangana,Chordata,fluvial-lacustrine indet.,79.15416666666667,19.4125,19079
+7813342,1,13,1991.0,143.1,100.5,Cretaceous,Gangapur,Telangana,Gymnospermae,fluvial indet.,79.1875,19.4125,19079
+7827750,1,1,1980.0,246.7,241.464,Triassic,Yerrapalli,Telangana,Chordata,terrestrial indet.,79.25416666666666,19.379166666666666,19079
+7834431,1,22,1976.0,259.51,251.902,Permian,,Maharashtra,NO_PHYLUM_SPECIFIED,fluvial indet.,74.92916666666666,19.3625,19074
+7834946,1,1,1991.0,143.1,100.5,Cretaceous,Gangapur,Telangana,Gymnospermae,fluvial-lacustrine indet.,79.22083333333333,19.3625,19079
+7849367,1,6,1991.0,143.1,113.2,Cretaceous,Gangapur,Telangana,Gymnospermae,fluvial indet.,79.39583333333333,19.329166666666666,19079
+7849368,2,9,1991.0,143.1,100.5,Cretaceous,Gangapur,Telangana,Gymnospermae,fluvial indet.,79.40416666666667,19.329166666666666,19079
+7849379,2,3,2000.0,184.2,174.7,Jurassic,Kota,Telangana,Arthropoda,terrestrial indet.,79.49583333333334,19.329166666666666,19079
+7852967,1,3,1991.0,143.1,100.5,Cretaceous,Gangapur,Telangana,Gymnospermae,fluvial indet.,79.39583333333333,19.320833333333333,19079
+7852972,1,9,1991.0,143.1,100.5,Cretaceous,Gangapur,Telangana,Gymnospermae,fluvial-lacustrine indet.,79.4375,19.320833333333333,19079
+7856587,1,2,2002.0,199.5,170.9,Jurassic,Kota,Telangana,Chordata,terrestrial indet.,79.5625,19.3125,19079
+7870462,1,1,1976.0,56.0,33.9,Paleogene,,Maharashtra,Angiospermae,fluvial-lacustrine indet.,75.1875,19.27916666666667,19075
+7874572,1,18,1972.0,161.5,100.5,Jurassic,Gangapur,Telangana,Gymnospermae,fluvial-lacustrine indet.,79.4375,19.270833333333332,19079
+7878173,1,1,2011.0,227.3,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.44583333333333,19.2625,19079
+7878182,1,34,1984.0,184.2,170.9,Jurassic,Kota,Telangana,Chordata,terrestrial indet.,79.52083333333333,19.2625,19079
+7881776,1,1,2007.0,201.4,192.9,Jurassic,Dharmaram,Telangana,Chordata,terrestrial indet.,79.47083333333333,19.254166666666666,19079
+7881784,1,1,2020.0,184.2,170.9,Jurassic,Kota,Telangana,Chordata,marine indet.,79.5375,19.254166666666666,19079
+7885350,1,9,2003.0,259.51,254.14,Permian,Kundaram,Telangana,Chordata,wet floodplain,79.25416666666666,19.245833333333334,19079
+7885377,1,1,2021.0,227.3,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.47916666666667,19.245833333333334,19079
+7885380,1,2,1995.0,227.3,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.50416666666666,19.245833333333334,19079
+7885383,4,7,2007.0,201.4,192.9,Jurassic,Dharmaram,Telangana,Chordata,terrestrial indet.,79.52916666666667,19.245833333333334,19079
+7888973,1,2,1984.0,246.7,241.464,Triassic,Yerrapalli,Telangana,Chordata,terrestrial indet.,79.44583333333333,19.2375,19079
+7888986,2,2,2011.0,227.3,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.55416666666667,19.2375,19079
+7896182,2,2,2001.0,199.5,170.9,Jurassic,Kota,Telangana,Chordata,terrestrial indet.,79.52083333333333,19.220833333333335,19079
+7896189,1,4,2007.0,237.0,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.57916666666667,19.220833333333335,19079
+7896190,6,20,1885.0,237.0,205.7,Triassic,Maleri,Telangana,Chordata,fluvial indet.,79.5875,19.220833333333335,19079
+7903382,2,2,2011.0,227.3,201.4,Triassic,Dharmaram,Telangana,Chordata,terrestrial indet.,79.52083333333333,19.204166666666666,19079
+7910609,1,1,1974.0,184.2,170.9,Jurassic,Kota,Telangana,Chordata,carbonate indet.,79.74583333333334,19.1875,19079
+7914183,1,1,2025.0,227.3,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.52916666666667,19.179166666666667,19079
+7917799,2,4,1974.0,237.0,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.6625,19.170833333333334,19079
+7917816,1,1,1973.0,201.4,174.7,Jurassic,Kota,Telangana,Chordata,terrestrial indet.,79.80416666666667,19.170833333333334,19079
+7920579,1,1,2003.0,72.2,66.0,Cretaceous,Intertrappean ,Maharashtra,Chordata,fluvial-deltaic indet.,72.82916666666667,19.1625,19072
+7921390,1,3,2011.0,227.3,201.4,Triassic,Dharmaram,Telangana,Chordata,terrestrial indet.,79.5875,19.1625,19079
+7935799,1,2,1978.0,237.0,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.6625,19.129166666666666,19079
+7943029,1,2,1981.0,199.5,184.2,Jurassic,Kota,Maharashtra,Chordata,fluvial-lacustrine indet.,79.9125,19.1125,19079
+7946621,1,5,1962.0,199.5,184.2,Jurassic,Kota,Telangana,Chordata,coarse channel fill,79.84583333333333,19.104166666666668,19079
+7960995,1,1,1987.0,237.0,227.3,Triassic,Maleri,Telangana,Chordata,fluvial indet.,79.62916666666666,19.070833333333333,19079
+7986230,1,6,1976.0,201.4,143.1,Jurassic,,Telangana,Gymnospermae,fluvial indet.,79.92083333333333,19.0125,19079
+7989834,1,1,1991.0,201.4,143.1,Jurassic,Kota,Maharashtra,Ginkgophyta,fluvial-lacustrine indet.,79.95416666666667,19.004166666666666,19079
+7992577,1,4,1972.0,56.0,48.07,Paleogene,,Maharashtra,Angiospermae,terrestrial indet.,72.8125,18.995833333333334,18072
+7992580,1,1,1847.0,66.0,61.66,Paleogene,,Maharashtra,Chordata,fluvial-lacustrine indet.,72.8375,18.995833333333334,18072
+8010575,1,5,1972.0,56.0,33.9,Paleogene,Deccan Intertrappean,Maharashtra,Angiospermae,terrestrial indet.,72.79583333333333,18.954166666666666,18072
+8025836,1,2,1973.0,201.4,174.7,Jurassic,Kota,Maharashtra,Chordata,terrestrial indet.,79.97083333333333,18.920833333333334,18079
+8025837,1,2,1974.0,184.2,170.9,Jurassic,Kota,Maharashtra,Chordata,terrestrial indet.,79.97916666666667,18.920833333333334,18079
+8036636,1,1,2000.0,184.2,170.9,Jurassic,Kota,Maharashtra,Chordata,terrestrial indet.,79.97083333333333,18.895833333333332,18079
+8054602,1,2,2003.0,246.7,241.464,Triassic,Yerrapalli,Telangana,Chordata,terrestrial indet.,79.6875,18.854166666666668,18079
+8058199,1,1,1970.0,246.7,241.464,Triassic,Yerrapalli,Telangana,Chordata,terrestrial indet.,79.6625,18.845833333333335,18079
+8058236,1,2,1975.0,199.5,184.2,Jurassic,Kota,Maharashtra,Chordata,terrestrial indet.,79.97083333333333,18.845833333333335,18079
+8065403,2,2,1970.0,246.7,241.464,Triassic,Yerrapalli,Telangana,Chordata,fluvial indet.,79.69583333333333,18.829166666666666,18079
+8072443,1,2,1991.0,143.1,100.5,Cretaceous,Gangapur,Telangana,Equisetophyta,fluvial-lacustrine indet.,78.3625,18.8125,18078
+8076213,1,2,1983.0,227.3,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.77916666666667,18.804166666666667,18079
+8087051,1,2,1963.0,199.5,170.9,Jurassic,Kota,Maharashtra,Arthropoda,terrestrial indet.,80.09583333333333,18.77916666666667,18080
+8112257,1,1,1973.0,201.4,174.7,Jurassic,Kota,Maharashtra,Chordata,terrestrial indet.,80.14583333333333,18.720833333333335,18080
+8112775,1,1,2018.0,0.0117,0.0,Quaternary,,Andhra Pradesh,Chordata,marine indet.,84.4625,18.720833333333335,18084
+8126664,2,2,1973.0,201.4,170.9,Jurassic,Kota,Telangana,Chordata,terrestrial indet.,80.20416666666667,18.6875,18080
+8126666,1,1,1974.0,184.2,170.9,Jurassic,Kota,Telangana,Chordata,carbonate indet.,80.22083333333333,18.6875,18080
+8155432,1,1,2015.0,237.0,205.7,Triassic,Maleri,Telangana,Chordata,terrestrial indet.,79.9375,18.620833333333334,18079
+8169185,1,14,1991.0,2.58,0.0,Quaternary,,Maharashtra,Angiospermae,fluvial indet.,74.54583333333333,18.5875,18074
+8461535,1,1,1991.0,290.1,274.4,Permian,Barakar,Telangana,Pteridophyta,fluvial indet.,80.79583333333333,17.9125,17080
+8544568,1,3,1966.0,0.0117,0.0,Quaternary,,Andhra Pradesh,Chordata,coastal indet.,82.7375,17.720833333333335,17082
+8551176,1,1,1985.0,83.6,66.0,Cretaceous,,Telangana,Mollusca,,77.80416666666667,17.704166666666666,17077
+8645118,1,22,1976.0,290.1,274.4,Permian,,Telangana,NO_PHYLUM_SPECIFIED,fluvial indet.,80.65416666666667,17.4875,17080
+8695159,1,11,1989.0,72.2,66.0,Cretaceous,,Telangana,Chordata,terrestrial indet.,77.6625,17.370833333333334,17077
+8705964,1,19,1989.0,72.2,66.0,Cretaceous,Infratrappean Beds,Telangana,Chordata,terrestrial indet.,77.70416666666667,17.345833333333335,17077
+8709588,1,2,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Telangana,Chlorophyta,fluvial-lacustrine indet.,77.90416666666667,17.3375,17077
+8713173,1,3,1987.0,72.2,66.0,Cretaceous,Lameta,Telangana,Chordata,marine indet.,77.77916666666667,17.329166666666666,17077
+8713188,1,1,1989.0,72.2,66.0,Cretaceous,,Telangana,Chordata,terrestrial indet.,77.90416666666667,17.329166666666666,17077
+8713225,1,1,1989.0,72.2,66.0,Cretaceous,Lameta,Telangana,Chordata,terrestrial indet.,78.2125,17.329166666666666,17078
+8713420,1,1,2006.0,72.2,66.0,Cretaceous,Infratrappean Beds,Telangana,Chordata,terrestrial indet.,79.8375,17.329166666666666,17079
+8713754,1,1,2018.0,0.0117,0.0,Quaternary,,Andhra Pradesh,Chordata,marine indet.,82.62083333333334,17.329166666666666,17082
+8738761,1,6,1991.0,143.1,100.5,Cretaceous,Gangapur,Telangana,Equisetophyta,fluvial indet.,81.0125,17.270833333333332,17081
+8752786,1,78,1988.0,72.2,66.0,Cretaceous,,Telangana,Chordata,fluvial-lacustrine indet.,77.8875,17.2375,17077
+8770788,1,39,1990.0,72.2,66.0,Cretaceous,,Telangana,Chordata,fluvial-lacustrine indet.,77.90416666666667,17.195833333333333,17077
+8774809,1,8,1976.0,161.5,143.1,Jurassic,,Andhra Pradesh,Gymnospermae,fluvial indet.,81.4125,17.1875,17081
+8785642,1,2,1991.0,201.4,143.1,Jurassic,Gollapalle,Andhra Pradesh,Gymnospermae,fluvial indet.,81.6875,17.1625,17081
+8785645,1,17,1991.0,201.4,143.1,Jurassic,Gollapalle,Andhra Pradesh,Gymnospermae,fluvial indet.,81.7125,17.1625,17081
+8792801,1,8,1976.0,161.5,143.1,Jurassic,Raghavapuram,Andhra Pradesh,Equisetophyta,fluvial-lacustrine indet.,81.34583333333333,17.145833333333332,17081
+8836031,1,2,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Andhra Pradesh,Angiospermae,fluvial-lacustrine indet.,81.59583333333333,17.045833333333334,17081
+8839634,1,1,1991.0,33.9,5.333,Paleogene,Rajahmundry,Andhra Pradesh,Equisetophyta,fluvial indet.,81.62083333333334,17.0375,17081
+8839653,1,19,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Andhra Pradesh,Charophyta,fluvial indet.,81.77916666666667,17.0375,17081
+8843199,2,16,1976.0,161.5,143.1,Jurassic,,Andhra Pradesh,Gymnospermae,fluvial indet.,81.32916666666667,17.02916666666667,17081
+8850438,4,22,1974.0,66.0,5.333,Paleogene,Deccan Intertrappean,Andhra Pradesh,Angiospermae,fluvial-lacustrine indet.,81.65416666666667,17.0125,17081
+8860236,1,13,1991.0,23.04,5.333,Paleogene,,Maharashtra,Angiospermae,fluvial indet.,73.30416666666666,16.9875,16073
+8868422,1,1,1976.0,66.0,2.58,Paleogene,Rajahmundry,Andhra Pradesh,Angiospermae,fluvial-lacustrine indet.,81.52083333333333,16.970833333333335,16081
+8868456,1,2,1976.0,23.04,2.58,Paleogene,,Andhra Pradesh,Angiospermae,fluvial indet.,81.80416666666667,16.970833333333335,16081
+8889948,1,1,1976.0,298.9,251.902,Permian,,Andhra Pradesh,Peltaspermophyta,fluvial-lacustrine indet.,80.90416666666667,16.920833333333334,16080
+8903437,1,2,1991.0,23.04,5.333,Paleogene,,Maharashtra,Angiospermae,fluvial indet.,73.3125,16.8875,16073
+8910638,1,1,1991.0,23.04,5.333,Paleogene,,Maharashtra,Angiospermae,fluvial indet.,73.32083333333333,16.870833333333334,16073
+8914727,1,1,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Karnataka,Charophyta,fluvial indet.,77.39583333333333,16.8625,16077
+8951169,1,9,1976.0,259.51,251.902,Permian,,Andhra Pradesh,Peltaspermophyta,fluvial indet.,81.07916666666667,16.77916666666667,16081
+8969317,1,11,1991.0,2.58,0.0,Quaternary,,Andhra Pradesh,Angiospermae,fluvial-lacustrine indet.,82.3125,16.7375,16082
+8972748,1,24,1976.0,161.5,143.1,Jurassic,,Andhra Pradesh,Gymnospermae,fluvial indet.,80.90416666666667,16.729166666666668,16080
+9166491,1,4,1976.0,635.0,538.8,Precambrian,Kaladgi,Karnataka,NO_PHYLUM_SPECIFIED,marine indet.,75.42916666666666,16.27916666666667,16075
+9209625,1,1,1874.0,2.58,0.0117,Quaternary,,Karnataka,Chordata,terrestrial indet.,74.87916666666666,16.179166666666667,16074
+9213225,1,3,2007.0,72.2,66.0,Cretaceous,Intertrappean Beds,Karnataka,Chordata,terrestrial indet.,74.87916666666666,16.170833333333334,16074
+9325456,1,1,1991.0,161.5,143.1,Jurassic,Kota,Andhra Pradesh,Equisetophyta,fluvial indet.,80.1375,15.912500000000001,15080
+9361203,1,1,1972.0,2.58,0.0117,Quaternary,,Andhra Pradesh,Chordata,terrestrial indet.,78.02916666666667,15.829166666666666,15078
+9382382,1,3,1976.0,66.0,23.04,Paleogene,Deccan Intertrappean,Karnataka,Charophyta,fluvial indet.,74.52083333333333,15.779166666666669,15074
+9422658,1,111,1976.0,161.5,143.1,Jurassic,,Andhra Pradesh,Gymnospermae,fluvial indet.,80.15416666666667,15.6875,15080
+9429859,1,4,1991.0,201.4,143.1,Jurassic,,Andhra Pradesh,Gymnospermae,fluvial-lacustrine indet.,80.1625,15.670833333333334,15080
+9530422,1,35,1918.0,2.58,0.0117,Quaternary,,Andhra Pradesh,Chordata,terrestrial indet.,78.1875,15.4375,15078
+9544899,1,4,2008.0,0.129,0.0,Quaternary,,Andhra Pradesh,Chordata,terrestrial indet.,78.82916666666667,15.404166666666669,15078
+9678169,1,1,1994.0,0.129,0.0117,Quaternary,,Andhra Pradesh,Chordata,fluvial indet.,79.4125,15.095833333333335,15079
+9695977,1,1,1976.0,635.0,538.8,Precambrian,Lower,Andhra Pradesh,Chlorophyta,marine indet.,77.8125,15.054166666666667,15077
+9799935,1,2,2016.0,0.0117,0.0,Quaternary,,Karnataka,Chordata,terrestrial indet.,74.12916666666666,14.8125,14074
+9944665,1,1,1998.0,0.0117,0.0,Quaternary,,Andhra Pradesh,Chordata,marine indet.,80.2125,14.479166666666668,14080
+10023828,1,1,1994.0,0.0117,0.0,Quaternary,,Andhra Pradesh,Chordata,marine indet.,79.90416666666667,14.295833333333334,14079
+10265071,1,1,1994.0,0.0117,0.0,Quaternary,,Andhra Pradesh,Chordata,marine indet.,80.2625,13.7375,13080
+10599833,1,27,1976.0,161.5,143.1,Jurassic,,Tamil Nadu,Gymnospermae,fluvial indet.,79.94583333333333,12.962499999999999,12079
+10625032,1,1,1976.0,161.5,143.1,Jurassic,,Tamil Nadu,Equisetophyta,fluvial-lacustrine indet.,79.9375,12.904166666666669,12079
+10655381,1,2,1976.0,56.0,33.9,Paleogene,,Andaman & Nicobar,Rhodophyta,marine indet.,92.84583333333333,12.837499999999999,12092
+10671868,1,1,1994.0,0.0117,0.0,Quaternary,,Tamil Nadu,Chordata,marine indet.,80.2375,12.795833333333334,12080
+10722262,1,1,2006.0,0.0117,0.0,Quaternary,,Tamil Nadu,Chordata,marine indet.,80.1875,12.679166666666667,12080
+10788588,1,15,1976.0,100.5,66.0,Cretaceous,,Andaman & Nicobar,Pteridophyta,marginal marine indet.,92.90416666666667,12.529166666666669,12092
+10914587,1,21,1976.0,33.9,23.04,Paleogene,,Andaman & Nicobar,Ochrophyta,marginal marine indet.,92.89583333333333,12.2375,12092
+10916627,1,1,2006.0,0.0117,0.0,Quaternary,,Tamil Nadu,Chordata,marine indet.,79.89583333333333,12.229166666666668,12079
+10936180,1,1,1988.0,56.0,23.04,Paleogene,Baratang,Andaman & Nicobar,Rhodophyta,coastal indet.,92.8375,12.1875,12092
+10939781,1,2,1998.0,48.07,27.3,Paleogene,,Andaman & Nicobar,Chlorophyta,lagoonal/restricted shallow subtidal,92.84583333333333,12.179166666666667,12092
+10943378,1,10,1986.0,66.0,48.07,Paleogene,,Andaman & Nicobar,Chlorophyta,lagoonal/restricted shallow subtidal,92.82083333333333,12.170833333333334,12092
+10959700,1,1,2018.0,0.0117,0.0,Quaternary,,Tamil Nadu,Chordata,marine indet.,78.8375,12.129166666666666,12078
+10966959,1,1,1976.0,66.0,61.66,Paleogene,,Tamil Nadu,Rhodophyta,shallow subtidal indet.,79.32916666666667,12.1125,12079
+10975773,1,2,2000.0,11.63,5.333,Neogene,,Andaman & Nicobar,Bryozoa,marine indet.,92.77916666666667,12.095833333333335,12092
+11002468,2,4,1991.0,20.45,15.98,Neogene,Warkalli,Kerala,Angiospermae,terrestrial indet.,75.2375,12.029166666666669,12075
+11006598,1,5,1976.0,23.04,2.58,Paleogene,,Tamil Nadu,Gymnospermae,fluvial-lacustrine indet.,79.65416666666667,12.020833333333332,12079
+11006610,1,42,1846.0,72.2,66.0,Cretaceous,Valudavur,Tamil Nadu,Mollusca,marine indet.,79.75416666666666,12.020833333333332,12079
+11017403,1,54,1976.0,23.04,2.58,Paleogene,,Puducherry,Angiospermae,marginal marine indet.,79.69583333333333,11.995833333333334,11079
+11021007,1,3,1976.0,23.04,2.58,Paleogene,,Puducherry,Angiospermae,marginal marine indet.,79.72916666666667,11.9875,11079
+11021008,1,4,1976.0,23.04,2.58,Paleogene,,Puducherry,Angiospermae,marginal marine indet.,79.7375,11.9875,11079
+11021013,1,7,1976.0,23.04,2.58,Paleogene,,Tamil Nadu,Angiospermae,marginal marine indet.,79.77916666666667,11.9875,11079
+11028211,1,6,1976.0,23.04,2.58,Paleogene,,Tamil Nadu,Angiospermae,fluvial indet.,79.7625,11.970833333333335,11079
+11031819,1,1,1976.0,23.04,2.58,Paleogene,,Tamil Nadu,Angiospermae,fluvial-lacustrine indet.,79.82916666666667,11.962499999999999,11079
+11035410,1,5,1976.0,23.04,2.58,Paleogene,,Tamil Nadu,Angiospermae,marginal marine indet.,79.75416666666666,11.954166666666666,11079
+11064177,1,1,1872.0,113.2,93.9,Cretaceous,,Tamil Nadu,Cnidaria,marine indet.,79.47916666666667,11.8875,11079
+11070884,1,14,1976.0,11.63,5.333,Neogene,Cannanore,Kerala,NO_PHYLUM_SPECIFIED,fluvial-lacustrine indet.,75.37083333333334,11.870833333333334,11075
+11083802,3,14,2015.0,2.58,0.0117,Quaternary,Neill West Coast,Andaman & Nicobar,Rhodophyta,open shallow subtidal,93.02083333333333,11.845833333333335,11093
+11091001,6,14,2017.0,2.58,1.8,Quaternary,Neil West Coast,Andaman & Nicobar,Foraminifera,open shallow subtidal,93.0125,11.829166666666666,11093
+11215377,1,153,1976.0,23.04,5.333,Paleogene,Neyveli,Tamil Nadu,Angiospermae,marginal marine indet.,79.47916666666667,11.537500000000001,11079
+11218977,1,1,2004.0,59.24,56.0,Paleogene,Ninniyur,Tamil Nadu,Rhodophyta,marine indet.,79.47916666666667,11.529166666666669,11079
+11222497,4,5,2009.0,113.2,100.5,Cretaceous,Kallakudi limestone,Tamil Nadu,Rhodophyta,"reef, buildup or bioherm",78.8125,11.520833333333332,11078
+11258237,1,43,1991.0,2.58,0.0,Quaternary,,Tamil Nadu,Angiospermae,lacustrine indet.,76.64583333333333,11.4375,11076
+11265441,1,49,1991.0,2.58,0.0,Quaternary,,Tamil Nadu,Angiospermae,mire/swamp,76.67916666666667,11.420833333333334,11076
+11265753,1,1,2004.0,59.24,56.0,Paleogene,Ninniyur,Tamil Nadu,Rhodophyta,marine indet.,79.27916666666667,11.420833333333334,11079
+11272640,1,45,1991.0,2.58,0.0,Quaternary,,Tamil Nadu,Angiospermae,mire/swamp,76.67083333333333,11.404166666666669,11076
+11283435,1,41,1991.0,0.0117,0.0,Quaternary,,Tamil Nadu,Angiospermae,fluvial-lacustrine indet.,76.62916666666666,11.379166666666666,11076
+11298150,1,2,2001.0,66.0,61.66,Paleogene,Ninniyur,Tamil Nadu,Rhodophyta,shallow subtidal indet.,79.25416666666666,11.345833333333335,11079
+11319744,1,2,2004.0,59.24,56.0,Paleogene,Ninniyur,Tamil Nadu,Rhodophyta,marine indet.,79.20416666666667,11.295833333333334,11079
+11326827,1,1,1920.0,89.8,85.7,Cretaceous,Anaipadi,Tamil Nadu,Mollusca,marine indet.,78.22916666666667,11.279166666666669,11078
+11337724,1,1,1976.0,100.5,66.0,Cretaceous,,Tamil Nadu,Cycadeoideophyta,marine indet.,79.0375,11.254166666666666,11079
+11341323,2,3,1867.0,89.8,72.2,Cretaceous,,Tamil Nadu,Mollusca,marine indet.,79.02916666666667,11.245833333333334,11079
+11341339,1,1,2001.0,66.0,61.66,Paleogene,Ninniyur,Tamil Nadu,Rhodophyta,shallow subtidal indet.,79.1625,11.245833333333334,11079
+11348519,1,8,1990.0,93.9,89.8,Cretaceous,Kunnam,Tamil Nadu,Mollusca,marine indet.,78.99583333333334,11.229166666666668,11078
+11348522,1,6,2004.0,100.5,93.9,Cretaceous,Karai,Tamil Nadu,Cnidaria,shoreface,79.02083333333333,11.229166666666668,11079
+11352118,1,46,2007.0,100.5,93.9,Cretaceous,Karai,Tamil Nadu,Mollusca,marine indet.,78.9875,11.220833333333335,11078
+11352119,1,3,1987.0,100.5,93.9,Cretaceous,,Tamil Nadu,Mollusca,marine indet.,78.99583333333334,11.220833333333335,11078
+11355717,13,66,1910.0,106.3,89.8,Cretaceous,Karai,Tamil Nadu,Mollusca,marine indet.,78.97916666666667,11.212500000000002,11078
+11359319,1,38,2007.0,100.5,93.9,Cretaceous,Karai,Tamil Nadu,Mollusca,carbonate indet.,78.99583333333334,11.204166666666666,11078
+11362930,1,2,2012.0,100.5,93.9,Cretaceous,Karai,Tamil Nadu,Arthropoda,marine indet.,79.0875,11.195833333333333,11079
+11366535,1,1,1976.0,100.5,66.0,Cretaceous,,Tamil Nadu,Chlorophyta,marine indet.,79.12916666666666,11.1875,11079
+11366536,2,3,1930.0,72.2,66.0,Cretaceous,Kallamedu,Tamil Nadu,Chordata,terrestrial indet.,79.1375,11.1875,11079
+11370135,1,1,1910.0,83.6,72.2,Cretaceous,,Tamil Nadu,Mollusca,marine indet.,79.12916666666666,11.179166666666667,11079
+11373722,1,8,1979.0,89.8,85.7,Cretaceous,,Tamil Nadu,Mollusca,marine indet.,79.02083333333333,11.170833333333334,11079
+11377317,2,6,1929.0,72.2,66.0,Cretaceous,Kallamedu,Tamil Nadu,Chordata,lacustrine - small,78.97916666666667,11.162500000000001,11078
+11377330,1,1,1960.0,83.6,72.2,Cretaceous,,Tamil Nadu,Mollusca,marine indet.,79.0875,11.162500000000001,11079
+11380915,1,1,2007.0,113.2,100.5,Cretaceous,,Tamil Nadu,Mollusca,carbonate indet.,78.9625,11.154166666666669,11078
+11384505,1,4,1991.0,143.1,100.5,Cretaceous,Sivaganga,Tamil Nadu,Gymnospermae,fluvial-lacustrine indet.,78.87916666666666,11.145833333333332,11078
+11384521,1,3,2000.0,83.6,72.2,Cretaceous,Sillakudi,Tamil Nadu,Brachiopoda,marine indet.,79.0125,11.145833333333332,11079
+11384533,1,1,1992.0,72.2,66.0,Cretaceous,Kallankurichi,Tamil Nadu,Brachiopoda,carbonate indet.,79.1125,11.145833333333332,11079
+11384534,1,10,1989.0,72.2,66.0,Cretaceous,Kallankurichchi,Tamil Nadu,Mollusca,"reef, buildup or bioherm",79.12083333333334,11.145833333333332,11079
+11384535,1,1,1990.0,72.2,66.0,Cretaceous,Kallankurichchi,Tamil Nadu,Echinodermata,marine indet.,79.12916666666666,11.145833333333332,11079
+11388106,1,1,2007.0,100.5,93.9,Cretaceous,Karai,Tamil Nadu,Mollusca,carbonate indet.,78.8875,11.1375,11078
+11391720,14,45,1980.0,100.5,85.7,Cretaceous,Karai,Tamil Nadu,Mollusca,carbonate indet.,79.00416666666666,11.129166666666666,11079
+11391737,1,3,1992.0,72.2,66.0,Cretaceous,Kallankurichi,Tamil Nadu,Brachiopoda,carbonate indet.,79.14583333333333,11.129166666666666,11079
+11395313,1,1,2016.0,100.5,93.9,Cretaceous,Karai,Tamil Nadu,Chordata,marine indet.,78.94583333333333,11.120833333333334,11078
+11395332,1,1,2015.0,72.2,66.0,Cretaceous,Kallankurichchi,Tamil Nadu,Chordata,shallow subtidal indet.,79.10416666666667,11.120833333333334,11079
+11398916,1,3,2018.0,89.8,85.7,Cretaceous,Anaipadi,Tamil Nadu,Mollusca,offshore,78.97083333333333,11.1125,11078
+11398929,1,7,2013.0,72.2,66.0,Cretaceous,Kallamedu,Tamil Nadu,Chordata,pond,79.07916666666667,11.1125,11079
+11398936,1,1,1992.0,72.2,66.0,Cretaceous,Kallankurichi,Tamil Nadu,Brachiopoda,carbonate indet.,79.1375,11.1125,11079
+11402504,1,18,1991.0,143.1,100.5,Cretaceous,Sivaganga,Tamil Nadu,Gymnospermae,fluvial indet.,78.87083333333334,11.104166666666668,11078
+11402517,1,9,1993.0,89.8,85.7,Cretaceous,Garudamangalam,Tamil Nadu,Mollusca,coastal indet.,78.97916666666667,11.104166666666668,11078
+11406105,2,11,1973.0,125.77,121.4,Cretaceous,,Tamil Nadu,Cycadophyta,marine indet.,78.87916666666666,11.095833333333335,11078
+11406108,1,9,2011.0,100.5,93.9,Cretaceous,Karai,Tamil Nadu,Chordata,offshore,78.90416666666667,11.095833333333335,11078
+11406115,2,3,2018.0,89.8,85.7,Cretaceous,Anaipadi,Tamil Nadu,Mollusca,offshore,78.9625,11.095833333333335,11078
+11409714,2,3,2018.0,89.8,85.7,Cretaceous,Anaipadi,Tamil Nadu,Mollusca,offshore,78.95416666666667,11.087500000000002,11078
+11413324,1,2,2000.0,83.6,72.2,Cretaceous,Sillakudi,Tamil Nadu,Brachiopoda,marine indet.,79.0375,11.079166666666666,11079
+11413326,1,31,1988.0,100.5,66.0,Cretaceous,,Tamil Nadu,Rhodophyta,shallow subtidal indet.,79.05416666666667,11.079166666666666,11079
+11416901,2,2,1862.0,100.5,83.6,Cretaceous,,Tamil Nadu,Chordata,terrestrial indet.,78.84583333333333,11.070833333333333,11078
+11416903,2,5,1910.0,113.2,89.8,Cretaceous,Karai,Tamil Nadu,Mollusca,carbonate indet.,78.8625,11.070833333333333,11078
+11416923,1,6,2000.0,83.6,72.2,Cretaceous,Sillakudi,Tamil Nadu,Brachiopoda,marine indet.,79.02916666666667,11.070833333333333,11079
+11420503,1,1,1910.0,113.2,100.5,Cretaceous,,Tamil Nadu,Mollusca,carbonate indet.,78.8625,11.0625,11078
+11420511,1,1,2018.0,89.8,85.7,Cretaceous,Anaipadi,Tamil Nadu,Mollusca,offshore,78.92916666666667,11.0625,11078
+11420512,2,6,2018.0,89.8,85.7,Cretaceous,Anaipadi,Tamil Nadu,Mollusca,offshore,78.9375,11.0625,11078
+11427709,1,2,1976.0,143.1,66.0,Cretaceous,,Tamil Nadu,Gymnospermae,fluvial-deltaic indet.,78.9125,11.045833333333334,11078
+11434943,1,1,2019.0,72.2,66.0,Cretaceous,Kallamedu,Tamil Nadu,Chordata,terrestrial indet.,79.19583333333333,11.029166666666669,11079
+11456514,1,5,1976.0,161.5,143.1,Jurassic,,Tamil Nadu,Rhodophyta,marine indet.,78.95416666666667,10.979166666666668,10078
+11460112,1,26,1976.0,143.1,100.5,Cretaceous,,Tamil Nadu,Pteridophyta,fluvial indet.,78.9375,10.970833333333335,10078
+11460113,3,3,2009.0,113.2,100.5,Cretaceous,Kallakudi limestone,Tamil Nadu,Rhodophyta,lagoonal/restricted shallow subtidal,78.94583333333333,10.970833333333335,10078
+11478220,1,54,1976.0,100.5,66.0,Cretaceous,,Puducherry,Pteridophyta,fluvial indet.,79.8375,10.929166666666667,10079
+11481820,1,188,1950.0,5.333,2.58,Neogene,,Puducherry,Mollusca,coastal indet.,79.8375,10.920833333333334,10079
+11527700,2,13,2016.0,0.0117,0.0,Quaternary,,Lakshadweep,Rhodophyta,"reef, buildup or bioherm",72.17083333333333,10.8125,10072
+11542883,1,1,1867.0,83.6,72.2,Cretaceous,,Tamil Nadu,Mollusca,carbonate indet.,78.69583333333333,10.779166666666669,10078
+11627345,1,1,2017.0,15.98,11.63,Neogene,Hut Bay,Andaman & Nicobar,Rhodophyta,"reef, buildup or bioherm",92.54583333333333,10.587500000000002,10092
+11627347,7,20,2005.0,13.82,11.63,Neogene,Huy Bay,Andaman & Nicobar,Rhodophyta,shallow subtidal indet.,92.5625,10.587500000000002,10092
+11630945,20,257,2016.0,15.98,11.63,Neogene,,Andaman & Nicobar,Foraminifera,open shallow subtidal,92.54583333333333,10.579166666666666,10092
+11634541,1,11,2002.0,11.63,5.333,Neogene,,Andaman & Nicobar,Foraminifera,marine indet.,92.5125,10.570833333333333,10092
+11870201,1,54,1999.0,0.129,0.0117,Quaternary,,Kerala,Mollusca,perireef or subreef,76.34583333333333,10.020833333333332,10076
+11917243,1,2,1976.0,161.5,143.1,Jurassic,,Tamil Nadu,Gymnospermae,fluvial-lacustrine indet.,78.3625,9.912500000000001,9078
+11935259,1,2,1991.0,143.1,100.5,Cretaceous,Sivaganga,Tamil Nadu,Gymnospermae,fluvial-lacustrine indet.,78.49583333333334,9.870833333333334,9078
+11942460,1,10,1976.0,161.5,143.1,Jurassic,,Tamil Nadu,Cycadophyta,fluvial-lacustrine indet.,78.50416666666666,9.854166666666668,9078
+11946057,1,4,1991.0,143.1,66.0,Cretaceous,Sivaganga,Tamil Nadu,Pteridophyta,fluvial indet.,78.47916666666667,9.845833333333335,9078
+11996234,1,1,2011.0,93.9,83.6,Cretaceous,,Kerala,Mollusca,marine indet.,76.62083333333334,9.729166666666668,9076
+12039674,1,2,1991.0,143.1,100.5,Cretaceous,Sivaganga,Tamil Nadu,Pteridophyta,fluvial-lacustrine indet.,78.62083333333334,9.629166666666666,9078
+12075399,1,1,1976.0,23.04,5.333,Paleogene,,Kerala,NO_PHYLUM_SPECIFIED,marine indet.,76.32916666666667,9.545833333333334,9076
+12151299,1,3,1976.0,161.5,143.1,Jurassic,,Tamil Nadu,Cycadophyta,fluvial-lacustrine indet.,78.82916666666667,9.370833333333334,9078
+12190956,1,5,2000.0,0.129,0.0117,Quaternary,,Tamil Nadu,Cnidaria,"reef, buildup or bioherm",79.30416666666667,9.279166666666669,9079
+12205020,1,4,1950.0,23.04,15.98,Paleogene,Quilon Limestone,Kerala,Mollusca,carbonate indet.,76.50416666666666,9.245833333333334,9076
+12260976,27,259,2013.0,3.6,2.58,Neogene,Guitar Formation,Andaman & Nicobar,Foraminifera,"reef, buildup or bioherm",92.80416666666667,9.120833333333334,9092
+12323835,2,152,1950.0,23.04,15.98,Paleogene,Quilon Limestone,Kerala,Foraminifera,carbonate indet.,76.62916666666666,8.970833333333335,8076
+12367031,1,156,1961.0,23.04,15.98,Paleogene,Quilon Limestone,Kerala,Mollusca,carbonate indet.,76.59583333333333,8.870833333333334,8076
+12370646,1,7,1950.0,23.04,15.98,Paleogene,Quilon Limestone,Kerala,Mollusca,carbonate indet.,76.72083333333333,8.8625,8076
+12381442,1,5,1950.0,23.04,15.98,Paleogene,Quilon Limestone,Kerala,Mollusca,carbonate indet.,76.6875,8.837500000000002,8076
+12392238,1,29,2023.0,23.04,5.333,Paleogene,Quilon,Kerala,Chordata,shallow subtidal indet.,76.65416666666667,8.8125,8076
+12421214,1,1,1968.0,2.58,0.0117,Quaternary,Cholan,Tamil Nadu,Chordata,,78.12083333333334,8.745833333333334,8078
+12424644,1,32,1976.0,23.04,5.333,Paleogene,Warkalli,Kerala,Angiospermae,fluvial-lacustrine indet.,76.70416666666667,8.7375,8076
+12747060,1,1,1965.0,0.0117,0.0,Quaternary,,Andaman & Nicobar,Mollusca,foreshore,93.50416666666666,7.995833333333334,7093
+12754266,1,137,1976.0,23.04,2.58,Paleogene,,Andaman & Nicobar,Ochrophyta,marginal marine indet.,93.55416666666667,7.979166666666668,7093
